@@ -1,0 +1,89 @@
+{
+  "pulled": "2026-11-30",
+  "scanned": 570,
+  "survived": 14,
+  "hits": [
+    {
+      "id": 125712,
+      "grade": "C",
+      "score": 47,
+      "company": "Lab0",
+      "batch": "P26",
+      "title": "Forward Deployed Engineer (FDE): Enterprise Implementations",
+      "location": "Bengaluru, Karnataka, IN",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "3+ years",
+      "salaryRange": "$35K - $70K",
+      "equityRange": "0.10% - 0.50%",
+      "skills": [
+        "Software Architecture",
+        "AI Agents"
+      ],
+      "oneLiner": "Agent harness for ERP implementations",
+      "createdAt": "1 day",
+      "lastActive": null,
+      "teamSize": 10,
+      "stage": "Early",
+      "tags": [
+        "SaaS",
+        "B2B",
+        "Enterprise",
+        "AI"
+      ],
+      "website": "https://lab0.ai",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/lab0/jobs/cKpMEsc-forward-deployed-engineer-fde-enterprise-implementations",
+      "companyUrl": "https://www.ycombinator.com/companies/lab0",
+      "why": [
+        "stack (weak): full stack, ai agent",
+        "10-person team",
+        "story fit (AI vocab only): ai, ai agent, agents",
+        "India-based",
+        "3+ years stated (stretch)",
+        "posted 1 day ago"
+      ],
+      "source": "yc-grid"
+    },
+    {
+      "id": 125711,
+      "grade": "C",
+      "score": 47,
+      "company": "Lab0",
+      "batch": "P26",
+      "title": "Member of Technical Staff (MTS): Agent Harness",
+      "location": "Bengaluru, Karnataka, IN",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "3+ years",
+      "salaryRange": "$30K - $60K",
+      "equityRange": "0.10% - 0.50%",
+      "skills": [
+        "Software Architecture",
+        "AI Agents"
+      ],
+      "oneLiner": "Agent harness for ERP implementations",
+      "createdAt": "1 day",
+      "lastActive": null,
+      "teamSize": 10,
+      "stage": "Early",
+      "tags": [
+        "SaaS",
+        "B2B",
+        "Enterprise",
+        "AI"
+      ],
+      "website": "https://lab0.ai",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/lab0/jobs/kXEBDal-member-of-technical-staff-mts-agent-harness",
+      "companyUrl": "https://www.ycombinator.com/companies/lab0",
+      "why": [
+        "stack (weak): backend, ai agent",
+        "10-person team",
+        "story fit (AI vocab only): ai, ai agent, agents",
+        "India-based",
+        "3+ years stated (stretch)",
+        "posted 1 day ago"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "pulled": "2026-11-30",
+  "scanned": 338,
+  "survived": 168,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/spreetail-inc/jobs/senior-software-engineer-india",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Spreetail Inc.",
+      "title": "Senior Software Engineer (India)",
+      "url": "https://himalayas.app/companies/spreetail-inc/jobs/senior-software-engineer-india?utm_source=api",
+      "posted": "2026-11-29T10:38:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Distributed-Systems-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, llm",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/xperteez-technology/jobs/rust-architect-backend-developer-remote-contract-5198857045",
+      "grade": "F",
+      "score": 15,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Xperteez Technology",
+      "title": "Rust Architect / Backend Developer, Remote - Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/rust-architect-backend-developer-remote-contract-5198857045?utm_source=api",
+      "posted": "2026-11-29T18:10:00.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Rust-Developer",
+        "Software-Architect"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer"
+        ],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer",
+        "Architect-level title",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/sdm-sre-staff-engineer",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "SDM SRE Staff Engineer",
+      "url": "https://himalayas.app/companies/tjx/jobs/sdm-sre-staff-engineer?utm_source=api",
+      "posted": "2026-11-29T13:29:34.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Site-Reliability-Engineering-Lead",
+        "SRE-TechOps",
+        "Site-Reliability-Engineer",
+        "Reliability-Architect",
+        "DevOps-Architect"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, automation",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

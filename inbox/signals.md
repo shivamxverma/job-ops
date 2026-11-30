@@ -11,6 +11,12 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years** — B | Mon, 30 Nov 2026 | YourStory: https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production | why: sector: platform; funding: raised
+- [ ] **Physical AI startup Ripik.ai** — B | Mon, 30 Nov 2026 | YourStory: https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital | why: sector: ai, platform; funding: raises
+- [ ] **Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31** — C | Mon, 30 Nov 2026 | Inc42: https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/ | why: funding: funding round
+- [ ] **CoinDCX Cofounder’s Astrobase** — C | Mon, 30 Nov 2026 | Inc42: https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/ | why: funding: raises; 📍 bengaluru
+- [ ] **Astrobase Space Technologies** — D | Mon, 30 Nov 2026 | YourStory: https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv | why: funding: raises
+
 - [ ] **AI app builder Rocket.new to shut down on December 31** — B | Sun, 29 Nov 2026 | YourStory: https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31 | why: sector: ai, platform; funding: raised
 
 - [ ] **From Finnable To M — Indian Startups** — C | Sat, 28 Nov 2026 | Inc42: https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/ | why: funding: raised

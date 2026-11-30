@@ -1,7 +1,7 @@
 {
   "pulled": "2026-11-30",
-  "scanned": 338,
-  "survived": 168,
+  "scanned": 679,
+  "survived": 339,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/spreetail-inc/jobs/senior-software-engineer-india",
@@ -115,6 +115,669 @@
       "why": [
         "stack (weak): ci/cd, platform, automation",
         "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810",
+      "grade": "B",
+      "score": 70,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "AI Security Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810?utm_source=api",
+      "posted": "2026-11-29T23:55:48.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-Security-Engineer",
+        "AI-Cybersecurity-Engineer",
+        "AI-Security-Engineering",
+        "AI-Application-Security-Engineer",
+        "Security-AI-Engineering",
+        "AI-Identity-Security-Engineer",
+        "AI-Security-Architect",
+        "AI-Cybersecurity-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "platform",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/colonist/jobs/devops-engineer-2000034401",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Colonist",
+      "title": "DevOps Engineer",
+      "url": "https://himalayas.app/companies/colonist/jobs/devops-engineer-2000034401?utm_source=api",
+      "posted": "2026-11-30T01:18:01.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "DevOps-Software-Engineer",
+        "Software-Engineer-DevOps",
+        "Cloud-DevOps-Engineer",
+        "DevOps-Solutions-Engineer",
+        "ProdOps-Engineer",
+        "DevOps-Automation-Engineer",
+        "Infrastructure-DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql",
+          "redis",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "cloudflare",
+          "linux",
+          "infra",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql, redis, docker, kubernetes",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/application-security-engineer-appsec-6543100176",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Application Security Engineer AppSec",
+      "url": "https://himalayas.app/companies/bjak/jobs/application-security-engineer-appsec-6543100176?utm_source=api",
+      "posted": "2026-11-30T00:46:59.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Application-Security-Engineer",
+        "AppSec-Engineer",
+        "Application-Security-Analyst",
+        "Application-Security-Specialist",
+        "Application-Security-Engineering",
+        "Application-Security-Architect",
+        "Cloud-Application-Security-Engineer",
+        "AppSec-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/devsecops-engineer-6522852231",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "DevSecOps Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/devsecops-engineer-6522852231?utm_source=api",
+      "posted": "2026-11-30T01:12:17.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "DevSecOps-Engineer",
+        "DevOps-Security-Engineer",
+        "Security-DevOps-Engineer",
+        "DevSecOps-Engineering",
+        "DevSecOps-Solutions-Engineer",
+        "Secure-DevOps-Engineer",
+        "Cloud-DevSecOps-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, docker, kubernetes",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-india",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Anyone AI",
+      "title": "Full-Stack Developer - AI Trainer (India)",
+      "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-india?utm_source=api",
+      "posted": "2026-11-30T06:54:25.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Developer",
+        "Software-Engineer",
+        "Python-Developer",
+        "JavaScript-Developer",
+        "AI-Trainer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "full-stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/data-privacy-security-engineer-6112460792",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Data Privacy Security Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/data-privacy-security-engineer-6112460792?utm_source=api",
+      "posted": "2026-11-30T01:52:23.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Data-Privacy-Engineer",
+        "Privacy-Security-Engineer",
+        "Data-Security-Engineer",
+        "Data-Protection-Engineer",
+        "Data-Privacy-Engineering",
+        "Data-Security-Engineering",
+        "Data-Loss-Prevention-Engineer",
+        "Security-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, platform, pipeline",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/lead-devops-engineer",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+      "title": "Lead DevOps Engineer",
+      "url": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/lead-devops-engineer?utm_source=api",
+      "posted": "2026-11-29T22:51:12.000Z",
+      "location": "India, Philippines",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "DevOps-Lead",
+        "Site-Reliability-Engineer",
+        "Cloud-Infrastructure-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/principal-infrastructure-solutions-engineer-infrape",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Principal Infrastructure Solutions Engineer (InfraPE)",
+      "url": "https://himalayas.app/companies/tjx/jobs/principal-infrastructure-solutions-engineer-infrape?utm_source=api",
+      "posted": "2026-11-29T17:50:52.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Infrastructure-Engineer",
+        "Platform-Engineer",
+        "Infrastructure-and-Solutions-Engineer",
+        "Cloud-Infrastructure-Engineer",
+        "Infrastructure-Architect"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "linux",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): linux, platform, automation",
+        "non-eng title: Solutions Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138333",
+      "grade": "F",
+      "score": 20,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Truelogic Software",
+      "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
+      "posted": "2026-11-29T00:20:38+00:00",
+      "location": "Latin America",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "exec"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "next.js",
+          "react",
+          "full-stack"
+        ]
+      },
+      "why": [
+        "stack (weak): next.js, react, full-stack",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1138332",
+      "grade": "F",
+      "score": 20,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Truelogic Software",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+      "posted": "2026-11-29T00:00:47+00:00",
+      "location": "Latin America",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "exec"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "react",
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): react, python, full-stack",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/spreetail-inc/jobs/software-engineer-iii-india",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Spreetail Inc.",
+      "title": "Software Engineer III (India)",
+      "url": "https://himalayas.app/companies/spreetail-inc/jobs/software-engineer-iii-india?utm_source=api",
+      "posted": "2026-11-30T00:47:33.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Artificial-Intelligence-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "message queue",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: docker, message queue, llm",
+        "story fit: CodeSM/Yuvro/Storix (message queue)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
+      "grade": "F",
+      "score": 17,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "ProArch",
+      "title": "Data Platform Architect",
+      "url": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
+      "posted": "Wed, 11 Nov 2026 17:01:01 +0000",
+      "location": "<p> <strong>Headquarters:</strong> India <br /><strong>URL:</strong> <a href=\"https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch\">https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch</a> </p> <p>ESSENTIAL JOB FUNCTIONS:</p><p>•&nbsp;&nbsp; &nbsp;Lead the definition and evolution of the enterprise data platform strategy by developing, maintaining, and continuously evolving architecture standards, reference architectures, and design patterns aligned with business priorities, analytical requirements, and AI/ML enablement across data and ETL/ELT platforms.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Develop, maintain, and steward enterprise architecture artifacts and documentation—including current and target state designs, diagrams, standards, and decision records—ensuring accuracy, consistency, and accessibility within the architecture repository.</p><p>•&nbsp;&nbsp; &nbsp;Evaluate, recommend, and govern the selection of data platforms and ETL/ELT tools, balancing scalability, performance, security, cost, and operational maturity while reducing unnecessary platform sprawl.</p><p>•&nbsp;&nbsp; &nbsp;Review and guide data platform and pipeline designs to ensure consistency with enterprise standards, scalability requirements, and architectural best practices.</p><p>•&nbsp;&nbsp; &nbsp;Provide technical leadership and guidance to data engineering teams, analytics teams, platform product owners to translate architecture standards into implementable solutions and influence technical direction across the organization.</p><p>•&nbsp;&nbsp; &nbsp;Define architectural guardrails that ensure data platforms can scale reliably, meet performance expectations, and support high availability and disaster recovery requirements.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Establish architectural standards for platform operations, environment management, reliability, observability, deployment automation, and lifecycle management to ensure data platforms are production-ready and supportable.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Ensure data platform architectures incorporate security controls, data privacy requirements, and regulatory compliance (e.g., access controls, encryption, data lineage, and retention) by default.</p><p>•&nbsp;&nbsp; &nbsp;Define and standardize ETL/ELT and data integration patterns, including batch, streaming, and event driven approaches, to support analytics, operational reporting, and downstream consumption.</p><p>•&nbsp;&nbsp; &nbsp;Participate in enterprise architecture governance forums, providing clear architectural guidance and decision support for data platform and integration initiatives.</p><p>•&nbsp;&nbsp; &nbsp;Incorporate financial discipline into platform architecture by guiding cost efficient design, platform right sizing, and lifecycle management in partnership with FinOps and platform teams.</p><p>•&nbsp;&nbsp; &nbsp;Continuously assess emerging data platform and ETL technologies, recommending updates to standards and strategy as capabilities and business needs evolve.</p><p>•&nbsp;&nbsp; &nbsp;Drive innovation in AI-powered data engineering workflows and automation.</p><p>•&nbsp;&nbsp; &nbsp;Perform other duties as assigned.</p> <p>Bachelor’s degree in Information Technology, Data Science, Computer Science, or related field; or an equivalent combination of education and experience.</p><p>•&nbsp;&nbsp; &nbsp;7+ years in database engineering with 3+ years in database architecture design and support.</p><p>Preferred Education, Additional Qualifications and Experience</p><p>•&nbsp;&nbsp; &nbsp;Master’s degree in Information Technology, Data Science, Systems Engineering, or Computer Science</p><p>•&nbsp;&nbsp; &nbsp;Familiarity with healthcare payer data domains such as claims, eligibility, provider, member, care management, utilization management, or regulatory reporting.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Experience designing API‑based data integration using Apigee</p><p>•&nbsp;&nbsp; &nbsp;Integration with enterprise systems including Salesforce, FACETS, and ServiceNow</p><p>Required Knowledge, Skills, and/or Abilities&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Experience architecting enterprise data platforms across cloud environments (Azure, Google Cloud).</p><p>•&nbsp;&nbsp; &nbsp;Deep knowledge of Snowflake as an enterprise data warehouse platform.</p><p>•&nbsp;&nbsp; &nbsp;Hands-on familiarity with modern data platforms and services (e.g. Azure Data Lake/ADLS, Fabric, Databricks, SQL Server, PostgreSQL, Oracle).</p><p>•&nbsp;&nbsp; &nbsp;Hands‑on experience with ETL/ELT orchestration platforms (Matillion).</p><p>•&nbsp;&nbsp; &nbsp;Strong hands‑on technical fluency with SQL and Python sufficient to prototype, review optimize, and guide engineering implementation of data pipelines and transformations.</p><p>•&nbsp;&nbsp; &nbsp;Ability to design analytics‑ready datasets that support reporting, operational analytics, and AI/ML use cases.</p><p>•&nbsp;&nbsp; &nbsp;Experience with data architecture patterns, including layered architectures (ingestion, transformation, repository, consumption).</p><p>•&nbsp;&nbsp; &nbsp;Experience with data modeling, analytics platforms, and data governance concepts.</p><p>•&nbsp;&nbsp; &nbsp;Ability to design data platforms with security controls by default, including access controls, encryption, data lineage, and retention.</p><p>•&nbsp;&nbsp; &nbsp;Experience integrating internal and external data sources using secure, governed ingestion methods.</p><p>•&nbsp;&nbsp; &nbsp;Ability to translate architectural standards into implementable solutions with engineering teams.</p><p>•&nbsp;&nbsp; &nbsp;Experience enabling AI/ML workloads through scalable, well‑governed data platforms.</p><p>•&nbsp;&nbsp; &nbsp;Familiarity with infrastructure‑as‑code concepts, automation, and CI/CD for data platforms.</p><p>•&nbsp;&nbsp; &nbsp;Understanding of observability, reliability, and operational readiness for data pipelines and platforms.</p><p>•&nbsp;&nbsp; &nbsp;Ability to evaluate emerging data technologies and recommend adoption based on maturity, risk, and business value.</p><p>•&nbsp;&nbsp; &nbsp;Communicate complex technical concepts to engineering with good diagramming hygiene for mutual understanding.</p><p>•&nbsp;&nbsp; &nbsp;Proficient communication and presentation skills for inter-level audiences.</p><p>•&nbsp;&nbsp; &nbsp;Comfortable in agile or waterfall methodologies.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/proarch-data-platform-architect\">https://weworkremotely.com/remote-jobs/proarch-data-platform-architect</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation",
+          "etl",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "Architect-level title",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/linkedup-career-solutions/jobs/senior-backend-engineer",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "LinkedUp Career Solutions",
+      "title": "Senior Backend Engineer",
+      "url": "https://himalayas.app/companies/linkedup-career-solutions/jobs/senior-backend-engineer?utm_source=api",
+      "posted": "2026-11-30T04:09:24.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Python-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "backend",
+          "graduate"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, docker, kubernetes",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/senior-engineer-net-full-stack",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Senior Engineer - .net Full Stack",
+      "url": "https://himalayas.app/companies/tjx/jobs/senior-engineer-net-full-stack?utm_source=api",
+      "posted": "2026-11-30T00:56:01.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        ".NET-Full-Stack-Developer",
+        ".NET-Developer",
+        "Full-Stack-Engineer",
+        "Cloud-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "react",
+          "full-stack",
+          "full stack",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): react, full-stack, full stack",
+        "senior-titled",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/ipe-staff-engineer-3",
+      "grade": "F",
+      "score": -12,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "IPE Staff Engineer(3)",
+      "url": "https://himalayas.app/companies/tjx/jobs/ipe-staff-engineer-3?utm_source=api",
+      "posted": "2026-11-30T01:01:21.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Staff-Engineer",
+        "Platform-Engineer",
+        "Integration-Engineer",
+        "Cloud-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "Staff-level title",
+        "10+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/ipe-staff-engineer-4",
+      "grade": "F",
+      "score": -22,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "IPE Staff Engineer (4)",
+      "url": "https://himalayas.app/companies/tjx/jobs/ipe-staff-engineer-4?utm_source=api",
+      "posted": "2026-11-29T21:03:40.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Staff-Engineer",
+        "Platform-Engineer",
+        "Integration-Engineer",
+        "Cloud-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker"
+        ],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: docker",
+        "Staff-level title",
+        "10+ years stated",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

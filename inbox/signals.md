@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Ripik.ai** — B | Mon, 30 Nov 2026 | Inc42: https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/ | why: sector: ai; funding: raises
+
 - [ ] **Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years** — B | Mon, 30 Nov 2026 | YourStory: https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production | why: sector: platform; funding: raised
 - [ ] **Physical AI startup Ripik.ai** — B | Mon, 30 Nov 2026 | YourStory: https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital | why: sector: ai, platform; funding: raises
 - [ ] **Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31** — C | Mon, 30 Nov 2026 | Inc42: https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/ | why: funding: funding round

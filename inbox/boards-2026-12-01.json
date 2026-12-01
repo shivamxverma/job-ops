@@ -1,0 +1,291 @@
+{
+  "pulled": "2026-12-01",
+  "scanned": 342,
+  "survived": 170,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/researchhub/jobs/founding-engineer",
+      "grade": "C",
+      "score": 60,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "ResearchHub",
+      "title": "Founding engineer",
+      "url": "https://himalayas.app/companies/researchhub/jobs/founding-engineer?utm_source=api",
+      "posted": "2026-11-30T18:56:08.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Founding-Engineer",
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Engineering-Manager",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgres",
+          "founding engineer"
+        ],
+        "weak": [
+          "react",
+          "full-stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgres, founding engineer",
+        "founding-eng seat",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer",
+      "grade": "C",
+      "score": 45,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rise Data Labs",
+      "title": "AI Training Specialist - Python/Typescript Engineer",
+      "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer?utm_source=api",
+      "posted": "2026-11-30T14:01:35.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-Training-Specialist",
+        "AI-Data-Annotator",
+        "Machine-Learning-Data-Specialist",
+        "Data-Annotator",
+        "AI-Quality-Assurance-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vispero/jobs/software-installation-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Vispero",
+      "title": "Software Installation Engineer",
+      "url": "https://himalayas.app/companies/vispero/jobs/software-installation-engineer?utm_source=api",
+      "posted": "2026-11-30T20:20:15.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Installation-Engineer",
+        "Build-Engineer",
+        "Release-Engineer",
+        "Packaging-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "c++",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack (weak): c++, platform, agentic",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/cardax/jobs/backend-blockchain-developer-cardano-plutus-plutarch-haskell",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Cardax",
+      "title": "Backend Blockchain developer Cardano - Plutus/Plutarch (Haskell)",
+      "url": "https://himalayas.app/companies/cardax/jobs/backend-blockchain-developer-cardano-plutus-plutarch-haskell?utm_source=api",
+      "posted": "2026-11-30T13:40:23.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Blockchain-Developer",
+        "Backend-Engineer",
+        "Smart-Contract-Developer",
+        "Haskell"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, platform",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel",
+      "grade": "F",
+      "score": 25,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Keepgo",
+      "title": "PHP Backend Developer (Laravel)",
+      "url": "https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel?utm_source=api",
+      "posted": "2026-11-30T22:13:37.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-PHP-Developer",
+        "PHP-Backend-Development",
+        "Backend-Web-Developer",
+        "Backend-API-Developer",
+        "Laravel-Developer",
+        "PHP-Developer",
+        "Backend-Engineer",
+        "Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer",
+          "redis",
+          "docker"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer, redis, docker",
+        "4+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/devops-engineer",
+      "grade": "F",
+      "score": 20,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "DevOps Engineer",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/devops-engineer?utm_source=api",
+      "posted": "2026-12-01T01:31:32.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "DevOps-Software-Engineer",
+        "Software-Engineer-DevOps",
+        "Cloud-DevOps-Engineer",
+        "DevOps-Solutions-Engineer",
+        "DevOps-Automation-Engineer",
+        "Infrastructure-DevOps-Engineer",
+        "AWS-DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "next.js",
+          "react",
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): next.js, react, aws",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/allye-energy/jobs/senior-controls-embedded-engineer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Allye Energy",
+      "title": "Senior Controls/Embedded Engineer",
+      "url": "https://himalayas.app/companies/allye-energy/jobs/senior-controls-embedded-engineer?utm_source=api",
+      "posted": "2026-11-30T19:53:41.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Controls-Engineer",
+        "Embedded-Software-Engineer",
+        "Software-Controls-Engineer",
+        "Embedded-Systems-Engineer",
+        "Electronics-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "c++",
+          "real-time",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, c++, real-time",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

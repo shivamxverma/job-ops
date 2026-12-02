@@ -1,0 +1,42 @@
+{
+  "pulled": "2026-12-02",
+  "scanned": 552,
+  "survived": 13,
+  "hits": [
+    {
+      "id": 123045,
+      "grade": "C",
+      "score": 61,
+      "company": "Maintouch",
+      "batch": "S23",
+      "title": "Full-Stack Engineer (Remote)",
+      "location": "Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "2+ years",
+      "salaryRange": "$45K - $205K",
+      "equityRange": "0.15% - 1.00%",
+      "skills": [
+        "TypeScript"
+      ],
+      "oneLiner": "Make more $$$ with SEO and AEO",
+      "createdAt": "15 days",
+      "lastActive": "1 day",
+      "teamSize": 15,
+      "stage": "Early",
+      "tags": [
+        "Marketing"
+      ],
+      "website": "https://maintouch.com/?utm_source=bookface&utm_medium=social&utm_campaign=profile",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
+      "companyUrl": "https://www.ycombinator.com/companies/maintouch",
+      "why": [
+        "stack: typescript",
+        "15-person team",
+        "remote",
+        "2+ years stated"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

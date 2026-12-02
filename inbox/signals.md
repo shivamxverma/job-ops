@@ -11,6 +11,15 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Soket AI** — A | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/ | why: stage: early-stage; sector: ai; funding: funding round; 📍 bengaluru
+- [ ] **NeuralGarage** — B | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/ | why: sector: ai; funding: raises
+- [ ] **Ixana** — B | Tue, 01 Dec 2026 | YourStory: https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables | why: sector: ai; funding: raises
+- [ ] **Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables** — C | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/ | why: funding: raised
+- [ ] **Mobile Retailers’ Body** — C | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/mobile-retailers-body-raises-alarm-over-smartphone-price-hikes-used-chips/ | why: funding: raises
+- [ ] **Home Loan Marketplace Ambak** — C | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/ | why: funding: raises
+- [ ] **Freyr Energy** — C | Tue, 01 Dec 2026 | YourStory: https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova | why: funding: secures
+- [ ] **SoketAI** — C | Tue, 01 Dec 2026 | YourStory: https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission | why: stage: early-stage; funding: raises
+
 - [ ] **Ripik.ai** — B | Mon, 30 Nov 2026 | Inc42: https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/ | why: sector: ai; funding: raises
 
 - [ ] **Lovable’s Indian rival to shut down; IKEA plans to double India production in 5 years** — B | Mon, 30 Nov 2026 | YourStory: https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production | why: sector: platform; funding: raised

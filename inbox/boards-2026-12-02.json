@@ -1,0 +1,892 @@
+{
+  "pulled": "2026-12-02",
+  "scanned": 307,
+  "survived": 118,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/numrah/jobs/machine-learning-engineer",
+      "grade": "B",
+      "score": 74,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Numrah",
+      "title": "Machine Learning Engineer",
+      "url": "https://himalayas.app/companies/numrah/jobs/machine-learning-engineer?utm_source=api",
+      "posted": "2026-12-01T09:44:57.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "LLM-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: docker, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "0-1 years ok",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "LLM Agent Engineer - Specialist",
+      "url": "https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist?utm_source=api",
+      "posted": "2026-12-01T08:33:39.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Agent-Engineer",
+        "LLM-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/ml-engineer-coding-agent-expert-ai-trainer",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "ML Engineer - Coding Agent Expert - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/ml-engineer-coding-agent-expert-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T15:55:35.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "AI-Coding-Agent-Specialist",
+        "AI-Training"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Full-Stack Engineer (React and Python)",
+      "url": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python?utm_source=api",
+      "posted": "2026-12-01T20:13:07.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "aws",
+          "s3",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/full-stack-developer-react-python-aws",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Full Stack Developer(React, Python & AWS)",
+      "url": "https://himalayas.app/companies/miratech/jobs/full-stack-developer-react-python-aws?utm_source=api",
+      "posted": "2026-12-01T12:52:32.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Full-Stack-Developer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "aws",
+          "s3",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/frontend-engineer-ai-coding-expert",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Frontend Engineer - AI Coding Expert",
+      "url": "https://himalayas.app/companies/mercor/jobs/frontend-engineer-ai-coding-expert?utm_source=api",
+      "posted": "2026-12-01T22:46:58.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer",
+        "UI-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-ai-trainer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Android Developer - macOS Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T04:42:09.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Android-Developer",
+        "Android-Engineer",
+        "Mobile-Software-Engineer",
+        "AI-Training"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/abstria/jobs/software-developer",
+      "grade": "D",
+      "score": 40,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Abstria",
+      "title": "Software Developer",
+      "url": "https://himalayas.app/companies/abstria/jobs/software-developer?utm_source=api",
+      "posted": "2026-12-01T22:55:26.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Software-Developer",
+        "Software-Engineer-Developer",
+        "Software-Application-Developer",
+        "Software-Applications-Developer",
+        "Software-Development",
+        "Software-Development-Specialist",
+        "Software-Engineer",
+        "Developer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "postgresql",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "mongodb",
+          "aws",
+          "ci/cd",
+          "platform",
+          "pipeline",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, postgresql, docker",
+        "4+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/raydar/jobs/machine-learning-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Raydar",
+      "title": "Machine Learning Engineer",
+      "url": "https://himalayas.app/companies/raydar/jobs/machine-learning-engineer?utm_source=api",
+      "posted": "2026-12-01T15:41:52.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "aws",
+          "full-stack",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Fraud Engineer - AI Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/fraud-engineer-ai-specialist-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T19:42:01.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Fraud-Engineering",
+        "Risk-Engineer",
+        "Trust-and-Safety-Engineer",
+        "Payments-Engineer",
+        "AI-Training"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/stagwell/jobs/senior-platform-developer-idp",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Stagwell",
+      "title": "Senior Platform Developer-IDP",
+      "url": "https://himalayas.app/companies/stagwell/jobs/senior-platform-developer-idp?utm_source=api",
+      "posted": "2026-12-01T23:51:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Platform-Engineer",
+        "Platform-Developer",
+        "Internal-Platform-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "typescript",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "ci/cd",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, typescript, kubernetes",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/yallaplay/jobs/mobile-game-developer-2961947407",
+      "grade": "D",
+      "score": 30,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "YallaPlay",
+      "title": "Mobile Game Developer",
+      "url": "https://himalayas.app/companies/yallaplay/jobs/mobile-game-developer-2961947407?utm_source=api",
+      "posted": "2026-12-01T06:34:51.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Mobile-Game-Developer",
+        "Unity-Developer",
+        "Game-Developer",
+        "Gameplay-Programmer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "ci/cd",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/c-engineer-codebase-specialist-ai-trainer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "C Engineer - Codebase Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/c-engineer-codebase-specialist-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T14:04:49.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "C#-Software-Engineer",
+        "Systems-Programmer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/c-engineer-codebase-specialist-2077859628",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "C Engineer - Codebase Specialist",
+      "url": "https://himalayas.app/companies/mercor/jobs/c-engineer-codebase-specialist-2077859628?utm_source=api",
+      "posted": "2026-12-01T05:42:46.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "C++-Developer",
+        "Systems-Programmer",
+        "Codebase-Specialist"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "c++",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): c++, platform, remote",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/mechanical-engineer-documentation-expert-ai-trainer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Mechanical Engineer - Documentation Expert - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/mechanical-engineer-documentation-expert-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T12:31:59.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Mechanical-Engineer",
+        "Civil-Engineer",
+        "Industrial-Engineer",
+        "Architectural-Documentation-Drafter",
+        "AI-Training"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/commercial-blasting-engineer-expert-ai-trainer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Commercial Blasting Engineer - Expert - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/commercial-blasting-engineer-expert-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T10:32:29.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Commercial-Blasting-Engineer",
+        "Blasting-Engineer",
+        "Explosives-Engineering",
+        "Mining-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/xperteez-technology/jobs/rust-architect-backend-developer-remote-contract-2925110888",
+      "grade": "F",
+      "score": 15,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Xperteez Technology",
+      "title": "Rust Architect / Backend Developer | Remote - Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/rust-architect-backend-developer-remote-contract-2925110888?utm_source=api",
+      "posted": "2026-12-01T17:27:56.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Rust-Developer",
+        "Backend-Engineer",
+        "Software-Architect",
+        "Backend-Architect"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer"
+        ],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer",
+        "Architect-level title",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/pitch-black-creative-canada-inc/jobs/senior-software-developer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Pitch Black Creative Canada Inc.",
+      "title": "Senior Software Developer",
+      "url": "https://himalayas.app/companies/pitch-black-creative-canada-inc/jobs/senior-software-developer?utm_source=api",
+      "posted": "2026-12-01T14:04:16.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Software-Engineer",
+        "Pipeline-Tools-Programmer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "c++",
+          "backend",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): python, c++, backend",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/embedded-systems-engineer-fpga-expert-ai-trainer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Embedded Systems Engineer - FPGA Expert - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/embedded-systems-engineer-fpga-expert-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T09:45:00.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Embedded-Systems-Engineer",
+        "Fpga-Engineer",
+        "Firmware-Engineer",
+        "Software-Engineer",
+        "Hardware-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "linux",
+          "c++",
+          "platform",
+          "real-time",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, linux, c++",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/hardware-engineer-rf-specialist-ai-trainer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Hardware Engineer - RF Specialist - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/hardware-engineer-rf-specialist-ai-trainer?utm_source=api",
+      "posted": "2026-12-01T19:17:44.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Hardware-Engineer",
+        "RF-Engineer",
+        "Electrical-Engineer",
+        "Hardware-Design-Engineer",
+        "AI-Training"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/raydar/jobs/full-stack-software-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Raydar",
+      "title": "Full-Stack Software Engineer",
+      "url": "https://himalayas.app/companies/raydar/jobs/full-stack-software-engineer?utm_source=api",
+      "posted": "2026-12-01T16:18:19.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "full-stack",
+          "full stack",
+          "backend",
+          "real-time",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+      "grade": "F",
+      "score": -6,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Sezzle",
+      "title": "Senior Data Engineer, Credit Reporting",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting",
+      "posted": "Wed, 11 Nov 2026 17:01:11 +0000",
+      "location": "<p> <strong>Headquarters:</strong> Turkey <br /><strong>URL:</strong> <a href=\"https://sezzle.com\">https://sezzle.com</a> </p> <p><strong><strong>The salary range for this role is&nbsp;</strong>$4,500 - $6,000<strong>&nbsp;per month (Gross in USD)</strong></strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:&nbsp;</strong></p> <p>We are seeking a talented and motivated, best-in-class <strong>Senior Data Engineer.</strong> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.</p> <p>This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.<br><br><strong>What You’ll Do:&nbsp;</strong></p> <ul> <li>Own recurring credit bureau furnishing operations, including data preparation,&nbsp;validation, submissions, bureau feedback, exception resolution, and&nbsp;reconciliation &nbsp;</li> <li>Build, maintain, and debug SQL transformations, Python scripts, and data&nbsp;pipelines that produce credit reporting data</li> <li>Trace discrepancies from account activity and source records through&nbsp;transformation logic to furnished outputs; identify root causes and implement&nbsp;lasting fixes &nbsp;</li> <li>Investigate escalations from Customer Service, explain what happened to&nbsp;account data and what should be reported under approved policies, and&nbsp;provide evidence to support their dispute responses &nbsp;</li> <li>Identify all accounts affected by reporting defects, implement corrections and &nbsp;controlled reprocessing, and verify the resulting reporting outcomes &nbsp;</li> <li>Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &nbsp;</li> <li>Partner with Engineering on defects in production services or the consumer&nbsp;app, providing reproducible examples, affected-account analysis, and clear&nbsp;requirements; validate fixes through the reporting pipeline &nbsp;</li> <li>Work with Compliance to translate approved reporting requirements into&nbsp;technical rules and escalate ambiguous reporting scenarios &nbsp;</li> <li>Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &nbsp;</li> </ul> <p><strong>What We Look For:</strong>&nbsp;</p> <ul> <li>Degree in computer science, engineering, data science, or a related quantitative discipline</li> <li>5+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows</li> <li>Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic</li> <li>Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes</li> <li>Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&nbsp;</li> <li>Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows</li> <li>Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence</li> <li>Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&nbsp;</li> <li>Fluent in English</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> </ul> <p><strong>Preferred Knowledge and Skills:</strong></p> <ul> <li> <div>Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams</div> </li> <li> <div>Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools</div> <div></div> </li> <li> <div>Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL</div> </li> </ul> <p><strong>The Tech You’ll Work With:</strong></p> <ul> <li>Python</li> <li>Redshift, PostgreSQL</li> <li>Data build tool (dbt)&nbsp;</li> <li>WS, G Suite, Mac</li> <li>Coding agents Claude, ChatGPT</li> </ul> <p><strong>Interview Process:</strong></p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Interview with recruiters (30 min)</li> <li>Online coding assessment focused on SQL, Python, and debugging</li> <li>Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.</li> <li>Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.</li> <li>Offer</li> </ul> <p><strong>About You:&nbsp;</strong></p> <ul> <li><strong>You have relentlessly high standards</strong> - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.</li> <li><strong>You’re not bound by convention</strong> - your success—and much of the fun—lies in developing new ways to do things</li> <li><strong>You need action</strong> - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.</li> <li><strong>You earn trust</strong> - you listen attentively, speak candidly, and treat others respectfully.</li> <li><strong>You have backbone; disagree, then commit </strong>- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.</li> <li><strong>You deliver results </strong>- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.</li> </ul> <p><strong>What Makes Working at Sezzle Awesome?&nbsp;</strong></p> <p>At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.</p> <p>#Li-remote #Full-time</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting\">https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "senior-titled",
+        "5+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    }
+  ]
+}

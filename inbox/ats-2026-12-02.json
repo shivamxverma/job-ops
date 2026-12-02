@@ -1,0 +1,41 @@
+{
+  "pulled": "2026-12-02",
+  "scanned": 874,
+  "survived": 62,
+  "hits": [
+    {
+      "id": "lever:Wayground:bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "grade": "B",
+      "score": 78,
+      "source": "lever (seed list)",
+      "company": "Quizizz",
+      "domain": "quizizz.com",
+      "title": "Software Engineer, Intern",
+      "url": "https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18",
+      "posted": "2026-12-01T10:39:02.464Z",
+      "location": "Bangalore",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, llm, rag",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

@@ -162,6 +162,16 @@
   "50488627": 322,
   "50495944": 328,
   "50508598": 331,
+  "50717528": 398,
+  "50718717": 397,
+  "50719210": 396,
+  "50720036": 395,
+  "50722404": 394,
+  "50723126": 393,
+  "50723179": 392,
+  "50723353": 391,
+  "50723810": 390,
+  "50724367": 389,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -405,5 +415,10 @@
   "boards:him:https://himalayas.app/companies/infohedron-consulting/jobs/java-developer": 385,
   "boards:him:https://himalayas.app/companies/evnek-technologies/jobs/forward-deployed-engineer": 386,
   "boards:him:https://himalayas.app/companies/trackier/jobs/machine-learning-engineer-founding-ml-hire": 387,
-  "boards:him:https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810": 388
+  "boards:him:https://himalayas.app/companies/bjak/jobs/ai-security-engineer-9794154810": 388,
+  "boards:him:https://himalayas.app/companies/numrah/jobs/machine-learning-engineer": 399,
+  "boards:him:https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist": 400,
+  "boards:him:https://himalayas.app/companies/mercor/jobs/ml-engineer-coding-agent-expert-ai-trainer": 401,
+  "ats:lever:Wayground:bceb284f-56bd-48a1-9c46-dec05d28dc18": 402,
+  "sig:https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/": 403
 }

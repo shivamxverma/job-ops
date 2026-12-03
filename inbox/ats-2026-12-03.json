@@ -1,0 +1,79 @@
+{
+  "pulled": "2026-12-03",
+  "scanned": 879,
+  "survived": 64,
+  "hits": [
+    {
+      "id": "greenhouse:devrev:6270802004",
+      "grade": "F",
+      "score": 68,
+      "source": "greenhouse (seed list)",
+      "company": "Devrev",
+      "domain": "devrev.ai",
+      "title": "Senior Solution Engineer",
+      "url": "https://job-boards.greenhouse.io/devrev/jobs/6270802004",
+      "posted": "2026-12-02T09:47:36-05:00",
+      "location": "Mumbai, India",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "rag"
+        ],
+        "weak": [
+          "platform",
+          "real-time",
+          "etl",
+          "pipeline",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: rag",
+        "story fit: Hireflow/klimb.io AI metering (rag)",
+        "non-eng title: Solution Engineer",
+        "non-engineering seat",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "ashby:sarvam:15f54391-eff9-4775-9846-76449ec615b4",
+      "grade": "C",
+      "score": 48,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Staff Engineer, Security Architecture",
+      "url": "https://jobs.ashbyhq.com/sarvam/15f54391-eff9-4775-9846-76449ec615b4",
+      "posted": "2026-12-02T05:58:45.229+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "cloudflare",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "Staff-level title",
+        "reachable: India-based",
+        "posted 1d ago"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,14 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **HandyPanda** — A | Wed, 02 Dec 2026 | YourStory: https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund | why: stage: early-stage; sector: platform; funding: raises
+- [ ] **Student Accommodation Startup EzStays Nets $2 Mn Ahead Of SME IPO** — C | Wed, 02 Dec 2026 | Inc42: https://inc42.com/buzz/student-accommodation-startup-ezstays-nets-2-mn-ahead-of-sme-ipo/ | why: stage: late-stage; funding: raised
+- [ ] **FarMart** — C | Thu, 03 Dec 2026 | YourStory: https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds | why: stage: late-stage; sector: artificial intelligence; funding: raises
+- [ ] **Inflexor Ventures** — C | Wed, 02 Dec 2026 | YourStory: https://yourstory.com/2026/12/inflexor-ventures-secures-commitment-aiib-rs-1250-cr-fund-iii | why: funding: secures
+- [ ] **FarMart Nets $35 Mn To Scale AI Stack** — D | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/ | why: stage: late-stage; sector: ai; funding: raised
+- [ ] **D2C Perfume Brand Secret Alchemist** — D | Wed, 02 Dec 2026 | Inc42: https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/ | why: funding: raises
+- [ ] **Baaz** — D | Wed, 02 Dec 2026 | Inc42: https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/ | why: funding: raises; 📍 bengaluru
+
 - [ ] **Soket AI** — A | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/ | why: stage: early-stage; sector: ai; funding: funding round; 📍 bengaluru
 - [ ] **NeuralGarage** — B | Tue, 01 Dec 2026 | Inc42: https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/ | why: sector: ai; funding: raises
 - [ ] **Ixana** — B | Tue, 01 Dec 2026 | YourStory: https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables | why: sector: ai; funding: raises

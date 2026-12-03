@@ -1,0 +1,37 @@
+{
+  "pulled": "2026-12-03",
+  "windowDays": 30,
+  "scanned": 18,
+  "hits": [
+    {
+      "id": "50727977",
+      "grade": "C",
+      "score": 47,
+      "company": "Autostep (YC P26)",
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "jobUrl": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "javascript",
+          "platform"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "why": [
+        "stack: llm",
+        "story fit (ai, llm)",
+        "geo: unknown"
+      ],
+      "source": "hn-jobs-external",
+      "hnUrl": "https://news.ycombinator.com/item?id=50727977",
+      "hnPosted": "2026-12-02T12:00:58Z",
+      "excerpt": "Dover You need to enable JavaScript to run this app. Dover This is the Dover web app, where hiring teams and recruiters sign in. Dover is a recruiting platform: a free AI-powered applicant tracking system (ATS) and a marketplace of vetted fractional recruiters and experts. Dover website Pricing Free ATS Fractional recruiters Job board Dover MCP: run hiring from Claude, ChatGPT or Cursor Help cente"
+    }
+  ]
+}

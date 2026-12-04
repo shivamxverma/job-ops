@@ -1,0 +1,451 @@
+{
+  "pulled": "2026-12-05",
+  "scanned": 362,
+  "survived": 180,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/qc-packaging-engineer",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "QC Packaging Engineer",
+      "url": "https://himalayas.app/companies/turing/jobs/qc-packaging-engineer?utm_source=api",
+      "posted": "2026-12-04T10:27:35.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Quality-Control-Engineer",
+        "AI-Data-Evaluator",
+        "Technical-Project-Lead",
+        "Software-Engineer",
+        "AI-Verification-Analyst"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sailpoint/jobs/ai-and-salesforce-engineer",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SailPoint",
+      "title": "AI and Salesforce Engineer",
+      "url": "https://himalayas.app/companies/sailpoint/jobs/ai-and-salesforce-engineer?utm_source=api",
+      "posted": "2026-12-04T11:19:47.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Salesforce-Engineer",
+        "Salesforce-Platform-Engineer",
+        "AI-Platform-Engineer",
+        "Salesforce-Developer",
+        "Enterprise-Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "node.js",
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "backend",
+          "platform",
+          "automation",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/proximity-works/jobs/principal-engineer-applied-ai-data",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Proximity Works",
+      "title": "Principal Engineer - Applied AI & Data",
+      "url": "https://himalayas.app/companies/proximity-works/jobs/principal-engineer-applied-ai-data?utm_source=api",
+      "posted": "2026-12-04T17:18:06.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Principal-Software-Engineer",
+        "Data-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "Principal-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – C++ (LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation?utm_source=api",
+      "posted": "2026-12-04T08:53:15.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "C#-Software-Engineer",
+        "ML-Evaluation-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "c++",
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nagarro/jobs/senior-staff-engineer-generative-ai-7731617599",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Nagarro",
+      "title": "Senior Staff Engineer, Generative AI",
+      "url": "https://himalayas.app/companies/nagarro/jobs/senior-staff-engineer-generative-ai-7731617599?utm_source=api",
+      "posted": "2026-12-04T17:53:28.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Generative-AI-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "fastapi",
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "ci/cd",
+          "infra",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: fastapi, docker, kubernetes, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/empower-com/jobs/engineer-ai-ml",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Empower",
+      "title": "Engineer AI/ML",
+      "url": "https://himalayas.app/companies/empower-com/jobs/engineer-ai-ml?utm_source=api",
+      "posted": "2026-12-04T07:16:26.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-ML-Engineer",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "Data-Scientist",
+        "MLOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): python, aws, platform",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241",
+      "grade": "F",
+      "score": 25,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Xperteez Technology",
+      "title": "Sr. Full-Stack Software Engineer | Remote - Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241?utm_source=api",
+      "posted": "2026-12-04T19:10:02.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Frontend-Engineer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "full-stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/insightsoftware/jobs/sr-ai-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "insightsoftware",
+      "title": "Sr. AI Engineer",
+      "url": "https://himalayas.app/companies/insightsoftware/jobs/sr-ai-engineer?utm_source=api",
+      "posted": "2026-12-04T17:25:43.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "AI-Platform-Engineer",
+        "Machine-Learning-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, ai agent",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nagarro/jobs/associate-principal-engineer-ai-architect",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Nagarro",
+      "title": "Associate Principal Engineer, AI Architect",
+      "url": "https://himalayas.app/companies/nagarro/jobs/associate-principal-engineer-ai-architect?utm_source=api",
+      "posted": "2026-12-04T06:49:55.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Architect",
+        "AI-Engineer",
+        "AI-Solutions-Architect",
+        "Principal-Software-Engineer",
+        "Enterprise-Architect"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "node.js",
+          "fastapi",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "agentic",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, node.js, fastapi, llm",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Principal-level title",
+        "9+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/newrocket/jobs/ai-ml-architect-1705299674",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "NewRocket",
+      "title": "AI/ML Architect",
+      "url": "https://himalayas.app/companies/newrocket/jobs/ai-ml-architect-1705299674?utm_source=api",
+      "posted": "2026-12-04T20:39:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-ML-Architect",
+        "Machine-Learning-Architect",
+        "Artificial-Intelligence-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "mongodb",
+          "aws",
+          "s3",
+          "platform",
+          "real-time",
+          "automation",
+          "etl",
+          "pipeline",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: postgresql, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "Architect-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

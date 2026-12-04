@@ -11,6 +11,9 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Gaurav Munjal’s New Consumer AI Startup Magic** — B | Fri, 04 Dec 2026 | Inc42: https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/ | why: sector: ai; funding: raises
+- [ ] **Isomorph** — C | Fri, 04 Dec 2026 | YourStory: https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global | why: stage: early-stage; funding: raises; 📍 bengaluru
+
 - [ ] **AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts** — A | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/ | why: stage: early-stage; sector: ai; funding: raised
 - [ ] **Quantum Crisis: Why Are Big Tech Giants Panicking Over Encryption?** — B | Fri, 04 Dec 2026 | Inc42: https://inc42.com/buzz/quantum-crisis-why-are-big-tech-giants-panicking-over-encryption/ | why: sector: ai; funding: raised
 - [ ] **Anubal Fusion** — B | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/ | why: sector: deeptech; funding: raised

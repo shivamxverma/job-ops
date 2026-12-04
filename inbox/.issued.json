@@ -190,6 +190,8 @@
   "50743521": 424,
   "50748231": 423,
   "50749969": 422,
+  "50759755": 438,
+  "50763415": 437,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -453,5 +455,15 @@
   "boards:him:https://himalayas.app/companies/sme-careers/jobs/go-engineer": 433,
   "boards:him:https://himalayas.app/companies/sme-careers/jobs/rust-engineer": 434,
   "boards:him:https://himalayas.app/companies/sme-careers/jobs/ruby-engineer": 435,
-  "sig:https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/": 436
+  "sig:https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/": 436,
+  "boards:him:https://himalayas.app/companies/gusti-leder-gmbh/jobs/integration-automation-developer-ai-remote-india": 439,
+  "boards:him:https://himalayas.app/companies/bjak/jobs/backend-developer-496816498": 440,
+  "boards:him:https://himalayas.app/companies/sme-careers/jobs/kotlin-engineer": 441,
+  "boards:him:https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react": 442,
+  "boards:him:https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512": 443,
+  "boards:him:https://himalayas.app/companies/sme-careers/jobs/swift-engineer": 444,
+  "boards:him:https://himalayas.app/companies/sme-careers/jobs/angular-engineer": 445,
+  "boards:him:https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python": 446,
+  "boards:him:https://himalayas.app/companies/sme-careers/jobs/r-engineer": 447,
+  "boards:him:https://himalayas.app/companies/turing/jobs/qc-packaging-engineer": 448
 }

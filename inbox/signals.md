@@ -11,6 +11,13 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts** — A | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/ | why: stage: early-stage; sector: ai; funding: raised
+- [ ] **Quantum Crisis: Why Are Big Tech Giants Panicking Over Encryption?** — B | Fri, 04 Dec 2026 | Inc42: https://inc42.com/buzz/quantum-crisis-why-are-big-tech-giants-panicking-over-encryption/ | why: sector: ai; funding: raised
+- [ ] **Anubal Fusion** — B | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/ | why: sector: deeptech; funding: raised
+- [ ] **SUK-M** — C | Fri, 04 Dec 2026 | Inc42: https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users/ | why: funding: bags
+- [ ] **Travelstack** — C | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/ | why: stage: late-stage; funding: raises
+- [ ] **Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob** — C | Thu, 03 Dec 2026 | Inc42: https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/ | why: funding: raises
+
 - [ ] **HandyPanda** — A | Wed, 02 Dec 2026 | YourStory: https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund | why: stage: early-stage; sector: platform; funding: raises
 - [ ] **Student Accommodation Startup EzStays Nets $2 Mn Ahead Of SME IPO** — C | Wed, 02 Dec 2026 | Inc42: https://inc42.com/buzz/student-accommodation-startup-ezstays-nets-2-mn-ahead-of-sme-ipo/ | why: stage: late-stage; funding: raised
 - [ ] **FarMart** — C | Thu, 03 Dec 2026 | YourStory: https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds | why: stage: late-stage; sector: artificial intelligence; funding: raises

@@ -1,0 +1,2562 @@
+{
+  "pulled": "2026-12-04",
+  "scanned": 364,
+  "survived": 175,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/sailpoint/jobs/salesforce-and-ai-developer",
+      "grade": "A",
+      "score": 82,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SailPoint",
+      "title": "Salesforce and AI Developer",
+      "url": "https://himalayas.app/companies/sailpoint/jobs/salesforce-and-ai-developer?utm_source=api",
+      "posted": "2026-12-04T02:26:56.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "AI-Developer",
+        "Salesforce-Developer",
+        "AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgresql",
+          "redis",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "aws",
+          "platform",
+          "automation",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgresql, redis, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/epic/jobs/qa-engineer",
+      "grade": "A",
+      "score": 82,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Epic",
+      "title": "QA Engineer",
+      "url": "https://himalayas.app/companies/epic/jobs/qa-engineer?utm_source=api",
+      "posted": "2026-12-03T11:10:43.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "QA-Engineer",
+        "Software-Quality-Assurance-Engineer",
+        "Test-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "developer tools",
+          "playwright"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: developer tools, playwright",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Applied AI Engineer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242?utm_source=api",
+      "posted": "2026-12-04T03:34:48.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Applied-AI-Agent-Engineer",
+        "Applied-AI-Engineer",
+        "AI-Agent-Engineer",
+        "Financial-AI-Engineering",
+        "Applied-AI-ML-Engineer",
+        "AI-Application-Engineer",
+        "Applied-AI-Engineering",
+        "AI-Agents-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "automation",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Lifted (an Upwork Company)",
+      "title": "#106 - Backend Software Engineer - Java/Kotlin, AWS & GraphQL",
+      "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127?utm_source=api",
+      "posted": "2026-12-03T12:34:11.000Z",
+      "location": "American Samoa, Anguilla, Antigua and Barbuda, Argentina, Aruba, Australia, Bahamas, Bangladesh, Barbados, Belize, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, British Indian Ocean Territory, Brunei Darussalam, Cambodia, Cayman Islands, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Fiji, French Polynesia, Grenada, Guam, Guatemala, Guyana, Haiti, Honduras, Hong Kong, India, Indonesia, Jamaica, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Mexico, Micronesia, Federated States of, Mongolia, Montserrat, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Nicaragua, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Puerto Rico, Russian Federation, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, Singapore, Solomon Islands, South Georgia and the South Sandwich Islands, South Korea, Sri Lanka, Suriname, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Trinidad and Tobago, Turks and Caicos Islands, Tuvalu, United States Minor Outlying Islands, Uruguay, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include British Indian Ocean Territory/India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Cloud-Engineer",
+        "Java-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kafka"
+        ],
+        "weak": [
+          "mongodb",
+          "aws",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kafka",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "reachable: restrictions include British Indian Ocean Territory/India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-7997581479",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Applied AI Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-7997581479?utm_source=api",
+      "posted": "2026-12-04T02:18:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Applied-AI-Engineer",
+        "Applied-AI-ML-Engineer",
+        "Applied-AI-Agent-Engineer",
+        "AI-Application-Engineer",
+        "AI-Applications-Engineer",
+        "Applied-AI-Engineering",
+        "Applied-Machine-Learning-Engineer",
+        "AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "platform",
+          "automation",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/javascript-engineer",
+      "grade": "B",
+      "score": 73,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "JavaScript Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/javascript-engineer?utm_source=api",
+      "posted": "2026-12-03T01:12:52.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "JavaScript-Developer",
+        "Frontend-Engineer",
+        "Software-Engineer",
+        "AI-Data-Trainer",
+        "Code-Reviewer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "javascript",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/kantiv-formerly-joist-ai/jobs/agentic-systems-engineer-2231201786",
+      "grade": "B",
+      "score": 73,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Kantiv (formerly Joist AI)",
+      "title": "Agentic Systems Engineer",
+      "url": "https://himalayas.app/companies/kantiv-formerly-joist-ai/jobs/agentic-systems-engineer-2231201786?utm_source=api",
+      "posted": "2026-12-04T01:34:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Agentic-Systems-Engineer",
+        "Agentic-Systems-Developer",
+        "Agentic-Systems-Engineering",
+        "Agentic-AI-Engineer",
+        "Agent-Systems-Engineering",
+        "AI-Agentic-Engineer",
+        "Multi-Agent-Systems-Engineer",
+        "Agentic-Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/go-engineer",
+      "grade": "B",
+      "score": 72,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Go Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/go-engineer?utm_source=api",
+      "posted": "2026-12-03T10:56:20.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Go-Engineer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "AI-Data-Trainer",
+        "AI-Evaluation-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/rust-engineer",
+      "grade": "B",
+      "score": 72,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Rust Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/rust-engineer?utm_source=api",
+      "posted": "2026-12-03T03:23:35.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Rust-Engineers",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Systems-Programmer",
+        "AI-Data-Trainer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/ruby-engineer",
+      "grade": "B",
+      "score": 72,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Ruby Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/ruby-engineer?utm_source=api",
+      "posted": "2026-12-03T03:39:41.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Ruby-Developer",
+        "Ruby-On-Rails-Engineer",
+        "Software-Engineer",
+        "AI-Data-Trainer",
+        "Code-Review-Analyst"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/gusti-leder-gmbh/jobs/integration-automation-developer-ai-remote-india",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Gusti Leder GmbH",
+      "title": "Integration & Automation Developer (AI) | Remote (India)",
+      "url": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/integration-automation-developer-ai-remote-india?utm_source=api",
+      "posted": "2026-12-03T03:52:50.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Integration-and-Automation-Engineer",
+        "Software-Developer",
+        "Backend-Engineer",
+        "API-Integration-Developer",
+        "Systems-Integration-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/backend-developer-496816498",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Backend Developer",
+      "url": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498?utm_source=api",
+      "posted": "2026-12-04T03:03:47.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Web-Developer",
+        "Backend-API-Developer",
+        "Backend-Engineer",
+        "Backend-Development",
+        "Backend-Platform-Developer",
+        "Backend-Systems-Developer",
+        "Software-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "backend developer"
+        ],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, backend developer",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/kotlin-engineer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Kotlin Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/kotlin-engineer?utm_source=api",
+      "posted": "2026-12-03T14:05:03.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Kotlin-Engineer",
+        "Android-Engineer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "AI-Model-Evaluation-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Full Stack Engineer (Node.js and React)",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api",
+      "posted": "2026-12-03T11:56:19.000Z",
+      "location": "Germany, India, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Software-Engineer",
+        "AI-Training-Data-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "postgresql",
+          "playwright"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "mongodb",
+          "prisma",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, postgresql, playwright",
+        "story fit: Hireflow/klimb.io AI metering (playwright)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "ePlus inc.",
+      "title": "Agentic AI Developer, Req #1512",
+      "url": "https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512?utm_source=api",
+      "posted": "2026-12-03T23:27:57.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Agentic-AI-Developer",
+        "AI-Developer",
+        "Software-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "automation",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/swift-engineer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Swift Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/swift-engineer?utm_source=api",
+      "posted": "2026-12-03T04:56:11.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Swift-Developer",
+        "iOS-Developer",
+        "Mobile-Software-Engineer",
+        "Mobile-Application-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/angular-engineer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Angular Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/angular-engineer?utm_source=api",
+      "posted": "2026-12-03T03:33:30.000Z",
+      "location": "Germany, India, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Frontend-Engineer",
+        "Angular-Engineer",
+        "Web-Developer",
+        "Front-End-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "playwright"
+        ],
+        "weak": [
+          "ci/cd",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, playwright",
+        "story fit: Hireflow/klimb.io AI metering (playwright)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Microcom",
+      "title": "Generative AI Engineer – LLM, RAG, Python",
+      "url": "https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python?utm_source=api",
+      "posted": "2026-12-02T21:37:17.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Generative-AI-Engineer",
+        "Generative-AI-Platform-Engineer",
+        "Generative-AI-Developer",
+        "AI-LLM-Engineer",
+        "Generative-AI-Engineering",
+        "AI-Engineer",
+        "LLM-Engineer",
+        "Applied-AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "automation",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/r-engineer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "R Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/r-engineer?utm_source=api",
+      "posted": "2026-12-03T07:48:32.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Engineer",
+        "Data-Scientist",
+        "Statistician",
+        "Quantitative-Analyst",
+        "Data-Analyst"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1138468",
+      "grade": "F",
+      "score": 60,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "ClickHouse",
+      "title": "Commercial Solutions Architect - France",
+      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-france-clickhouse-1138468",
+      "posted": "2026-12-02T18:00:24+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "customer support"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": []
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "non-eng title: Solutions Architect",
+        "non-engineering seat",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/typescript-engineer",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "TypeScript Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/typescript-engineer?utm_source=api",
+      "posted": "2026-12-03T12:19:17.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "TypeScript-Engineer",
+        "Software-Engineer",
+        "Frontend-Engineer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "C# Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/c-engineer-364472060?utm_source=api",
+      "posted": "2026-12-03T08:55:43.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "C++-Engineer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Web-Developer",
+        "AI-Data-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql",
+          "docker"
+        ],
+        "weak": [
+          "ci/cd",
+          "c++",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql, docker",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/scala-engineer",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Scala Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/scala-engineer?utm_source=api",
+      "posted": "2026-12-03T06:57:18.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Scala-Engineer",
+        "Backend-Engineer",
+        "Distributed-Systems-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "ci/cd",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alignerr",
+      "title": "Frontend TypeScript Engineer",
+      "url": "https://himalayas.app/companies/alignerr/jobs/frontend-typescript-engineer?utm_source=api",
+      "posted": "2026-12-03T20:24:01.000Z",
+      "location": "Australia, Brazil, Canada, Germany, India, Netherlands, Poland, Singapore, United Kingdom, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Frontend-Engineer",
+        "Typescript-Developer",
+        "Front-End-Developer",
+        "Web-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/centurylink/jobs/sr-ai-engineer-consultant-i-india-home-in-560094",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "CenturyLink",
+      "title": "SR AI ENGINEER CONSULTANT I-INDIA (HOME, IN, 560094)",
+      "url": "https://himalayas.app/companies/centurylink/jobs/sr-ai-engineer-consultant-i-india-home-in-560094?utm_source=api",
+      "posted": "2026-12-03T11:56:21.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Generative-AI-Engineer",
+        "AI-Consultant"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "agentic",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/full-stack-engineer-945107784",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Full Stack Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/full-stack-engineer-945107784?utm_source=api",
+      "posted": "2026-12-04T01:33:02.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Full-Stack-Engineering",
+        "Full-Stack-Web-Developer",
+        "Full-Stack-Developer",
+        "Full-Stack-Product-Engineer",
+        "Full-Stack-Software-Engineering",
+        "Full-Stack-JavaScript-Engineer",
+        "Full-Stack-Software-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "next.js",
+          "react",
+          "javascript",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): next.js, react, javascript",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alignerr",
+      "title": "Software Engineer - Machine Learning",
+      "url": "https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning?utm_source=api",
+      "posted": "2026-12-03T23:59:56.000Z",
+      "location": "Australia, Brazil, Canada, Germany, India, Netherlands, Poland, United Kingdom, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "MLOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, pipeline, remote",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/large-codebases-and-frameworks-swe",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Large Codebases and Frameworks (SWE)",
+      "url": "https://himalayas.app/companies/micro1/jobs/large-codebases-and-frameworks-swe?utm_source=api",
+      "posted": "2026-12-03T21:01:21.000Z",
+      "location": "",
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Software-Developer",
+        "Software-Architect"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "reachable: remote worldwide",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alignerr/jobs/software-engineer-task-author",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alignerr",
+      "title": "Software Engineer Task Author",
+      "url": "https://himalayas.app/companies/alignerr/jobs/software-engineer-task-author?utm_source=api",
+      "posted": "2026-12-03T12:24:31.000Z",
+      "location": "Canada, Germany, India, United Kingdom, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Task-Author",
+        "Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, ai agent",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/applied-systems/jobs/data-migration-engineer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Applied Systems",
+      "title": "Data Migration Engineer",
+      "url": "https://himalayas.app/companies/applied-systems/jobs/data-migration-engineer?utm_source=api",
+      "posted": "2026-12-02T23:39:50.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Migration-Engineer",
+        "Data-Engineer",
+        "ETL-Engineer",
+        "Database-Engineer",
+        "Cloud-Data-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation",
+          "etl"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation, etl",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/android-developer-ai-finance-agent-1166450862",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Android Developer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/android-developer-ai-finance-agent-1166450862?utm_source=api",
+      "posted": "2026-12-04T02:43:50.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Android-AI-Agent-Developer",
+        "AI-Agent-Developer",
+        "AI-Finance-Development",
+        "AI-Agents-Developer",
+        "Finance-Developer",
+        "AI-Agentic-Developer",
+        "Android-Developer",
+        "AI-Agent-Development"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, platform, agentic",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/ios-developer-ai-finance-agent-9193163772",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "iOS Developer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/ios-developer-ai-finance-agent-9193163772?utm_source=api",
+      "posted": "2026-12-04T01:43:06.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "iOS-Developer",
+        "AI-Agent-Developer",
+        "AI-Agents-Developer",
+        "AI-Agentic-Developer",
+        "AI-Agent-Engineer",
+        "AI-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, platform, agentic",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/php-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "PHP Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/php-engineer?utm_source=api",
+      "posted": "2026-12-03T02:06:49.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "PHP-Engineer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Web-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "ci/cd",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/react-native-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "React Native Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/react-native-engineer?utm_source=api",
+      "posted": "2026-12-03T02:05:10.000Z",
+      "location": "Germany, India, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "React-Native-Engineer",
+        "Mobile-Software-Engineer",
+        "Frontend-Engineer",
+        "React-Engineer",
+        "Mobile-Application-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "ci/cd",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/production-service-engineer-ii-7184686937",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Production Service Engineer II",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/production-service-engineer-ii-7184686937?utm_source=api",
+      "posted": "2026-12-04T00:46:05.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Production-Services-Engineer",
+        "Systems-Engineer",
+        "Site-Reliability-Engineer",
+        "Network-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "linux",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): linux, platform",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/matrix-global/jobs/java-backend-developer",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Matrix Global",
+      "title": "Java Backend Developer",
+      "url": "https://himalayas.app/companies/matrix-global/jobs/java-backend-developer?utm_source=api",
+      "posted": "2026-12-03T10:13:30.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Java-Backend-Developer",
+        "Software-Engineer",
+        "Distributed-Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "backend developer",
+          "distributed systems",
+          "node.js",
+          "postgresql",
+          "kafka",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "real-time",
+          "pipeline",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, backend developer, distributed systems, node.js",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Senior Software Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-software-engineer-320247539?utm_source=api",
+      "posted": "2026-12-03T20:23:44.000Z",
+      "location": "",
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "tags": [
+        "Principal-Engineer",
+        "Software-Engineer",
+        "Developer",
+        "Software-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "docker"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "c++",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, docker",
+        "senior-titled",
+        "reachable: remote worldwide",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alignerr/jobs/software-engineer-ai-code-ranking",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alignerr",
+      "title": "Software Engineer — AI Code Ranking",
+      "url": "https://himalayas.app/companies/alignerr/jobs/software-engineer-ai-code-ranking?utm_source=api",
+      "posted": "2026-12-03T04:19:06.000Z",
+      "location": "Argentina, Brazil, Canada, Germany, India, Poland, Romania, Turkey, United Kingdom, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Software-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "c++",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/20four7va/jobs/i-cpt-0001-php-developer-wordpress",
+      "grade": "D",
+      "score": 30,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "20four7VA",
+      "title": "I-CPT-0001 PHP Developer (WordPress)",
+      "url": "https://himalayas.app/companies/20four7va/jobs/i-cpt-0001-php-developer-wordpress?utm_source=api",
+      "posted": "2026-12-03T11:02:52.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "PHP-Developer",
+        "WordPress-Developer",
+        "Web-Developer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, remote",
+        "2+ years stated",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/android-software-engineer-ai-finance-agent-4310590505",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Android Software Engineer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/android-software-engineer-ai-finance-agent-4310590505?utm_source=api",
+      "posted": "2026-12-04T01:45:59.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Android-AI-Agent-Developer",
+        "Android-Software-Engineer",
+        "Android-Engineer",
+        "AI-Agent-Engineer",
+        "AI-Agents-Engineer",
+        "Fintech-Software-Engineer",
+        "Financial-Software-Engineer",
+        "AI-ML-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, platform",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/c-engineer-8080509963",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "C++ Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/c-engineer-8080509963?utm_source=api",
+      "posted": "2026-12-03T10:27:28.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "C++-Engineer",
+        "Software-Engineer",
+        "Systems-Programmer",
+        "Contract-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "c++",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, c++, remote",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/c-engineer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "C Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/c-engineer?utm_source=api",
+      "posted": "2026-12-03T03:25:07.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "C++-Engineer",
+        "Systems-Software-Engineer",
+        "Embedded-Software-Engineer",
+        "Software-Developer",
+        "Programming-Language-Specialist"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "c++",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, c++, remote",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/android-engineer-kotlin-and-java",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Android Engineer (Kotlin and Java)",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/android-engineer-kotlin-and-java?utm_source=api",
+      "posted": "2026-12-03T02:02:36.000Z",
+      "location": "Bangladesh, Bhutan, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Android-Engineer",
+        "Mobile-Software-Engineer",
+        "Android-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, remote",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/ios-engineer-swift-and-objective-c",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "iOS Engineer (Swift and Objective-C)",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/ios-engineer-swift-and-objective-c?utm_source=api",
+      "posted": "2026-12-02T21:29:19.000Z",
+      "location": "Germany, India, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "iOS-Developer",
+        "Mobile-Software-Engineer",
+        "Software-Engineer",
+        "Mobile-Application-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, remote",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/mobile-application-developer-ai-finance-agent-5789635943",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Mobile Application Developer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/mobile-application-developer-ai-finance-agent-5789635943?utm_source=api",
+      "posted": "2026-12-04T03:21:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Agents-Developer",
+        "Mobile-AI-Developer",
+        "AI-Agent-Developer",
+        "AI-Application-Developer",
+        "Android-AI-Agent-Developer",
+        "AI-ML-Application-Developer",
+        "Mobile-Application-Developer",
+        "Mobile-AI-Development"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, platform",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/mobile-engineer-ai-finance-agent-2012143797",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Mobile Engineer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/mobile-engineer-ai-finance-agent-2012143797?utm_source=api",
+      "posted": "2026-12-04T02:32:56.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Mobile-Engineer",
+        "Mobile-AI-Engineering",
+        "Mobile-Engineer-(Android)",
+        "AI-Agent-Engineer",
+        "Agent-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): backend, platform, remote",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138496",
+      "grade": "F",
+      "score": 20,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Grafana Labs",
+      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
+      "posted": "2026-12-03T06:00:21+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785",
+      "grade": "F",
+      "score": 20,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "RevenueBase Inc",
+      "title": "Data Engineer",
+      "url": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-707653785?utm_source=api",
+      "posted": "2026-12-04T02:00:43.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering",
+        "Data-Engineering-Software-Engineer",
+        "Data-Engineering-Specialist",
+        "AI-Data-Engineer",
+        "Dataset-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "platform",
+          "automation",
+          "etl",
+          "pipeline",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, aws, s3",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tilt-com/jobs/senior-backend-engineer-apac",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Tilt",
+      "title": "Senior Backend Engineer, APAC",
+      "url": "https://himalayas.app/companies/tilt-com/jobs/senior-backend-engineer-apac?utm_source=api",
+      "posted": "2026-12-04T03:26:27.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineering",
+        "Java-Backend-Engineer",
+        "Backend-Engineer-(Java-Kotlin)",
+        "Backend-Engineer",
+        "AI-Backend-Engineer",
+        "Backend-Engineer-(Fintech)"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "real-time"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/pairsoft/jobs/senior-software-engineer-net-full-stack-developer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "PairSoft",
+      "title": "Senior Software Engineer (.Net Full Stack Developer)",
+      "url": "https://himalayas.app/companies/pairsoft/jobs/senior-software-engineer-net-full-stack-developer?utm_source=api",
+      "posted": "2026-12-03T21:50:23.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Full-Stack-Developer",
+        ".NET-Developer",
+        "Backend-Engineer",
+        "Front-End-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "llm",
+          "playwright"
+        ],
+        "weak": [
+          "javascript",
+          "aws",
+          "s3",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: docker, llm, playwright",
+        "story fit: Hireflow/klimb.io AI metering (llm, playwright)",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alignerr/jobs/senior-software-engineer-agentic-coding",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alignerr",
+      "title": "Senior Software Engineer — Agentic Coding",
+      "url": "https://himalayas.app/companies/alignerr/jobs/senior-software-engineer-agentic-coding?utm_source=api",
+      "posted": "2026-12-04T00:29:33.000Z",
+      "location": "Australia, Brazil, Canada, Germany, India, Netherlands, Poland, United Kingdom, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "Machine-Learning-Engineer",
+        "Developer-Tools-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "ci/cd",
+          "c++",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/srijan-technologies/jobs/lead-ai-engineer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Srijan Technologies",
+      "title": "Lead AI Engineer..",
+      "url": "https://himalayas.app/companies/srijan-technologies/jobs/lead-ai-engineer?utm_source=api",
+      "posted": "2026-12-04T00:07:07.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Platform-Engineer",
+        "LLM-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mcfadyen-digital/jobs/full-stack-tech-lead-ai-best-practices-remote",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "McFadyen Digital",
+      "title": "Full-Stack Tech Lead – AI Best Practices - Remote",
+      "url": "https://himalayas.app/companies/mcfadyen-digital/jobs/full-stack-tech-lead-ai-best-practices-remote?utm_source=api",
+      "posted": "2026-12-03T16:37:34.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Web-Application-Developer",
+        "AI-Product-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "backend",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, backend, platform",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/kantiv-formerly-joist-ai/jobs/staff-software-engineer-backend-8036353011",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Kantiv (formerly Joist AI)",
+      "title": "Staff Software Engineer, Backend",
+      "url": "https://himalayas.app/companies/kantiv-formerly-joist-ai/jobs/staff-software-engineer-backend-8036353011?utm_source=api",
+      "posted": "2026-12-04T02:36:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer-Backend",
+        "Staff-Backend-Software-Engineer",
+        "Backend-Engineer",
+        "Backend-Engineering",
+        "Ruby-Backend-Engineer",
+        "Software-Engineer",
+        "Developer",
+        "Staff-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Staff-level title",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Vivantify Technology Solutions India Pvt. Ltd.",
+      "title": "Senior Specialist – Software Engineering (.NET Azure ReactJS Full Stack)",
+      "url": "https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack?utm_source=api",
+      "posted": "2026-12-03T23:43:08.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Developer",
+        ".NET-Developer",
+        "Azure-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: typescript, docker, kubernetes",
+        "senior-titled",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sme-careers/jobs/java-engineer",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SME Careers",
+      "title": "Java Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/java-engineer?utm_source=api",
+      "posted": "2026-12-03T12:28:43.000Z",
+      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Java-Developer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "AI-Training-Data-Reviewer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "backend",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, backend, pipeline",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/lingaro/jobs/sap-bw-developer-architect",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Lingaro",
+      "title": "SAP BW Developer/Architect",
+      "url": "https://himalayas.app/companies/lingaro/jobs/sap-bw-developer-architect?utm_source=api",
+      "posted": "2026-12-03T23:14:31.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "SAP-BW-Developer",
+        "SAP-BW-Architect",
+        "SAP-Data-Architecture",
+        "Data-Engineer",
+        "Business-Intelligence-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, pipeline, remote",
+        "Architect-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-data-engineer",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mashreq",
+      "title": "Assistant Vice President - Technology- Data Engineer",
+      "url": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-data-engineer?utm_source=api",
+      "posted": "2026-12-03T22:10:58.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AVP-Data-Engineering",
+        "Data-Engineering-Leadership",
+        "Data-Engineer",
+        "Big-Data-Engineer",
+        "Data-Architect"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "real-time",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, real-time, automation",
+        "Vice President-level title",
+        "reachable: restrictions include India",
+        "board tags it Executive",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/senior-engineer",
+      "grade": "F",
+      "score": -5,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Senior Engineer",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/senior-engineer?utm_source=api",
+      "posted": "2026-12-04T01:35:16.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Engineering",
+        "Senior-Engineering-Roles",
+        "Software-Engineer",
+        "Staff-Engineer",
+        "Principal-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "docker"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, docker",
+        "senior-titled",
+        "5+ years stated",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/staff-software-engineer-1436239544",
+      "grade": "F",
+      "score": -7,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Staff Software Engineer",
+      "url": "https://himalayas.app/companies/bjak/jobs/staff-software-engineer-1436239544?utm_source=api",
+      "posted": "2026-12-04T02:38:51.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Software-Engineer",
+        "Staff-Engineer",
+        "Developer",
+        "Principal-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Staff-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alignerr/jobs/principal-python-engineer-ml-infrastructure",
+      "grade": "F",
+      "score": -7,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alignerr",
+      "title": "Principal Python Engineer - ML Infrastructure",
+      "url": "https://himalayas.app/companies/alignerr/jobs/principal-python-engineer-ml-infrastructure?utm_source=api",
+      "posted": "2026-12-03T15:44:27.000Z",
+      "location": "Australia, Brazil, Canada, Germany, India, Netherlands, Singapore, United Kingdom, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Python-Developer",
+        "Python-Engineer",
+        "ML-Infrastructure-Engineer",
+        "Machine-Learning-Platform-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Principal-level title",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-servicenow-grc",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Nagarro",
+      "title": "Associate Staff Engineer, ServiceNow (GRC)",
+      "url": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-servicenow-grc?utm_source=api",
+      "posted": "2026-12-03T23:14:08.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Associate-Staff-Engineer",
+        "ServiceNow-Engineer",
+        "ServiceNow-Developer",
+        "Integration-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, platform",
+        "Staff-level title",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/senior-software-engineer-qemu-python-go",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Senior Software Engineer - QEMU, Python/Go",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-software-engineer-qemu-python-go?utm_source=api",
+      "posted": "2026-12-03T22:47:58.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Virtualization-Engineer",
+        "Systems-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): python, platform",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "pulled": "2026-12-04",
+  "scanned": 870,
+  "survived": 64,
+  "hits": [
+    {
+      "id": "ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+      "grade": "B",
+      "score": 78,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Backend Engineer - API Team",
+      "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+      "posted": "2026-12-03T11:39:16.950+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "fastapi",
+          "postgresql",
+          "redis",
+          "kafka",
+          "docker",
+          "kubernetes",
+          "websocket",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, fastapi, postgresql, redis",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

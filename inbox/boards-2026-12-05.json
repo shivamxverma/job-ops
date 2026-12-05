@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-05",
-  "scanned": 362,
-  "survived": 180,
+  "scanned": 721,
+  "survived": 358,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/turing/jobs/qc-packaging-engineer",
@@ -445,6 +445,1035 @@
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/ml-engineer-llm-agentic-evaluations",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "ML Engineer - LLM & Agentic Evaluations",
+      "url": "https://himalayas.app/companies/turing/jobs/ml-engineer-llm-agentic-evaluations?utm_source=api",
+      "posted": "2026-12-04T20:35:26.000Z",
+      "location": "India, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "ML-Evaluation-Engineer",
+        "Data-Scientist"
+      ],
+      "matched": {
+        "strong": [
+          "code execution",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: code execution, llm",
+        "story fit: CodeSM/Yuvro/Storix (code execution)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170",
+      "grade": "B",
+      "score": 70,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Xperteez Technology",
+      "title": "AI Trainer (SWE), Remote - Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170?utm_source=api",
+      "posted": "2026-12-04T23:25:21.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-Training",
+        "Software-Engineer",
+        "AI-Evaluation-Specialist",
+        "Technical-Reviewer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "docker",
+          "developer tools"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "linux",
+          "ci/cd",
+          "c++",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, docker, developer tools",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Exa",
+      "title": "Support Engineer, PAYGO",
+      "url": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Sun, 08 Nov 2026 17:00:43 +0000",
+      "location": "<p> <strong>Headquarters:</strong> <br /><strong>URL:</strong> <a href=\"https://exa.ai/\">https://exa.ai/</a> </p> <h2>About Exa</h2><p><em>We raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion.</em></p><p>Exa is building a search engine for the AI era. Our Search API currently powers Agents, Fortune 500s, and AI labs as we transform an industry that hasn't been disrupted since the 90s. We're a largely SF-based team of ~100 from Harvard, MIT, Meta, Google Research, ex-founders, and dropouts alike. </p><p>We are rapidly building the most intelligent search engine in history. We're high agency, low-ego, and united by the feeling that this is one of the last problems worth getting right.</p><p></p><h2>About the Role</h2><p>Thousands of developers and companies use Exa on pay-as-you-go. As the Support Engineer for PAYGO, you own all of their inbound questions: getting started, search quality, billing, errors, integrations, and real bugs. The volume is high and every day is different.</p><p>It's one of the fastest ways to learn Exa end to end. You'll work with our AI support tools, the docs, Product and Engineering, and you'll see what developers build with Exa before anyone else does. Some of the people writing in are tomorrow's biggest customers, and you'll be the one who spots them.</p><p></p><h2>In this role, you will:</h2><ul><li><p><strong>Own the PAYGO queue</strong>: answer what the AI first line can't, quickly and clearly</p></li><li><p><strong>Debug with customers</strong>: reproduce issues with the API, read their code and send working fixes</p></li><li><p><strong>Triage well</strong>: production issues and unhappy customers first, everything else in order</p></li><li><p><strong>Escalate with full context</strong>: bugs to Engineering, product gaps to Product, and anything you can't resolve to the Support leader</p></li><li><p><strong>Spot growth</strong>: flag PAYGO accounts that look like future enterprise customers to Sales</p></li><li><p><strong>Improve the AI first line</strong>: fix the docs, help center and agent workflows so the same question doesn't need a human twice</p></li><li><p><strong>Spot patterns</strong> across tickets and turn them into product feedback</p></li></ul><h2>Requirements</h2><ul><li><p>Programming experience: you can read unfamiliar code, call an API and debug a failing request</p></li><li><p>Clear, short writing. Customers can act on your answers without coming back</p></li><li><p>You learn fast and keep quality high when the volume is high</p></li><li><p>Good judgment on what to answer yourself and what to escalate</p></li><li><p>Comfort working AI-first, with AI tools and agents as part of your daily workflow</p></li><li><p>Early-career candidates are welcome</p></li></ul><h2>You might excel if you...</h2><ul><li><p>Have worked in support, developer relations or a customer-facing technical role at a developer-tools, API or AI company</p></li><li><p>Have built side projects with LLMs, RAG or agents</p></li><li><p>Enjoy being the person who finally figures out what's going on</p></li><li><p>Want to grow into an FDE or Solutions Architect role over time</p></li><li><p>Care deeply about the problem of organizing the world's knowledge and making it accessible to machines</p></li></ul><p>This is a remote role based in the US. We're happy to sponsor international candidates (e.g., STEM OPT, OPT, H1B, O1, E3). In addition to premium healthcare benefits (medical, dental, vision), we also offer fertility benefits and a monthly wellness stipend to all of our employees.</p><p>Exa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "rok:1138532",
+      "grade": "C",
+      "score": 55,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Maximum Technologies, Inc.",
+      "title": "Infrastructure Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "posted": "2026-12-04T00:00:30+00:00",
+      "location": "Toronto",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "redis",
+        "grafana",
+        "sys admin",
+        "infosec",
+        "python",
+        "customer support",
+        "dev",
+        "testing"
+      ],
+      "matched": {
+        "strong": [
+          "infrastructure engineer",
+          "typescript",
+          "postgres",
+          "redis",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "linux",
+          "ci/cd",
+          "platform",
+          "real-time"
+        ]
+      },
+      "why": [
+        "stack: infrastructure engineer, typescript, postgres, redis",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "C",
+      "score": 54,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "V4C.ai",
+      "title": "Databricks QA Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 13 Nov 2026 15:58:13 +0000",
+      "location": "<p> <strong>Headquarters:</strong> United States <br /><strong>URL:</strong> <a href=\"https://jobs.workable.com/company/kb5Wja5n4RGDc2pq5FujAz/jobs-at-v4c.ai\">https://jobs.workable.com/company/kb5Wja5n4RGDc2pq5FujAz/jobs-at-v4c.ai</a> </p> <p></p>About V4C<p>V4C is a pure-play Databricks partner, and in under two years we have earned 850+ Databricks certifications across 325+ customers and been named Databricks' 2026 Partner of the Year (C&amp;SI Emerging).</p><p>As a Databricks QA Engineer on our data engineering team you will own the quality gate for enterprise data platforms, working directly with customers. You will work on live enterprise data platforms alongside one of the most heavily Databricks-certified delivery teams in the market.<br><br></p>The Role<p>This is a QA role for people who understand data engineering, not general software QA pointed at a data project. You will validate Lakehouse pipelines, which means reasoning about row counts, schema drift, late-arriving data, and silent transformation errors no UI will ever surface. Our approach is automation-first: suites in Python and PySpark, running in CI, blocking promotion when they fail. You own release sign-off, which makes you the last person between a customer and bad data in production.&nbsp;</p><p>Responsibilities</p><ul><li>Own test strategy and release sign-off on engagements, including documented test plans covering scope, risk, and coverage</li><li>Build and maintain automated test suites in Python and PySpark (pytest), integrated into CI pipelines</li><li>Validate data pipelines end to end: ingestion, Medallion layer transformations, Delta Lake tables, and ELT workflows</li><li>Implement data quality rules as code, including Lakeflow expectations and reusable validation frameworks</li><li>Run regression validation after code changes and maintain CI quality gates that block merge or promotion on failure</li><li>Partner with engineers to identify automation candidates and raise the coverage bar across the practice</li></ul><p></p> <ul><li>5+ years in QA automation or test engineering, including meaningful time testing data pipelines rather than applications alone</li><li>A data engineering background: you can read a pipeline, reason about a transformation, and write the SQL to verify it</li><li>Expert-level SQL</li><li>Experience with Medallion architecture, Delta Lake, and ELT-based data platforms</li><li>Experience building automated suites that run in CI and gate deployment</li><li>Demonstrable hands-on experience working on Databricks or similar platforms</li></ul><p></p><p>Preferences</p><ul><li>Healthcare or life sciences experience preferred but not required</li><li>Existing Databricks certification(s)</li><li>Hands-on experience with Unity Catalog, Lakeflow pipelines, or Databricks Asset Bundles</li><li>Experience with Azure DevOps pipelines, or equivalent CI tooling (GitHub Actions, GitLab CI)</li><li>Familiarity with contract-based data validation standards such as ODCS</li><li>Experience using LLM agents or MCP-connected tooling to run validations, triage failures, or draft defect reports</li><li>Consulting or client-facing background</li></ul> <p>Pay Rate: $70 – $80 per hour (1099 independent contractor).</p><p>This is a contract engagement rather than a salaried employee role. Where a rate lands within the range depends on depth of data-pipeline testing experience and automation capability. Open to contractors anywhere in the United States.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/python-machine-learning-engineer",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Python Machine Learning Engineer",
+      "url": "https://himalayas.app/companies/turing/jobs/python-machine-learning-engineer?utm_source=api",
+      "posted": "2026-12-04T19:18:56.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "Machine-Learning-Developer",
+        "Data-Scientist",
+        "AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "grade": "D",
+      "score": 34,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Lemon.io",
+      "title": "Senior Magento Developer",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "posted": "Wed, 11 Nov 2026 16:41:48 +0000",
+      "location": "<p> <strong>Headquarters:</strong> New York, NY <br /><strong>URL:</strong> <a href=\"https://lemon.io\">https://lemon.io</a> </p> <p><a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_magento_nov_2026_job_ad\">Lemon.io</a> helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.</p> <p>New roles for Senior Magento Engineers come in all the time, and several are open right now.</p> <p><strong>Two ways to work with clients</strong></p> <ul> <li><strong>Contract:</strong> most roles are contract-based. You join the client’s team and work as part of it.</li> <li><strong>Direct hire:</strong> some clients hire engineers full-time, and we support you through the process.</li> </ul> <p>Because companies trust our vetting, applying through <a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_magento_nov_2026_job_ad\">Lemon.io</a> is often a shortcut. You get to the client faster than going through their full hiring process on your own.</p> <p><strong>What you get</strong></p> <ul> <li>Competitive rate, based on your seniority and skills</li> <li>We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.</li> <li>Flexible schedule. Work async or with a small overlap with the team’s hours.</li> <li>No micromanagement, no screen trackers</li> <li>Direct work with clients, most of them with technical backgrounds</li> <li>Ongoing support from your application through every project, plus a community of engineers from 75+ countries</li> </ul> <p><strong>Who we’re looking for</strong></p> <p>Senior Magento Developer with:</p> <ul> <li>3+ years of commercial experience with Magento/Adobe Creative Suite</li> <li>3+ years of commercial experience with PHP</li> </ul> <p>&nbsp;</p> <ul> <li>You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production</li> <li>You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents)</li> <li>Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls</li> <li>You work full-time remotely and deliver without supervision</li> <li>You onboard quickly and start shipping in your first weeks</li> </ul> <p><strong>How it works</strong></p> <ol> <li>Apply and complete your profile</li> <li>Verify your role</li> <li>Once approved, we match you with a project. Typical time to first project: 3 weeks</li> </ol> <p>Ready? Apply and join the <a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_magento_nov_2026_job_ad\">Lemon.io</a> community.</p> <p><strong>NOT YOUR TECH STACK?</strong></p> <p>We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering,&nbsp;React &amp; Python, React &amp; Golang, Golang, React &amp; Java, React &amp; Ruby, Ruby, PHP &amp; Vue, Vue &amp; Node.js, React &amp; .NET, Android &amp; iOS, iOS &amp; Swift, Flutter &amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp; Node.js, Vue &amp; .NET, Python &amp; Vue, DevOps, MLOps, Data Science, Angular &amp; PHP, Angular &amp; .NET, Symfony &amp; React, Symfony &amp; Vue, Symfony &amp; Angular, Python, Symfony &amp; JavaScript &amp; Next.js &amp; TypeScript, Data Analysis, React &amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp; Node, React Native &amp; React, React Native &amp; Ruby, React Native &amp; Python, WordPress, Android, Angular, Python &amp; Node, React &amp; Node.js, Node &amp; TypeScript, Java &amp; Spring, Svelte &amp; Python, Svelte &amp; Node.js, Svelte &amp; TypeScript, Rust, Shopify &amp; JavaScript, Vue &amp; Nuxt, PHP &amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp; Node &amp; React Native, .NET &amp; C#, Electron, Scala, C++, Unreal Engine &amp; C++, Python &amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.</p> <p>We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.</p> <p>We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs\">https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "c++",
+          "platform",
+          "automation",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "D",
+      "score": 34,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "DRFIRST COM INC",
+      "title": "Senior Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 05 Nov 2026 13:22:33 +0000",
+      "location": "<p> <strong>Headquarters:</strong> United States <br /><strong>URL:</strong> <a href=\"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fc2a6c7e-ef54-4ed9-8c04-d5aca23f99e3\">https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fc2a6c7e-ef54-4ed9-8c04-d5aca23f99e3</a> </p> <p><strong><span>Senior Software Engineer, eRx Enterprise and Gadget</span></strong></p><h1>About DrFirst</h1><p>For 25 years, DrFirst has empowered providers and patients to achieve better health through intelligent medication management. We improve healthcare workflows and help patients start and stay on therapy with end-to-end solutions that enhance prescription access, affordability, and adherence. Our solutions help 100 million patients a year and are used by more than 420,000 prescribers, 71,000 pharmacies, 270 EHRs and health information systems, and over 2,000 hospitals in the U.S. This is a great opportunity to be a part of a successful Healthcare IT company experiencing significant growth. Here you’ll get to work with some of the smartest and most interesting people around, solving unique and complex challenges in healthcare on a scale matched by few companies. If you get excited about stretching yourself in new ways, developing yourself to your fullest potential, and care about working with smart colleagues, we want to talk to you!</p><h1>Position Overview</h1><p>DrFirst is hiring a Senior Software Engineer for the eRx Enterprise and Gadget team. Your first focus is Gadget, our pharmacy agent. Over time you will extend your work into Rcopia, our ePrescribing platform, on Electronic Prescribing of Controlled Substances (EPCS) and Prescription Drug Monitoring Program (PDMP) workflows.</p><p>You will build cloud native, high performance services for an ePrescribing collaboration platform. The platform connects providers, patients, payers, pharmacies, and pharmaceutical companies in real time. You will design systems built for high load, with self healing, auto scaling, and full observability.</p><p>You bring strong judgment about AI. You know when AI speeds up delivery and when AI produces weak code. You apply AI to raise code quality, performance, and design standards across the team, and you solve real problems for the pharmacies and prescribers who rely on our platform.</p><h1>What You Will Work On</h1><div><ul><li>Build and improve Gadget, the DrFirst pharmacy agent, from design through production.</li><li>Contribute to Rcopia EPCS and PDMP capabilities as the team roadmap expands.</li><li>Design, develop, test, deploy, and maintain secure, scalable Java integration solutions.</li><li>Build cloud native microservices on AWS with auto scaling, fault tolerance, high availability, and self healing.</li><li>Develop and maintain integrations with major EHR platforms, including athenaOne, Epic, Oracle Health, Greenway, AdvancedMD, eMDs, and ModMed, using HL7, FHIR, web services, APIs, and Mirth Connect.</li><li>Build and maintain event driven architectures with Apache Kafka for reliable, efficient service communication.</li><li>Deliver high throughput and low latency across large, distributed platforms.</li><li>Partner with DevOps on CI/CD pipelines that automate testing, deployment, and monitoring.</li><li>Design AI powered automation frameworks for faster development cycles and automated regression testing.</li><li>Decide where AI adds value in the codebase and where human design must lead. Set review standards for AI assisted code.</li><li>Monitor, diagnose, and resolve performance issues with observability tools and logs.</li><li>Follow and enforce secure coding practices. Take part in security audits and reviews.</li><li>Lead code reviews, mentor junior developers, and contribute to architecture decisions.</li><li>Track industry trends and improve system performance, resilience, and developer productivity.</li></ul></div><h1>Qualifications</h1><h2>Required</h2><div><ul><li>Bachelor's degree in Computer Science or a related discipline.</li><li>5+ years of hands on Java development with deep knowledge of object oriented design and the Spring Framework, including Spring Boot and Spring Cloud.</li><li>3+ years designing and building cloud native applications on AWS, including S3, Valkey, Lambda, RDS, and EKS or ECS.</li><li>3+ years with distributed messaging systems such as Apache Kafka, with a solid grasp of event streaming.</li><li>Proven record building and integrating large scale, high performance, distributed systems with fault tolerance, scalability, and low latency.</li><li>AI first mindset, with daily hands on use of AI tools such as Claude and GitHub Copilot for coding, testing, debugging, and documentation.</li><li>Clear judgment on when and where AI improves engineering outcomes, and a record of keeping AI generated code from lowering quality, performance, or design.</li><li>Proficiency building and consuming RESTful APIs with JSON and XML.</li><li>Strong experience with relational or NoSQL databases, including schema design, performance tuning, and query optimization.</li><li>Hands on experience with CI/CD pipelines and tools such as GitLab CI and Jenkins.</li><li>Solid knowledge of application and data security, including authentication, authorization, and data protection.</li><li>Self motivated. You work well on your own in a fast paced, agile environment.</li><li>Fast learner who adapts to new technologies, teams, and environments.</li><li>Strong analytical and troubleshooting skills with a proactive, solution oriented approach.</li></ul></div><h2>Preferred</h2><div><ul><li>Experience building AI agents, LLM integrations, or agentic workflows in production.</li><li>Experience with large scale, mission critical systems in finance, brokerage, trading, or credit card processing, especially systems requiring low latency, high throughput, and high availability.</li><li>Experience with ePrescribing, EPCS, PDMP, NCPDP SCRIPT, or pharmacy systems.</li><li>Familiarity with front end technologies (HTML, CSS, JavaScript).</li></ul></div><h1>Physical Requirements</h1><div><ul><li>Primarily desk work in a remote, U.S. based setting.</li><li>Extended periods of computer use.</li></ul></div><p><strong><span>#LI-GF1 #LI-Remote</span></strong></p><h1>Benefits</h1><div><ul><li>Competitive compensation, with a base salary of $130,000 to $150,000 (Exact compensation may vary based on skills and experience)</li><li>Eligible for a Discretionary Performance-based bonus</li><li>Medical, dental, and vision insurance</li><li>401K eligible after 3 months of employment, with 50% company match up to first 5% of salary contributed to the plan with a 3-year vesting schedule</li><li>HSA for eligible employees enrolled in the HDHP, with a generous company contribution up to $500 for individual coverage and $1000 for family coverage per year</li><li>100% company paid short and long-term disability, AD&amp;D, and group life insurance</li><li>Accrued annual paid time off (PTO) of 18 days for the first 3 years of service, increasing thereafter and 7 paid holiday days</li><li>Employee Assistance Program</li><li>Continuing Education funds up to $1500 annually for eligible programs after 1 year of service</li><li>Voluntary benefits including FSA, Hospital indemnity, Accident and Critical Illness insurances</li></ul></div><p><br></p><p>DrFirst is committed to being a Remote-First company, creating a dynamic and flexible workplace where everyone thrives, no matter where they log in from. Check out our approach to remote work: <a href=\"https://drfirst.com/company/about-us/careers/\">https://drfirst.com/company/about-us/careers/</a></p><p>Our recruitment process at DrFirst is straightforward and secure. You will only be contacted by our recruitment team through an official @drfirst.com email address. We will never ask you for payment or sensitive personal information, such as your social security number or banking details, at any stage of the hiring process. Additionally, we will not request that you purchase equipment or accept e-checks or checks for deposit. If you encounter any communications claiming to be from DrFirst that seem suspicious, please contact our recruitment team directly at recruiter@drfirst.com to verify the message’s authenticity. Your security is important to us!</p><p>Learn more about our benefits and professional development opportunities: <a href=\"https://drfirst.com/company/about-us/careers/the-perks/\">https://drfirst.com/company/about-us/careers/the-perks/</a></p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/drfirst-com-inc-senior-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kafka",
+          "llm"
+        ],
+        "weak": [
+          "javascript",
+          "aws",
+          "s3",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "automation",
+          "pipeline",
+          "ai agent",
+          "agentic",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kafka, llm",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-go-llm-evaluation-repository-validation",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – Go (LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-go-llm-evaluation-repository-validation?utm_source=api",
+      "posted": "2026-12-04T23:58:50.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "ML-Evaluation-Engineer",
+        "Repository-Validation-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-rust-llm-evaluation-repository-validation",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – Rust (LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-rust-llm-evaluation-repository-validation?utm_source=api",
+      "posted": "2026-12-04T23:37:04.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Rust-Software-Engineer",
+        "ML-Evaluation-Engineer",
+        "Software-Engineering-Consultant",
+        "Artificial-Intelligence-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-3882951675",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – C++(LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-3882951675?utm_source=api",
+      "posted": "2026-12-04T23:23:05.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "C++-Developer",
+        "AI-Evaluation-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "c++",
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-ruby-llm-evaluation-repository-validation",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – Ruby (LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-ruby-llm-evaluation-repository-validation?utm_source=api",
+      "posted": "2026-12-04T22:00:21.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "ML-Evaluation-Engineer",
+        "Software-Quality-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – Python (LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation?utm_source=api",
+      "posted": "2026-12-05T04:57:26.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Python-Developer",
+        "ML-Evaluation-Engineer",
+        "AI-Research-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "D",
+      "score": 33,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Golden 1 Credit Union",
+      "title": "Web Applications Programmer II (Sitecore Development Required)",
+      "url": "https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 05 Nov 2026 21:24:38 +0000",
+      "location": "<p> <strong>Headquarters:</strong> 8945 Cal Center Dr, Sacramento, CA 95826, USA <br /><strong>URL:</strong> <a href=\"http://golden1.com\">http://golden1.com</a> </p> <div>JOB TITLE: Web Applications Programmer II Department: IT – Digital Platform Delivery&nbsp; STATUS: EXEMPT JOB CODE: 1711 PAY GRADE: 20S PAY SCALE: $102,050.00 - $115,000.00 Annually &nbsp; LOCATION: Remote in CA only&nbsp;&nbsp; GENERAL DESCRIPTION: The Web Applications Programmer is responsible for the programming and implementation of user interface, web service, and database applications for the external facing web site, employee Intranet and components that integrate third-party systems with our web applications and host system. &nbsp; This position also establishes and maintains the organization's Internet and Intranet technical architecture and functions. The Web Applications Programmer will analyze, design, and implement technical solutions for existing and new Internet/Intranet system. In addition, they will make recommendations for best practices including the proper production, technical and design technique specific to Internet/Intranet programming and has experience and skill with dominant applications to maintain and modify the organization's Internet/Intranet efforts including content, graphical and communications. &nbsp; TASKS, DUTIES, FUNCTIONS: Design, program and implement solutions programmed in .NET with attention to user experience and cross-browser support on both new and existing software projects. Requires working with other technical staff to understand platforms, integration points (APIs, services) and database structures. Research, analyze, design, document, create test plans and prototype enterprise web applications and solutions that integrate with third-party systems. Analyze, program, troubleshoot, debug, and implement enterprise web interface components using HTML, XHTML, XML, XSLT, JavaScript, ASP.NET, Visual C#.NET, SOAP, REST,jQuery, CSS, AJAX, JSON, and SQL. Assist in managing all web programming including integration of approved content on the site, file management and site maintenance, database management, archiving, and record management. Maintain a thorough understanding of state and federal laws and regulations related to credit union compliance including bank secrecy and anti-money laundering laws appropriate to the position. Work with other members of the Web Applications and IT Programming teams to program enterprise wide applications and integrate them with third-party systems. Responsible for interface programming and implementation and integration of web applications with backend databases. Responsible for quality assurance of all e applications, including unit testing and source code control for versioning and lifecycle management. Maintain knowledge of industry best practices, security standards and current technologies with regard to web programming, applying to all programming efforts. Provide guidance to less experienced team members. PHYSICAL SKILLS, ABILITIES, AND EXERTION UTILIZED IN THE PERFORMANCE OF THESE TASKS: Effective oral and written communication skills required to manage the implementation of web applications and solutions, prepare recommendations, perform analysis, and to accomplish other functions as listed. Must possess sufficient manual dexterity to skillfully operate an on-line computer terminal and other standard office equipment, such as financial calculators, personal computer, facsimile machine and telephone. ORGANIZATIONAL CONTACTS &amp; RELATIONSHIPS: INTERNAL:&nbsp;All levels of staff and management. EXTERNAL:&nbsp;Vendors, sales personnel, members and peers at other financial institutions. QUALIFICATIONS: EDUCATION: Bachelors in Computer Science or equivalent experience. EXPERIENCE: Minimum 7 years’ experience in web development and maintenance. Minimum of 4 years .NET/C# experience. Minimum 1 year Sitecore experience. KNOWLEDGE/SKILLS: Enterprise experience with Microsoft technologies (SQL Server, C#, WCF, ASP.NET, Entity Framework) and associated development environments (Visual Studio, TFS). Demonstrated expertise in developing, troubleshooting, and implementing software code that include at least the following: HTML, XHTML, XML, XSLT, JavaScript, SOAP, REST, jQuery, CSS, AJAX, JSON, and SQL. Must also have experience working with multi-tier software architecture, object oriented design, requirement gathering, Agile and Waterfall SDLC and have a thorough understanding of core systems infrastructure (operating systems, web server, database, etc.) PHYSICAL REQUIREMENTS: Prolonged sitting throughout the workday with occasional mobility required. Corrected vision within the normal range. Hearing within normal range.&nbsp; A device to enhance hearing will be provided if needed. Occasional movements throughout the department daily to interact with staff, accomplish tasks, etc. Moderate travel by car and/or public conveyance locally or to out-of-area locations or across the United States. Prolonged operation of a personal computer, which includes typing, operating a mouse and reading information on the monitor.&nbsp; May require unusually long work hours to accomplish tasks.&nbsp; May require travel during projects. Must be able to work under tight deadlines; may be required to work extended hours to complete projects. LICENSES/CERTIFICATIONS: Sitecore Professional Developer Certification Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. #LI-Remote THIS JOB DESCRIPTION PROVIDES AN OVERVIEW OF THE GENERAL SCOPE AND LEVEL OF WORK EXPECTED TO BE PERFORMED, BUT IT IS NOT AN EXHAUSTIVE LIST OF ALL DUTIES OR RESPONSIBILITIES ASSOCIATED WITH THE POSITION. THE CREDIT UNION RESERVES THE RIGHT TO MODIFY, ADD, OR REMOVE DUTIES AS NEEDED WITHOUT ADVANCE NOTICE. EMPLOYEES MAY BE REQUIRED TO PERFORM ADDITIONAL TASKS AND DUTIES AS DIRECTED BY THEIR SUPERVISOR, PROVIDED SUCH TASKS ARE WITHIN THE EMPLOYEE’S KNOWLEDGE, SKILLS, AND ABILITIES, OR CAN BE PERFORMED WITH REASONABLE TRAINING. NOTHING IN THIS JOB DESCRIPTION ALTERS THE AT-WILL EMPLOYMENT RELATIONSHIP OR LIMITS THE CREDIT UNION’S RIGHT TO ASSIGN OR REASSIGN DUTIES AND RESPONSIBILITIES TO THIS POSITION AT ANY TIME. REV. 1/9/2026 &nbsp;</div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "full-stack",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, full-stack, backend",
+        "0-1 years ok",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902",
+      "grade": "F",
+      "score": 25,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Xperteez Technology",
+      "title": "Sr. Full-Stack Software Engineer, Remote- Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902?utm_source=api",
+      "posted": "2026-12-05T01:51:55.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Front-End-Developer",
+        "Backend-Engineer",
+        "Web-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "full-stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vcluster-labs/jobs/senior-platform-engineer-agentic-infrastructure",
+      "grade": "F",
+      "score": 25,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "vCluster Labs",
+      "title": "Senior Platform Engineer, Agentic Infrastructure",
+      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-platform-engineer-agentic-infrastructure?utm_source=api",
+      "posted": "2026-12-05T01:38:13.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Agentic-AI-Platform-Engineer",
+        "Platform-Engineer",
+        "Platform-Engineering",
+        "Senior-DevOps-Platform-Engineer",
+        "AI-Platform-Engineer",
+        "AI-Agent-Platform-Engineer",
+        "Infrastructure-Platform-Engineer",
+        "ML-Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, kubernetes",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 24,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Sezzle",
+      "title": "Data Engineer II, Credit Reporting",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 11 Nov 2026 17:01:13 +0000",
+      "location": "<p> <strong>Headquarters:</strong> Turkey <br /><strong>URL:</strong> <a href=\"https://sezzle.com\">https://sezzle.com</a> </p> <p><strong><strong>The salary range for this role is&nbsp;</strong>$2,800 - $4,500<strong>&nbsp;per month (Gross in USD)</strong></strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:&nbsp;</strong></p> <p>We are seeking a talented and motivated, best-in-class<strong> Data Engineer II. </strong>This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.</p> <p>This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.<br><br><strong>What You’ll Do:&nbsp;</strong></p> <ul> <li>Own recurring credit bureau furnishing operations, including data preparation,&nbsp;validation, submissions, bureau feedback, exception resolution, and&nbsp;reconciliation &nbsp;</li> <li>Build, maintain, and debug SQL transformations, Python scripts, and data&nbsp;pipelines that produce credit reporting data</li> <li>Trace discrepancies from account activity and source records through&nbsp;transformation logic to furnished outputs; identify root causes and implement&nbsp;lasting fixes &nbsp;</li> <li>Investigate escalations from Customer Service, explain what happened to&nbsp;account data and what should be reported under approved policies, and&nbsp;provide evidence to support their dispute responses &nbsp;</li> <li>Identify all accounts affected by reporting defects, implement corrections and &nbsp;controlled reprocessing, and verify the resulting reporting outcomes &nbsp;</li> <li>Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &nbsp;</li> <li>Partner with Engineering on defects in production services or the consumer&nbsp;app, providing reproducible examples, affected-account analysis, and clear&nbsp;requirements; validate fixes through the reporting pipeline &nbsp;</li> <li>Work with Compliance to translate approved reporting requirements into&nbsp;technical rules and escalate ambiguous reporting scenarios &nbsp;</li> <li>Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &nbsp;</li> </ul> <p><strong>What We Look For:</strong>&nbsp;</p> <ul> <li>Degree in computer science, engineering, data science, or a related quantitative discipline</li> <li>3+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows</li> <li>Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic</li> <li>Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes</li> <li>Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&nbsp;</li> <li>Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows</li> <li>Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence</li> <li>Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&nbsp;</li> <li>Fluent in English</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> </ul> <p><strong>Preferred Knowledge and Skills:</strong></p> <ul> <li> <div>Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams</div> </li> <li> <div>Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools</div> <div></div> </li> <li> <div>Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL</div> </li> </ul> <p><strong>The Tech You’ll Work With:</strong></p> <ul> <li>Python</li> <li>Redshift, PostgreSQL</li> <li>Data build tool (dbt)&nbsp;</li> <li>WS, G Suite, Mac</li> <li>Coding agents Claude, ChatGPT</li> </ul> <p><strong>Interview Process:</strong></p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Interview with recruiters (30 min)</li> <li>Online coding assessment focused on SQL, Python, and debugging</li> <li>Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.</li> <li>Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.</li> <li>Offer</li> </ul> <p><strong>About You:&nbsp;</strong></p> <ul> <li><strong>You have relentlessly high standards</strong> - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.</li> <li><strong>You’re not bound by convention</strong> - your success—and much of the fun—lies in developing new ways to do things</li> <li><strong>You need action</strong> - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.</li> <li><strong>You earn trust</strong> - you listen attentively, speak candidly, and treat others respectfully.</li> <li><strong>You have backbone; disagree, then commit </strong>- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.</li> <li><strong>You deliver results </strong>- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.</li> </ul> <p><strong>What Makes Working at Sezzle Awesome?&nbsp;</strong></p> <p>At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.</p> <p>#Li-remote #Full-time</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "full-stack",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 17,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "ProArch",
+      "title": "Data Platform Architect",
+      "url": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 11 Nov 2026 17:01:01 +0000",
+      "location": "<p> <strong>Headquarters:</strong> India <br /><strong>URL:</strong> <a href=\"https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch\">https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch</a> </p> <p>ESSENTIAL JOB FUNCTIONS:</p><p>•&nbsp;&nbsp; &nbsp;Lead the definition and evolution of the enterprise data platform strategy by developing, maintaining, and continuously evolving architecture standards, reference architectures, and design patterns aligned with business priorities, analytical requirements, and AI/ML enablement across data and ETL/ELT platforms.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Develop, maintain, and steward enterprise architecture artifacts and documentation—including current and target state designs, diagrams, standards, and decision records—ensuring accuracy, consistency, and accessibility within the architecture repository.</p><p>•&nbsp;&nbsp; &nbsp;Evaluate, recommend, and govern the selection of data platforms and ETL/ELT tools, balancing scalability, performance, security, cost, and operational maturity while reducing unnecessary platform sprawl.</p><p>•&nbsp;&nbsp; &nbsp;Review and guide data platform and pipeline designs to ensure consistency with enterprise standards, scalability requirements, and architectural best practices.</p><p>•&nbsp;&nbsp; &nbsp;Provide technical leadership and guidance to data engineering teams, analytics teams, platform product owners to translate architecture standards into implementable solutions and influence technical direction across the organization.</p><p>•&nbsp;&nbsp; &nbsp;Define architectural guardrails that ensure data platforms can scale reliably, meet performance expectations, and support high availability and disaster recovery requirements.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Establish architectural standards for platform operations, environment management, reliability, observability, deployment automation, and lifecycle management to ensure data platforms are production-ready and supportable.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Ensure data platform architectures incorporate security controls, data privacy requirements, and regulatory compliance (e.g., access controls, encryption, data lineage, and retention) by default.</p><p>•&nbsp;&nbsp; &nbsp;Define and standardize ETL/ELT and data integration patterns, including batch, streaming, and event driven approaches, to support analytics, operational reporting, and downstream consumption.</p><p>•&nbsp;&nbsp; &nbsp;Participate in enterprise architecture governance forums, providing clear architectural guidance and decision support for data platform and integration initiatives.</p><p>•&nbsp;&nbsp; &nbsp;Incorporate financial discipline into platform architecture by guiding cost efficient design, platform right sizing, and lifecycle management in partnership with FinOps and platform teams.</p><p>•&nbsp;&nbsp; &nbsp;Continuously assess emerging data platform and ETL technologies, recommending updates to standards and strategy as capabilities and business needs evolve.</p><p>•&nbsp;&nbsp; &nbsp;Drive innovation in AI-powered data engineering workflows and automation.</p><p>•&nbsp;&nbsp; &nbsp;Perform other duties as assigned.</p> <p>Bachelor’s degree in Information Technology, Data Science, Computer Science, or related field; or an equivalent combination of education and experience.</p><p>•&nbsp;&nbsp; &nbsp;7+ years in database engineering with 3+ years in database architecture design and support.</p><p>Preferred Education, Additional Qualifications and Experience</p><p>•&nbsp;&nbsp; &nbsp;Master’s degree in Information Technology, Data Science, Systems Engineering, or Computer Science</p><p>•&nbsp;&nbsp; &nbsp;Familiarity with healthcare payer data domains such as claims, eligibility, provider, member, care management, utilization management, or regulatory reporting.&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Experience designing API‑based data integration using Apigee</p><p>•&nbsp;&nbsp; &nbsp;Integration with enterprise systems including Salesforce, FACETS, and ServiceNow</p><p>Required Knowledge, Skills, and/or Abilities&nbsp;</p><p>•&nbsp;&nbsp; &nbsp;Experience architecting enterprise data platforms across cloud environments (Azure, Google Cloud).</p><p>•&nbsp;&nbsp; &nbsp;Deep knowledge of Snowflake as an enterprise data warehouse platform.</p><p>•&nbsp;&nbsp; &nbsp;Hands-on familiarity with modern data platforms and services (e.g. Azure Data Lake/ADLS, Fabric, Databricks, SQL Server, PostgreSQL, Oracle).</p><p>•&nbsp;&nbsp; &nbsp;Hands‑on experience with ETL/ELT orchestration platforms (Matillion).</p><p>•&nbsp;&nbsp; &nbsp;Strong hands‑on technical fluency with SQL and Python sufficient to prototype, review optimize, and guide engineering implementation of data pipelines and transformations.</p><p>•&nbsp;&nbsp; &nbsp;Ability to design analytics‑ready datasets that support reporting, operational analytics, and AI/ML use cases.</p><p>•&nbsp;&nbsp; &nbsp;Experience with data architecture patterns, including layered architectures (ingestion, transformation, repository, consumption).</p><p>•&nbsp;&nbsp; &nbsp;Experience with data modeling, analytics platforms, and data governance concepts.</p><p>•&nbsp;&nbsp; &nbsp;Ability to design data platforms with security controls by default, including access controls, encryption, data lineage, and retention.</p><p>•&nbsp;&nbsp; &nbsp;Experience integrating internal and external data sources using secure, governed ingestion methods.</p><p>•&nbsp;&nbsp; &nbsp;Ability to translate architectural standards into implementable solutions with engineering teams.</p><p>•&nbsp;&nbsp; &nbsp;Experience enabling AI/ML workloads through scalable, well‑governed data platforms.</p><p>•&nbsp;&nbsp; &nbsp;Familiarity with infrastructure‑as‑code concepts, automation, and CI/CD for data platforms.</p><p>•&nbsp;&nbsp; &nbsp;Understanding of observability, reliability, and operational readiness for data pipelines and platforms.</p><p>•&nbsp;&nbsp; &nbsp;Ability to evaluate emerging data technologies and recommend adoption based on maturity, risk, and business value.</p><p>•&nbsp;&nbsp; &nbsp;Communicate complex technical concepts to engineering with good diagramming hygiene for mutual understanding.</p><p>•&nbsp;&nbsp; &nbsp;Proficient communication and presentation skills for inter-level audiences.</p><p>•&nbsp;&nbsp; &nbsp;Comfortable in agile or waterfall methodologies.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "automation",
+          "etl",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "Architect-level title",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 14,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Karat",
+      "title": "Software Engineer Interviewer",
+      "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 06 Nov 2026 18:27:52 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6715/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Seattle <br /><strong>URL:</strong> <a href=\"https://karat.com/\">https://karat.com/</a> </p> <p></p> <p><strong>Come join Karat's</strong> <a href=\"https://karat.com/candidates/interview-engineers/\"><strong> </strong><strong>Interview Engineer</strong></a><strong> Community!</strong></p> <p>Karat is always seeking talented engineers accross the world to join our Community. If you are interested in being considered for a future Interview Engineer opportunity, please submit your application to this posting.</p> <h3>This is a <strong>contractor/freelancer</strong> opportunity, and work is compensated based on tasks performed once you complete onboarding. We hire worldwide and rotate which countries we recruit in. If you’re outside the U.S., check&nbsp;<a href=\"https://karat.com/become-an-interview-engineer/\">our website</a> to see which countries are currently open, and apply there when your country is listed.</h3> <hr> <h3><strong>What Interview Engineers do:</strong></h3> <p>Interview Engineers facilitate technical interviews with software developers around the world. As an Interview Engineer, you will create inclusive hiring processes by mitigating bias, improving hiring signals, and completing objective evaluations. These skills are critical to hiring and managing teams in startups and large enterprises. As a Karat Interview Engineer, you will:</p> <ul> <li><strong>Interview—</strong>Facilitate an interview through Karat's platform. Create an enjoyable candidate experience while you evaluate a candidate's fundamental coding skills and technical knowledge.</li> <li><strong>Evaluate—</strong>Provide input on the candidate's performance, coding style, communication skills, knowledge question answers, and coding approach.</li> <li><strong>Partner—</strong>Collaborate with Karat to test content, processes, and products.</li> </ul> <h3><strong>The experience you will bring:</strong></h3> <ul> <li>3+ years of experience as a Software Developer or Engineer</li> <li>Excellent English communication skills (written and oral) with a high level of professionalism and interpersonal skills</li> <li>Reliable access to a working webcam, microphone, and a stable Internet connection</li> <li>Experience conducting technical interviews is preferred (e.g., data structures, algorithms)</li> </ul> <p>While we review your application, learn more about <a href=\"https://youtu.be/NBHfCPapm6I\">life as an Interview Engineer</a> by watching this video!</p> <hr> <p></p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, remote",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/jabil/jobs/sr-openbmc-firmware-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Jabil",
+      "title": "Sr. OpenBMC Firmware Engineer",
+      "url": "https://himalayas.app/companies/jabil/jobs/sr-openbmc-firmware-engineer?utm_source=api",
+      "posted": "2026-12-04T18:39:12.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Firmware-Engineer",
+        "Embedded-Software-Engineer",
+        "OpenBMC",
+        "Systems-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "linux",
+          "c++",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): linux, c++, platform",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/phdata/jobs/senior-data-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "phData",
+      "title": "Senior Data Engineer",
+      "url": "https://himalayas.app/companies/phdata/jobs/senior-data-engineer?utm_source=api",
+      "posted": "2026-12-05T01:13:12.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering-Consultant"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, remote",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138549",
+      "grade": "F",
+      "score": 5,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Healthie",
+      "title": "Staff Engineer, Mobile",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "posted": "2026-12-04T05:40:10+00:00",
+      "location": "Worldwide",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "Staff-level title",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -1,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Boulevard",
+      "title": "Staff Software Engineer, Ecosystem",
+      "url": "https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 13 Nov 2026 15:58:11 +0000",
+      "location": "<p> <strong>Headquarters:</strong> United States <br /><strong>URL:</strong> <a href=\"https://joinblvd.com\">https://joinblvd.com</a> </p> <div><h4><strong>Who is Boulevard? </strong></h4> <p>Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most.</p> <p>Before launching in 2016, our founders spent months interviewing salon managers and working behind front desks to understand their pain points so we could design a modern, user-friendly platform that meets the unique needs of their business. Our roots may be in hair salons, but we are built for the broader self-care industry, including many types of salons, spas, medspa, barbershops, and more. Our technology not only helps our customers survive but thrive. Take a look at&nbsp;<a href=\"https://www.joinblvd.com/\">how we (and YOU) can make that happen</a>.&nbsp;</p> <p>We have an insatiable curiosity and embrace experimentation. We believe that simple solutions require the most sophistication, and we design each and every detail to maximize potential, power, and impact. Do our values match? Read through <a href=\"https://www.joinblvd.com/about\">our story and what we value the most</a>.</p> <p>Our team values and celebrates our diverse backgrounds. Being open about who we are and what we do allows us to do the best work of our lives. We believe in equal opportunity for all, and you should too.</p></div><p><strong>Come do the best work of your life at Boulevard.</strong></p> <p>Boulevard customers are passionate about what they do. Their needs are nuanced and critical, and they rely on us to stand alongside them so they can focus on what they do best. As a Staff Software Engineer on the Ecosystem team, you’ll set the technical direction for Boulevard’s external developer platform and its app and integrations ecosystem, then work across teams to make it real.</p> <p>This is a green field opportunity. You’ll shape the API platform, the partner experience, and the foundations partners and customers depend on, including API security, identity and access, audit trails, and eventing infrastructure. It’s an individual contributor role with wide influence: you won’t manage people, you’ll lead through technical judgment, clear communication, and trust, working closely with Engineering, Product Management, Design, Partnerships, and Product Marketing. We’re small enough that your work is visible every day.</p> <p><strong>What you’ll do here:</strong></p> <ul> <li>Set the technical strategy for Boulevard’s API and app ecosystem, making sure it supports company goals and partner needs.</li> <li>Work across engineering teams to align on direction and drive the right implementation, without formal authority over those teams.</li> <li>Lead platform-level changes that cross team boundaries: gain agreement, plan the rollout, and see the work through.</li> <li>Find the gaps between what the platform provides and what business priorities require, and turn them into clear, scoped, prioritized proposals.</li> <li>Learn what partners and integrators need and bring those needs into the platform roadmap.</li> <li>Write and review design documents and architecture decisions, explaining trade-offs and risks to technical and non-technical audiences.</li> <li>Write code and ship high-impact work, setting the standard for quality, observability, and security.</li> <li>Mentor engineers through design reviews, code reviews, and coaching, and remove blockers so teammates can do their best work.</li> <li>Define and monitor system health metrics for the API platform, address technical debt before it affects reliability or performance, and help guide incidents from response to resolution and improvement.</li> </ul> <p><strong>What you’ll need to thrive:</strong></p> <ul> <li>Experience as a Staff-level or senior engineer who has led large, cross-team technical initiatives.</li> <li>Experience building and scaling external-facing API products. GraphQL experience is strongly preferred.</li> <li>Experience building and maintaining integrations with third-party APIs.</li> <li>Experience designing and operating systems at scale, including enterprise-grade systems.</li> <li>Strong proficiency in at least one programming language, such as Python, Java, Go, or Elixir. Elixir experience is a bonus, not a requirement.</li> <li>Influence without authority and sound technical judgment: you gain alignment through clear reasoning and trust, and you anticipate scale, maintenance, and operational cost.</li> <li>Business and partner awareness, and clear communication: you connect technical decisions to business priorities and partner needs, and adapt your message to your audience.</li> <li>A mentor’s mindset, ownership, and forward thinking: you help other engineers grow, move work forward when the path is unclear, state risks openly, and set long-term direction while delivering value in the short term.</li> <li>A plus: experience with multi-tenant SaaS platforms.</li> </ul> <p><strong>How we’ll take care of you:</strong></p> <p>At Boulevard, we work hard to structure compensation in a way that balances internal equity with local market competitiveness, and we're happy to share a good-faith estimate of the base salary range for this role. For U.S. based candidates, the anticipated base salary range is $193,900 - 225,000 per year. In addition to this base compensation, this role may be eligible to participate in a variable compensation program. Final compensation will vary based on a variety of factors which include but are not limited to applicable experience, location, and final leveling.</p><div><h4>How we take care of our team</h4> <p>Our business is deeply immersed in an industry that’s centered around helping people feel their best, so we know that taking care of yourself isn’t selfish; it’s essential. That’s why our culture pairs high standards with genuine care. We don't glorify burnout or wear ‘always on’ as a badge of honor. Instead, we’ve created benefits designed to support you inside and outside of work, so you can bring your best self to both.</p> <p>Here’s how we support you:</p> <ul> <li>Competitive base pay and performance bonus eligibility because you deserve to be rewarded for your impact.</li> <li>Equity participation for all full-time employees because we believe the people helping build Boulevard should share in our long-term success.</li> <li>Comprehensive medical coverage with up to 100% employee premium coverage and 75% dependent coverage to help take care of you and your loved ones.</li> <li>An annual $1,200 HSA employer contribution for eligible plans to help support healthcare costs and future planning.</li> <li>100% covered dental, vision, life, and disability insurance, ensuring you stay healthy, protected, and ready for whatever life brings.</li> <li>12 weeks of fully paid U.S. parental leave supporting all new parents equally as they take the time to bond, adjust, and be present when welcoming a new family member.</li> <li>Flexible paid time off, plus 10 U.S. company holidays, where you are encouraged to rest, recharge, and take the time you need, guilt-free.&nbsp;&nbsp;</li> <li>Fully remote with support, including a $200 home office setup allowance and a $50 monthly WFH reimbursement so your workspace is set up for success.&nbsp;</li> <li>$200 quarterly Boulevard Bucks to prioritize your well-being and stay connected to the industry we serve.</li> <li>And other perks like One Medical membership and Employee Assistant Program.</li> </ul> <p>To learn how Boulevard collects, uses, and protects personal information related to candidates and employees, please review our&nbsp;<a href=\"https://www.joinblvd.com/legal/boulevard-employee-and-personnel-privacy-notice\"><span>Boulevard Employee &amp; Personnel Privacy Notice</span></a>.</p> <p><em>Boulevard Labs, Inc. is an Equal Opportunity Employer committed to hiring a diverse workforce and sustaining an inclusive culture. All employment decisions at Boulevard Labs, Inc. are based on business needs, job requirements, and individual qualifications, without regard to race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law.</em></p> <p><em><strong>Outside Employment Disclosure</strong><br>Boulevard serves the beauty, wellness, and self-care industry, and many of our employees have access to our customers' business and client data. Because of that, we ask all candidates to disclose any concurrent employment, self-employment, ownership interest, or advisory role during the hiring process, including the company name and industry. Disclosure is a normal part of our process and is not by itself a barrier to being hired.&nbsp;Employees in Tier 1 Restricted Roles may not hold concurrent employment, ownership, or an advisory role with a beauty, wellness, self-care, or med-spa business, or with a company that competes with Boulevard. If you currently hold such a role, you are still welcome to apply — please raise it early with your recruiter so we can talk it through.</em></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/boulevard-staff-software-engineer-ecosystem?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, full-stack, platform",
+        "Staff-level title",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -6,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Sezzle",
+      "title": "Senior Data Engineer, Credit Reporting",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 11 Nov 2026 17:01:11 +0000",
+      "location": "<p> <strong>Headquarters:</strong> Turkey <br /><strong>URL:</strong> <a href=\"https://sezzle.com\">https://sezzle.com</a> </p> <p><strong><strong>The salary range for this role is&nbsp;</strong>$4,500 - $6,000<strong>&nbsp;per month (Gross in USD)</strong></strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:&nbsp;</strong></p> <p>We are seeking a talented and motivated, best-in-class <strong>Senior Data Engineer.</strong> This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. This position will own the data pipelines, transformations, and reporting processes that support accurate, complete, and timely furnishing of customer account information to credit bureaus.</p> <p>This role presents an opportunity to work in a fast-paced, high growth environment while taking hands-on ownership of a critical customer-facing data function. You will dig into account data and code, debug SQL and Python workflows, and carry issues from investigation through verified resolution. You will partner with Customer Service to resolve technical dispute escalations, with Compliance to apply approved reporting requirements, and with Engineering when a fix is needed in production services or the consumer app. We are looking for an independent problem solver who can manage recurring reporting operations while improving the systems behind them.<br><br><strong>What You’ll Do:&nbsp;</strong></p> <ul> <li>Own recurring credit bureau furnishing operations, including data preparation,&nbsp;validation, submissions, bureau feedback, exception resolution, and&nbsp;reconciliation &nbsp;</li> <li>Build, maintain, and debug SQL transformations, Python scripts, and data&nbsp;pipelines that produce credit reporting data</li> <li>Trace discrepancies from account activity and source records through&nbsp;transformation logic to furnished outputs; identify root causes and implement&nbsp;lasting fixes &nbsp;</li> <li>Investigate escalations from Customer Service, explain what happened to&nbsp;account data and what should be reported under approved policies, and&nbsp;provide evidence to support their dispute responses &nbsp;</li> <li>Identify all accounts affected by reporting defects, implement corrections and &nbsp;controlled reprocessing, and verify the resulting reporting outcomes &nbsp;</li> <li>Develop automated tests, reconciliations, monitoring, and alerts to catch inaccurate, incomplete, duplicate, or unexpected reporting before submission &nbsp;</li> <li>Partner with Engineering on defects in production services or the consumer&nbsp;app, providing reproducible examples, affected-account analysis, and clear&nbsp;requirements; validate fixes through the reporting pipeline &nbsp;</li> <li>Work with Compliance to translate approved reporting requirements into&nbsp;technical rules and escalate ambiguous reporting scenarios &nbsp;</li> <li>Document reporting logic, data lineage, procedures, and incident resolutions so the process is repeatable and can be supported by others &nbsp;</li> </ul> <p><strong>What We Look For:</strong>&nbsp;</p> <ul> <li>Degree in computer science, engineering, data science, or a related quantitative discipline</li> <li>5+ years of relevant experience in data engineering or software engineering, including hands-on ownership of production data pipelines and operational workflows</li> <li>Advanced SQL skills, including complex joins, account-level reconciliation, data profiling, and troubleshooting transformation logic</li> <li>Strong Python skills, including the ability to read unfamiliar code, debug existing scripts, and implement maintainable fixes</li> <li>Demonstrated ability to independently investigate ambiguous problems, prioritize recurring operations and incidents, and carry issues through to verified resolution&nbsp;</li> <li>Experience with version control, code review, automated testing, monitoring, and safe deployment and reprocessing of data workflows</li> <li>Excellent problem-solving skills, with a track record of tracing data defects across systems and preventing recurrence</li> <li>Strong business judgment and communication skills; able to explain technical findings to Customer Service and Compliance and work effectively with Engineering&nbsp;</li> <li>Fluent in English</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> </ul> <p><strong>Preferred Knowledge and Skills:</strong></p> <ul> <li> <div>Experience with credit reporting dispute workflows, e-OSCAR, Metro 2 format, and investigating escalations from customer support teams</div> </li> <li> <div>Experience with dbt, Redshift, PostgreSQL, AWS, and workflow scheduling or orchestration tools</div> <div></div> </li> <li> <div>Experience in consumer lending, servicing, payments, financial services, banking, fintech, or BNPL</div> </li> </ul> <p><strong>The Tech You’ll Work With:</strong></p> <ul> <li>Python</li> <li>Redshift, PostgreSQL</li> <li>Data build tool (dbt)&nbsp;</li> <li>WS, G Suite, Mac</li> <li>Coding agents Claude, ChatGPT</li> </ul> <p><strong>Interview Process:</strong></p> <ul> <li>Application submitted (you are here)</li> <li>Wonderlic test (30-40 min)</li> <li>Interview with recruiters (30 min)</li> <li>Online coding assessment focused on SQL, Python, and debugging</li> <li>Verbal case study interview. Walk through a credit reporting discrepancy, trace the data and code, and explain how you would correct and prevent the issue.</li> <li>Verbal behavioral interview. Share examples of independently resolving data incidents, improving reliability, and partnering with Engineering and Customer Service.</li> <li>Offer</li> </ul> <p><strong>About You:&nbsp;</strong></p> <ul> <li><strong>You have relentlessly high standards</strong> - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.</li> <li><strong>You’re not bound by convention</strong> - your success—and much of the fun—lies in developing new ways to do things</li> <li><strong>You need action</strong> - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.</li> <li><strong>You earn trust</strong> - you listen attentively, speak candidly, and treat others respectfully.</li> <li><strong>You have backbone; disagree, then commit </strong>- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.</li> <li><strong>You deliver results </strong>- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.</li> </ul> <p><strong>What Makes Working at Sezzle Awesome?&nbsp;</strong></p> <p>At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.</p> <p>#Li-remote #Full-time</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "full-stack",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "senior-titled",
+        "5+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/verint/jobs/senior-full-stack-software-engineer",
+      "grade": "F",
+      "score": -7,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Verint",
+      "title": "Senior Full Stack Software Engineer",
+      "url": "https://himalayas.app/companies/verint/jobs/senior-full-stack-software-engineer?utm_source=api",
+      "posted": "2026-12-05T03:30:17.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Full-Stack-Engineering",
+        "Full-Stack-Developer",
+        "Senior-Full-Stack-Development",
+        "Senior-Full-Stack-Engineer-(React-Node.Js)",
+        "Full-Stack-Engineer-(JavaScript-Python)",
+        "¿Senior-Fullstack-Engineering",
+        "Frontend-Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -16,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "EPAM Systems",
+      "title": "Senior Web Application Security Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 05 Nov 2026 21:24:38 +0000",
+      "location": "<p> <strong>Headquarters:</strong> Armenia, Belarus, Georgia <br /><strong>URL:</strong> <a href=\"http://epam.com\">http://epam.com</a> </p> <div><p>We are looking for an experienced <strong>Senior Web Application Security Engineer</strong> to join and support the client's security team. The specialist will work closely with the broader security team, covering key areas of web application protection and security operations.</p><h3>Responsibilities</h3><ul><li>Configure, tune and maintain Web Application Firewall (WAF) rules and policies using Akamai</li><li>Participate in security incident handling, investigation and resolution related to web application threats</li><li>Conduct reviews of WAF configurations, security policies and web application security posture</li><li>Identify and analyze attack patterns, anomalies and vulnerabilities targeting web applications</li><li>Provide day-to-day support to the security team, sharing expertise and best practices in web app security</li><li>Support integration of security processes across the broader team environment</li></ul><h3>Requirements</h3><ul><li>5+ years of hands-on experience with Akamai (WAF, Kona Site Defender or similar Akamai security products)</li><li>Knowledge of web application security concepts such as OWASP Top 10, DDoS mitigation and bot management</li><li>Experience with WAF rule tuning, false positive management and security incident response</li><li>Capability to work independently and integrate quickly into an existing team</li><li>Proficiency in English communication skills</li></ul><h3>Nice to have</h3><ul><li>Experience with other WAF/CDN platforms such as Cloudflare, F5 and Imperva</li><li>Familiarity with API security</li><li>Security certifications (CISSP, CEH, GWAPT etc.)</li></ul></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "cloudflare",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): cloudflare, full-stack, platform",
+        "senior-titled",
+        "5+ years stated",
+        "location not stated (ask before investing)"
       ]
     }
   ]

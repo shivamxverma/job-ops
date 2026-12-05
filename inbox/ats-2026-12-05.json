@@ -1,0 +1,79 @@
+{
+  "pulled": "2026-12-05",
+  "scanned": 870,
+  "survived": 67,
+  "hits": [
+    {
+      "id": "lever:paytm:bc432411-71ae-499e-a1c1-2f96c33c93c5",
+      "grade": "D",
+      "score": 32,
+      "source": "lever (seed list)",
+      "company": "Paytm",
+      "domain": "paytm.com",
+      "title": "Senior Data Engineer",
+      "url": "https://jobs.lever.co/paytm/bc432411-71ae-499e-a1c1-2f96c33c93c5",
+      "posted": "2026-08-26T06:43:09.429Z",
+      "location": "Noida, Uttar Pradesh",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "kafka"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "ci/cd",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: kafka",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "senior-titled",
+        "4+ years stated (stretch)",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "lever:paytm:36c5d486-c953-401f-a5eb-5689ad86f373",
+      "grade": "F",
+      "score": 27,
+      "source": "lever (seed list)",
+      "company": "Paytm",
+      "domain": "paytm.com",
+      "title": "Lead DevOps Engineer",
+      "url": "https://jobs.lever.co/paytm/36c5d486-c953-401f-a5eb-5689ad86f373",
+      "posted": "2026-11-02T09:42:24.279Z",
+      "location": "Noida, Uttar Pradesh",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "redis",
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: redis, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: India-based"
+      ]
+    }
+  ]
+}

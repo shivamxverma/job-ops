@@ -192,6 +192,7 @@
   "50749969": 422,
   "50759755": 438,
   "50763415": 437,
+  "50769237": 449,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -465,5 +466,8 @@
   "boards:him:https://himalayas.app/companies/sme-careers/jobs/angular-engineer": 445,
   "boards:him:https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python": 446,
   "boards:him:https://himalayas.app/companies/sme-careers/jobs/r-engineer": 447,
-  "boards:him:https://himalayas.app/companies/turing/jobs/qc-packaging-engineer": 448
+  "boards:him:https://himalayas.app/companies/turing/jobs/qc-packaging-engineer": 448,
+  "boards:him:https://himalayas.app/companies/turing/jobs/ml-engineer-llm-agentic-evaluations": 450,
+  "boards:him:https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170": 451,
+  "ats:ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b": 452
 }

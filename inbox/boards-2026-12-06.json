@@ -1,0 +1,550 @@
+{
+  "pulled": "2026-12-06",
+  "scanned": 356,
+  "survived": 181,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/startree/jobs/software-engineer-data",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "StarTree",
+      "title": "Software Engineer, Data",
+      "url": "https://himalayas.app/companies/startree/jobs/software-engineer-data?utm_source=api",
+      "posted": "2026-12-05T16:56:54.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Data-Engineer",
+        "Distributed-Systems-Engineer",
+        "Backend-Engineer",
+        "Analytics-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "llm"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "real-time"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, llm",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/accurant-international/jobs/qa-engineer",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Accurant International",
+      "title": "QA Engineer",
+      "url": "https://himalayas.app/companies/accurant-international/jobs/qa-engineer?utm_source=api",
+      "posted": "2026-12-05T13:27:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "QA-Engineer",
+        "Software-QA-Engineer",
+        "Automation-Testing",
+        "Quality-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/swe-bench-data-engineer-data-scientist",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "SWE Bench – Data Engineer/Data Scientist",
+      "url": "https://himalayas.app/companies/turing/jobs/swe-bench-data-engineer-data-scientist?utm_source=api",
+      "posted": "2026-12-05T04:58:06.000Z",
+      "location": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Scientist",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "C",
+      "score": 53,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Life360",
+      "title": "Senior Software Engineer, Verticals (AI Native)",
+      "url": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Sat, 14 Nov 2026 17:00:42 +0000",
+      "location": "<p> <strong>Headquarters:</strong> Canada <br /><strong>URL:</strong> <a href=\"http://www.life360.com\">http://www.life360.com</a> </p> <h3>About Life360</h3> <p>Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch. Life360 serves approximately 107.7 million monthly active users (MAU), as of September 30, 2026, across more than 180 countries.&nbsp;&nbsp;</p> <p>Life360 delivers peace of mind and enhances everyday family life with seamless coordination for all the moments that matter, big and small. By continuing to innovate and deliver for our customers, we have become a household name and the must-have mobile-based membership for families (and those friends who are basically family).</p> <p>Life360 has more than 500 (and growing!) remote-first employees. For more information, please visit <a href=\"http://life360.com/\">life360.com</a>.</p> <p><strong><em>Life360 is a Remote First company, which means a remote work environment will be the primary experience for all employees. All positions, unless otherwise specified, can be performed remotely (within the US and Canada) regardless of any specified location above.&nbsp;</em></strong></p> <h4>We are AI Native</h4> <p>We are building an AI native company where AI is an integral part of how we build and operate. AI tool usage during interviews varies by role. You may be asked to demonstrate proficiency with AI tools, discuss how you leverage AI, or complete interview exercises without AI assistance. Your Recruiter will provide clear guidance as you move through the interview process.</p> <p>Undisclosed use of AI not previously discussed with or approved by your Recruiter may impact your candidacy.</p> <h3>About The Team</h3> <p>This role sits on the Verticals team within Life360 — the group building the next frontier of meaningful connection beyond the core family circle. This role's initial focus is Aging in Place: helping aging parents stay safely independent while giving the families around them real peace of mind. Over time, this role may flex to support other emerging verticals — Things (Tile, connected trackers) or Pets — as priorities shift, so we're looking for someone who wants to help define the pattern for new member segments, not just ship one feature set.</p> <p>We are a product-minded, AI-Native engineering team. That means AI isn't just a tool we use — it's how we work. We've redesigned our team workflows around AI, treating it as a first-class collaborator at every stage: ideation, coding, testing, review, and iteration. We ship faster and go deeper because of it, and we're looking for someone who wants to help define what that looks like at scale.</p> <h3>About the Job</h3> <p>Life360 is hiring an AI Native Senior Software Engineer — a senior engineer who doesn't just use AI tools, but thinks natively in them. You'll be central to how the Verticals team builds products.</p> <p>You'll design and build features that serve one of our most important and fastest-growing member segments: aging parents who want to stay safely connected with, and independent from, the families who care about them. As priorities change, you may also apply these same patterns to Things (connected trackers) or Pets.</p> <p>You will take full ownership of what you build from the first line of code through production, on-call, and the member impact it has. You obsess over the humans on the other end of the product, not just the ticket.</p> <p>Full-stack experience is required for this role — you should be comfortable moving between backend services and the mobile surfaces that expose them. Our stack spans Spring Boot microservices, Java, Kafka, and Kafka Streams on the backend, a modern cloud-native platform on AWS, and native iOS (Swift) and Android (Kotlin) apps on the client side.</p> <p>In your first year, success looks like having shipped end-to-end features serving the Aging in Place member segment and establishing at least one AI-native workflow the broader team adopts.</p> <p><em>For candidates based in the US, the salary range for this position is $103,500 to $192,000 USD. For candidates based out of Canada, the salary range for this position is 149,500 to 177,500 CAD. </em><strong><em>Note: Please be aware that the job title for positions in Canada will be \"Developer\" in lieu of \"Engineer.\" </em></strong><em>We take into consideration an individual's background, job-related knowledge, skills, and experience in determining final salary. Base pay may also vary based on geographic location, with US work locations falling into one of three geographic tiers.</em></p> <p>Total compensation is inclusive of equity compensation in the form of <strong>Restricted Stock Units (RSUs)</strong>, as well as a comprehensive benefits package, including medical, dental, vision, financial, and other benefits.&nbsp;</p> <h3>What You’ll Do</h3> <ul> <li>Ship end-to-end across the stack — from backend services and APIs through to the iOS and Android surfaces members use, serving tens of millions of users — moving between layers as the feature demands.</li> <li>Work with AI (Claude Code) as a first-class collaborator — orchestrate agents to create specs, generate code, and perform reviews, moving faster without sacrificing quality.</li> <li>Define and codify AI-Native engineering practices for the Verticals team, establishing playbooks the broader org can adopt.</li> <li>Collaborate closely with product managers and designers to turn complex user problems into scalable engineering solutions.</li> <li>Contribute to architectural decisions, code reviews, and a culture of craft and continuous improvement.</li> <li>Participate in on-call rotation and incident response.</li> <li>Mentor team members and contribute to team processes and technical standards.</li> <li>Support performance, reliability, and accessibility across the features you own.</li> <li>Adapt patterns and services built for Aging in Place to future verticals (Things, Pets) as team scope expands.</li> </ul> <h3>What We’re Looking For</h3> <ul> <li>4+ years of experience building and operating high-quality, consumer-scale services.</li> <li>1+ years of hands-on experience prompting, evaluating, and building with LLMs.</li> <li>Full-stack proficiency spanning backend services (Java, Spring Boot, Kafka) and mobile client development (Swift for iOS and/or Kotlin for Android), with the versatility to work across the whole stack as needed.</li> <li>Hands-on experience with agentic workflows, prompt engineering, context window management, and MCP/function calling.</li> <li>A track record of using AI tooling to multiply your own output — not just as autocomplete, but as a development partner.</li> <li>A strong sense of ownership — you don't wait to be told what to fix, and you follow through past \"it works on my machine\" to \"it works for the member, in production, at scale.\"</li> <li>Strong communication and collaboration skills — you work well with product, design, and platform engineers.</li> <li>Excitement for defining what it means to be AI-Native — you're not waiting for the playbook, you want to write it.</li> <li>Empathy for the humans behind the product — an aging parent trying to stay independent, or a family member trying to help from afar.</li> <li>Bachelor's Degree in a Technical field, or equivalent experience.</li> </ul> <p><strong>Nice-to-Have</strong></p> <ul> <li>Experience with IoT, telematics, or embedded/hardware-adjacent systems.</li> <li>Familiarity with Kafka, Kinesis, or other high-throughput streaming platforms.</li> <li>Background with observability tooling (Prometheus, Grafana, OpenTelemetry, DataDog).</li> </ul> <h4>AI-Native Expectations</h4> <p>We use AI coding tools as a professional standard on this team. Here's what that means in practice:</p> <ul> <li><strong>Daily use:</strong> You use AI coding assistants (we support Claude Code, Cursor, and GitHub Copilot) for real, substantive tasks: analysis, coding, refactoring, testing, navigating codebases, and documentation. Not just research or autocomplete but as a development partner.</li> <li><strong>Judgment and ownership:</strong> AI-generated code gets the same review you'd give any PR. You are accountable for everything you ship.</li> <li><strong>Velocity:</strong> We expect senior engineers who use AI well to operate with meaningful leverage — doing more with the same time, taking on problems that would otherwise require a larger team.</li> <li><strong>Team leadership:</strong> You share what works. You automate prompting strategies that others can build on and help teammates earlier in their AI workflow adoption get up to speed.</li> <li><strong>Continuous learning:</strong> The tooling is changing fast. You stay current and bring recommendations to the team when something would meaningfully improve how we work.</li> </ul> <h3>Our Benefits</h3> <ul> <li>Medical, dental, vision, life and disability insurance plans (100% paid for US employees). We offer life and disability as well as supplemental plans for medical and dental for Canadian employees.</li> <li>401(k) plan with company matching program in the US and RRSP with DPSP plan for Canadian employees.</li> <li>Paid parental leave.</li> <li>Mental Wellness Program &amp; Employee Assistance Program (EAP) for mental well-being.</li> <li>Generous time off: flexible PTO, companywide holidays throughout the year plus summer and winter shutdowns.</li> <li>Learning &amp; Development programs.</li> <li>Equipment, tools, and reimbursement support for a productive remote environment.</li> <li>Free Life360 Platinum Membership and Tile trackers.</li> </ul> <p><strong>AI Usage: </strong>We use AI to help make our hiring process efficient. That said, every hiring decision is made by real Life360 hiring teams</p> <h3>Life360 Values</h3> <p>Our company’s mission-driven culture is guided by our shared values to create a trusted work environment where you can bring your authentic self to work and make a positive difference&nbsp;</p> <ul> <li>Be a Good Person - We have a team of high integrity people you can trust.&nbsp;</li> <li>Be Direct With Respect - We communicate directly, even when it’s hard.</li> <li>Members Before Metrics - We focus on building an exceptional experience for families.&nbsp;</li> <li>High Intensity, High Impact - We do whatever it takes to get the job done.&nbsp;</li> </ul> <h3>Our Commitment to Belonging</h3> <p>Life360 is an equal opportunity employer. We don’t discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, disability status, or any other legally protected status. We believe diverse perspectives make us better, and we’re building a workplace that reflects the communities we serve. Don’t meet every qualification? Apply anyway.</p> <p>&nbsp;</p> <p><strong>#LI-Remote</strong></p> <p><em>____________________________________________________________________________</em></p> <p>&nbsp;</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "kafka",
+          "llm"
+        ],
+        "weak": [
+          "aws",
+          "full-stack",
+          "backend",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, kafka, llm",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "senior-titled",
+        "0-1 years ok",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/moring-ai/jobs/content-growth-engineer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Moring Ai",
+      "title": "Content Growth Engineer",
+      "url": "https://himalayas.app/companies/moring-ai/jobs/content-growth-engineer?utm_source=api",
+      "posted": "2026-12-05T08:31:16.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Content-Growth-Engineer",
+        "Growth-Marketer",
+        "Content-Marketing-Manager",
+        "Social-Media-Content-Strategist"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/jumpcloud/jobs/staff-software-engineer-identity-ai-platform-india",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "JumpCloud",
+      "title": "Staff Software Engineer, Identity & AI Platform- India",
+      "url": "https://himalayas.app/companies/jumpcloud/jobs/staff-software-engineer-identity-ai-platform-india?utm_source=api",
+      "posted": "2026-12-05T12:25:57.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Platform-Engineer",
+        "Identity-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgres",
+          "redis",
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgres, redis, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Xperteez Technology",
+      "title": "Senior Software Engineer, Remote - Contract",
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955?utm_source=api",
+      "posted": "2026-12-05T15:46:23.000Z",
+      "location": "",
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "DevOps-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "docker"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "c++",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, docker",
+        "senior-titled",
+        "reachable: remote worldwide",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-8368715911",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Senior Software Engineer – C#(LLM Evaluation & Repository Validation)",
+      "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-8368715911?utm_source=api",
+      "posted": "2026-12-05T05:53:59.000Z",
+      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "ML-Evaluation-Engineer",
+        "Developer-Tools-Engineer",
+        "Quality-Assurance-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "developer tools",
+          "llm"
+        ],
+        "weak": [
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: docker, developer tools, llm",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/turing/jobs/azure-devops-engineer-langgraph",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Turing",
+      "title": "Azure DevOps Engineer(LangGraph)",
+      "url": "https://himalayas.app/companies/turing/jobs/azure-devops-engineer-langgraph?utm_source=api",
+      "posted": "2026-12-05T06:21:07.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Azure-DevOps-Engineer",
+        "DevOps-Engineer",
+        "Cloud-Engineer",
+        "Platform-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/outreach-io/jobs/senior-technical-support-engineer-india-5-30-am-ist-to-2-30-pm-ist",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Outreach.io",
+      "title": "Senior Technical Support Engineer - India (5:30 AM IST to 2:30 PM IST)",
+      "url": "https://himalayas.app/companies/outreach-io/jobs/senior-technical-support-engineer-india-5-30-am-ist-to-2-30-pm-ist?utm_source=api",
+      "posted": "2026-12-05T13:50:30.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Technical-Support-Engineer",
+        "Support-Engineer",
+        "SaaS-Support-Engineer",
+        "Production-Support-Engineer",
+        "Customer-Support-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "pipeline",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, pipeline, ai agent",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/acumen-fund-inc/jobs/ai-product-engineer-acumen-academy-12-month-contract",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Acumen Fund, Inc.",
+      "title": "AI Product Engineer , Acumen Academy (12 month contract)",
+      "url": "https://himalayas.app/companies/acumen-fund-inc/jobs/ai-product-engineer-acumen-academy-12-month-contract?utm_source=api",
+      "posted": "2026-12-05T07:26:09.000Z",
+      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nepal, Netherlands, Nicaragua, Niger, Nigeria, North Macedonia, Norway, Oman, Pakistan, Palestine, State of, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include British Indian Ocean Territory/India"
+      },
+      "tags": [
+        "AI-Product-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres"
+        ],
+        "weak": [
+          "full-stack",
+          "backend"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgres",
+        "5+ years stated",
+        "reachable: restrictions include British Indian Ocean Territory/India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/pavago/jobs/senior-full-stack-software-engineer-2441308353",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Pavago",
+      "title": "Senior Full Stack Software Engineer",
+      "url": "https://himalayas.app/companies/pavago/jobs/senior-full-stack-software-engineer-2441308353?utm_source=api",
+      "posted": "2026-12-05T08:46:37.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "fastapi",
+          "postgresql",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "javascript",
+          "mongodb",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, fastapi, postgresql",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/critical-start/jobs/senior-security-engineer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Critical Start",
+      "title": "Senior Security Engineer",
+      "url": "https://himalayas.app/companies/critical-start/jobs/senior-security-engineer?utm_source=api",
+      "posted": "2026-12-05T07:55:32.000Z",
+      "location": "India, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Security-Engineer",
+        "Detection-Engineer",
+        "SOC-Engineer",
+        "SOAR-Engineer",
+        "Cloud-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): python, aws, ci/cd",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

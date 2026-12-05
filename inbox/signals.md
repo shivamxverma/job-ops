@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent** — B | Sat, 05 Dec 2026 | Inc42: https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/ | why: sector: ai; funding: secures
+
 - [ ] **From Astrobase To Secret Alchemist — Indian Startups** — C | Sat, 05 Dec 2026 | Inc42: https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/ | why: funding: raised
 
 - [ ] **Gaurav Munjal’s New Consumer AI Startup Magic** — B | Fri, 04 Dec 2026 | Inc42: https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/ | why: sector: ai; funding: raises

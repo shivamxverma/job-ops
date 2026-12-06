@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-06",
-  "scanned": 356,
-  "survived": 181,
+  "scanned": 711,
+  "survived": 358,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/startree/jobs/software-engineer-data",
@@ -541,6 +541,267 @@
         "stack (weak): python, aws, ci/cd",
         "senior-titled",
         "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/plan-a-technologies/jobs/net-full-stack-developer",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Plan A Technologies",
+      "title": ".NET Full Stack Developer",
+      "url": "https://himalayas.app/companies/plan-a-technologies/jobs/net-full-stack-developer?utm_source=api",
+      "posted": "2026-12-06T02:35:42.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        ".NET-Full-Stack-Developer",
+        "Full-Stack-Developer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Web-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "infrastructure engineer",
+          "distributed systems",
+          "redis"
+        ],
+        "weak": [
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "automation",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: infrastructure engineer, distributed systems, redis",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/aarvexa/jobs/backend-developer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Aarvexa",
+      "title": "Backend Developer",
+      "url": "https://himalayas.app/companies/aarvexa/jobs/backend-developer?utm_source=api",
+      "posted": "2026-12-05T19:27:17.000Z",
+      "location": "India, United States",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer",
+          "node.js",
+          "typescript",
+          "postgres",
+          "llm"
+        ],
+        "weak": [
+          "next.js",
+          "node",
+          "cloudflare",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer, node.js, typescript, postgres",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mirantis/jobs/senior-software-engineer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mirantis",
+      "title": "Senior Software Engineer",
+      "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer?utm_source=api",
+      "posted": "2026-12-06T06:27:09.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "playwright"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "full-stack",
+          "backend",
+          "platform",
+          "pipeline",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: typescript, playwright",
+        "story fit: Hireflow/klimb.io AI metering (playwright)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-3169075016",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-3169075016?utm_source=api",
+      "posted": "2026-12-06T02:04:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Fintech-Backend-Engineer",
+        "Backend-AI-Engineer",
+        "AI-Backend-Engineer",
+        "Backend-Software-Engineer-(Fintech)",
+        "Backend-Engineer-(Fintech)",
+        "Fintech-Backend-Developer",
+        "Backend-AI-Engineering",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/chabez-tech/jobs/claude-automation-ai-engineer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Chabez Tech",
+      "title": "Claude Automation AI Engineer",
+      "url": "https://himalayas.app/companies/chabez-tech/jobs/claude-automation-ai-engineer?utm_source=api",
+      "posted": "2026-12-06T01:12:20.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Automation-Engineer",
+        "Software-Engineer",
+        "CRM-Developer",
+        "Full-Stack-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "javascript",
+          "full-stack",
+          "automation",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, javascript, full-stack",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/cspring/jobs/ai-architect",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "CSpring",
+      "title": "AI Architect",
+      "url": "https://himalayas.app/companies/cspring/jobs/ai-architect?utm_source=api",
+      "posted": "2026-12-06T01:55:46.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Architect",
+        "AI-Engineer",
+        "Solutions-Architect",
+        "Enterprise-Architect",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "Architect-level title",
+        "3+ years stated (stretch)",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

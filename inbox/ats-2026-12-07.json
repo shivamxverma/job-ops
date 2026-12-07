@@ -1,0 +1,50 @@
+{
+  "pulled": "2026-12-07",
+  "scanned": 864,
+  "survived": 65,
+  "hits": [
+    {
+      "id": "lever:100ms:72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+      "grade": "B",
+      "score": 78,
+      "source": "lever (seed list)",
+      "company": "100ms",
+      "domain": "100ms.live",
+      "title": "Product Engineer – Live Video(100ms.live)",
+      "url": "https://jobs.lever.co/100ms/72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+      "posted": "2026-12-07T04:54:37.727Z",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript",
+          "redis",
+          "kafka",
+          "kubernetes",
+          "websocket"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "ci/cd",
+          "c++",
+          "backend",
+          "platform",
+          "real-time",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript, redis, kafka",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

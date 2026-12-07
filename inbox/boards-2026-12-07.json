@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-07",
-  "scanned": 354,
-  "survived": 179,
+  "scanned": 708,
+  "survived": 360,
   "hits": [
     {
       "id": "rok:1138621",
@@ -214,6 +214,370 @@
       },
       "why": [
         "stack (weak): react, full-stack",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/grovebybanyan/jobs/software-development-engineer-in-test-ii",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Banyan Software",
+      "title": "Software Development Engineer in Test II",
+      "url": "https://himalayas.app/companies/grovebybanyan/jobs/software-development-engineer-in-test-ii?utm_source=api",
+      "posted": "2026-12-07T07:24:39.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer-in-Test",
+        "Quality-Engineer",
+        "QA-Automation-Engineer",
+        "SDET",
+        "Automation-Testing"
+      ],
+      "matched": {
+        "strong": [
+          "playwright"
+        ],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: playwright",
+        "story fit: Hireflow/klimb.io AI metering (playwright)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-4212071181",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Capgemini Technology Services",
+      "title": "FBS Data Engineer",
+      "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-4212071181?utm_source=api",
+      "posted": "2026-12-07T07:40:42.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Analytics-Engineer",
+        "ETL-Developer",
+        "Data-Pipeline-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "etl",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): etl, pipeline",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert-9145548129",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Data Engineer - AI Coding Expert",
+      "url": "https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert-9145548129?utm_source=api",
+      "posted": "2026-12-07T01:23:56.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineering",
+        "AI-Coding",
+        "Software-Engineer",
+        "Data-Infrastructure",
+        "AI-Evaluation"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "etl",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, etl, pipeline",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SupplyHouse.com",
+      "title": "QA Engineer",
+      "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
+      "posted": "2026-12-06T22:26:44.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "QA-Engineer",
+        "Software-Test-Engineer",
+        "Automation-Testing",
+        "Quality-Assurance-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "backend",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, backend, automation",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/avalara/jobs/sr-site-reliability-engineer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Avalara",
+      "title": "Sr. Site Reliability Engineer",
+      "url": "https://himalayas.app/companies/avalara/jobs/sr-site-reliability-engineer?utm_source=api",
+      "posted": "2026-12-06T21:36:37.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Site-Reliability-Engineer",
+        "DevOps-Engineer",
+        "Observability-Engineer",
+        "Cloud-Platform-Engineer",
+        "Reliability-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kubernetes"
+        ],
+        "weak": [
+          "linux",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/integrations-senior-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Integrations - Senior Engineer",
+      "url": "https://himalayas.app/companies/tjx/jobs/integrations-senior-engineer?utm_source=api",
+      "posted": "2026-12-06T19:56:00.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Integration-Engineer",
+        "API-Engineer",
+        "Cloud-Integration-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, pipeline",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138639",
+      "grade": "F",
+      "score": 5,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Grafana Labs",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+      "posted": "2026-12-06T02:40:04+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "Staff-level title",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1138638",
+      "grade": "F",
+      "score": 5,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Grafana Labs",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+      "posted": "2026-12-06T02:20:05+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "Staff-level title",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/unison-group/jobs/software-engineer-lifeasia",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Unison Group",
+      "title": "Software Engineer (LifeAsia)",
+      "url": "https://himalayas.app/companies/unison-group/jobs/software-engineer-lifeasia?utm_source=api",
+      "posted": "2026-12-06T22:17:02.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Software-Developer",
+        "Application-Engineer",
+        "Systems-Engineer",
+        "Insurance-Software-Engineering"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "automation",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack (weak): automation, junior",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/staff-engineer-data-engineering-analytics-ai-ml",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Staff Engineer - Data Engineering, Analytics & AI/ML",
+      "url": "https://himalayas.app/companies/tjx/jobs/staff-engineer-data-engineering-analytics-ai-ml?utm_source=api",
+      "posted": "2026-12-06T19:54:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering-Manager",
+        "Analytics-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "etl",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, etl, pipeline",
         "Staff-level title",
         "reachable: restrictions include India",
         "board tags it Senior",

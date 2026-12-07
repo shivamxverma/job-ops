@@ -11,6 +11,12 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Namma Yatri Parent Moving Tech** — B | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/ | why: sector: platform; funding: raises; 📍 bengaluru
+- [ ] **Trackk** — B | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/ | why: sector: platform; funding: raised
+- [ ] **Gen Z investing platform Trackk** — B | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47 | why: sector: platform; funding: raises
+- [ ] **Cancer Diagnostics Startup PathnSitu** — C | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/ | why: funding: raises
+- [ ] **PathnSitu Biotechnologies** — C | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/pathnsitu-biotechnologies-raises-rs-105-cr-led-by-healthquad-fund-iii | why: funding: raises
+
 - [ ] **Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent** — B | Sat, 05 Dec 2026 | Inc42: https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/ | why: sector: ai; funding: secures
 
 - [ ] **From Astrobase To Secret Alchemist — Indian Startups** — C | Sat, 05 Dec 2026 | Inc42: https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/ | why: funding: raised

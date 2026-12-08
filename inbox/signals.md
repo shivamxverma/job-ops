@@ -11,6 +11,12 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **slice** — B | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/ | why: sector: ai; funding: raises; also: YourStory
+- [ ] **Sachin Bansal’s Navi** — B | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/ | why: sector: fintech; funding: raised
+- [ ] **InCred** — C | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/ | why: stage: late-stage; sector: fintech; funding: raises
+- [ ] **Sachin Bansal-backed Navi** — C | Tue, 08 Dec 2026 | YourStory: https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus | why: funding: raises
+- [ ] **Curefoods** — C | Tue, 08 Dec 2026 | YourStory: https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital | why: funding: raises
+
 - [ ] **ARKLE Energy Nets ₹20 Cr To Expand Battery Production** — A | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/ | why: stage: early-stage; sector: deeptech; funding: raised
 - [ ] **Lenskart Backs AI Customer Engagement Startup Comify** — B | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/ | why: sector: ai; funding: funding round
 - [ ] **Shravin Bharti Mittal-founded Unbound** — B | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii | why: sector: ai, fintech; funding: raises

@@ -1,0 +1,234 @@
+{
+  "pulled": "2026-12-09",
+  "scanned": 358,
+  "survived": 186,
+  "hits": [
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "C",
+      "score": 57,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "G-P",
+      "title": "Software Engineer II",
+      "url": "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 18 Nov 2026 11:31:09 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7529/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> India <br /><strong>URL:</strong> <a href=\"https://www.g-p.com\">https://www.g-p.com</a> </p> <div><p><strong><span>About Us</span></strong></p> <p><span>Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere.</span></p> <p><span>Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexibility and resources, fostering an environment where innovation thrives and every contribution is valued and celebrated.</span></p> <p><span>The work you do here will positively impact lives around the world. We stand by our promise: Opportunity Made Possible. In addition to competitive compensation and benefits, we invite you to join us in expanding your skills and helping to reshape the future of work.</span></p> <p><span>At G-P, we assist organizations in building exceptional global teams in days, not months—streamlining the hiring, onboarding, and management process to unlock growth potential for all.</span></p></div><p></p> <p><strong>About the Company</strong></p> <p>G-P is the world’s first agentic Global Employment Platform built to turn global HR and compliance into a growth engine. We’ve distilled 14+ years of legal and HR expertise into a single, secure tech stack that supports compliant employment in 180+ countries — allowing you to stop managing complexity and start driving revenue. Our technology is engineered to adapt entirely to you — designed to support you at every stage of your growth journey, and integrate securely with the systems you already use. By embedding global labor law intelligence directly into every cross-border workflow, we empower you to scale your workforce in minutes, protect your business from liability, and operate with the agility of a local competitor — anywhere on Earth.&nbsp;</p> <p>&nbsp;</p> <p><strong>About this Position</strong></p> <p>We are looking for a mid-level Software Engineer II to design, build, and scale our AI powered product features with agentic experiences using AI agents and multi-agent workflows. Operating at the crossroads of Agentic AI and full-stack product engineering, you will harness the latest foundation or purpose-fit models and modern agent frameworks to resolve intricate business challenges.</p> <p>&nbsp;</p> <p><strong>What you will do:</strong></p> <ul> <li>Design, build, and operate production AI features across the stack (APIs, services, and product UI) using modern cloud architectures</li> <li>Design and implement agentic systems: tool-calling agents, multi-step workflows, and multi-agent orchestration patterns with guardrails, authz, rate limits, retries, fallbacks, and safe human-in-the-loop paths</li> <li>Own quality loops: offline/online evals, benchmarks, regression sets, prompt/version management, A/B or canary rollouts, and continuous improvement of evals, accuracy, latency, and cost</li> <li>Instrument AI systems for production: tracing, token/cost metrics, failure taxonomy, grounding/hallucination signals, and operational runbooks</li> <li>Collaborate with Product and UX to translate ambiguous use cases into shippable, measurable outcomes</li> <li>Contribute to shared AI platform patterns (agent frameworks, RAG/retrieval, memory, tool registries, evaluation harnesses) and evolve the SDLC for AI delivery</li> </ul> <p>&nbsp;</p> <p><strong>What we're looking for:</strong></p> <ul> <li>3+ years building Agentic / SaaS / enterprise software in distributed teams</li> <li>Strong full-stack foundations: Python, TypeScript, React, Node.js, APIs, and modern databases</li> <li>Hands-on experience with AWS Bedrock, AgentCore, Strands Agents SDK (or comparable frameworks like LangGraph, CrewAI, or Claude Agent SDK), including function/tool calling, structured outputs, and streaming responses.</li> <li>Deep practical understanding of multi-agent orchestration, context management, and API integrations across models.</li> <li>Hands-on experience shipping, scaling and improving AI applications in production (LLM apps, RAG, copilots, or agent workflows)</li> <li>Working knowledge of agent design: tools/function calling, state/memory, orchestration graphs, and failure handling</li> <li>Familiarity with cloud architectures (AWS preferred) and shipping services with CI/CD, monitoring, and secure defaults</li> <li>Startup / high-growth experience desirable</li> </ul> <p></p><div><div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <p><span>Our ranges are established using objective market benchmarking data for this level of work. Final placement within the range is determined by gender-neutral criteria, including the candidate's relevant skills, experience, and specific qualifications for the role.</span></p> <p><span>Actual compensation for this position may vary and will depend on multiple factors such as relevant qualifications, experience, education, and geographic location. For Full-Time Regular Employees, this position is also eligible for additional compensation as follows:<br></span></p> <ul> <li><span>Sales Roles: This position is eligible for a commission structure in addition to base salary.</span></li> <li><span>Non-Sales Roles: This position is eligible for an annual bonus which is paid dependent on various factors, including and without limitation, individual and company performance in addition to base salary.</span></li> </ul> <p><span><strong>Benefits&nbsp;</strong></span></p> <div> <p><span>G-P values its employees and offers excellent benefits and perks including generous paid parental leave, flexible time off, spending accounts, medical insurance, dental insurance, vision insurance, sabbatical after 5 years and more.</span></p> </div> <div>&nbsp;</div> <div> <p><span><em>Individuals residing, or applying to work, in the<span>&nbsp;</span><strong>United States: California or Philadelphia</strong>,<span>&nbsp;</span><strong>Pennsylvania,<span>&nbsp;</span></strong>please review the following additional information:<br><br>G-P will consider qualified applicants with arrest or conviction records in accordance with the California Fair Chance Act, Los Angeles City Fair Chance Act Ordinance, Los Angeles County Fair Chance Act Ordinance, and San Francisco Fair Chance Act Ordinance. Los Angeles applicants can review additional information regarding the Los Angeles City Fair Chance Act here:<span>&nbsp;</span><a href=\"https://shared.outlook.inky.com/link?domain=urldefense.com&amp;t=h.eJxFUF1PwjAU_Suy-GRkZV33hS8SVAQJjCw84EvTtR10dGvTFXQY_7sb0fhwT3LOufeem_vlnIx0xjfOwVrdjAHoKOMFrxvuUlWBsw8w_vVySlxJqLCtu1dnsNVSEdaAgoqDAitlBeV3cGRVBxOtpaCktk1HCmU6TI04E9t3PFfdZMtN7408F_ouRK5mBcYPi2wr-xoM1hHeZa-0Ykmp_UOJEXue0HYzgFmbTEUphzJJ8dwzDaIZEYty-rn5mIUaQS_2ZyZ98tIin33UwQt-W9rV3K-X1fEzupQVwXkeZrvJktX--vB-69zfOMf-A3upciLFhVih6qEmxtbdjUAqw4WU7eN-qK8vCXIKecgYz2mQ5JzFSQwDThiCNPaiIAZeFMEQ-Z3qIohGoY_6DN5nWGpOl79Nvcquyf9cdNz7_gFnYIED.MEQCICChUMF1POWhdDQaggM0FRjjJZ1lAcLJ15DZZDq3zupvAiAx1VO2lLsi1vKRs7_BzTCXX81huhJ5uOVsv4BIuvW39A\">Fair Chance Initiative for Hiring Ordinance</a>, and Philadelphia applicants can review information pertaining to Philadelphia’s Fair Criminal Record Screening Standards Ordinance here:<span>&nbsp;</span><a href=\"https://shared.outlook.inky.com/link?domain=urldefense.com&amp;t=h.eJxFj1tvgjAAhf-Kkj0OSku5uZcZNi-bmxqefGpKW6FYoCko6rL_PjFb9vidk5wv58s6GmVNRlbRdbqdAHBDLvaiboXDmgqcPEDIb9f3vaMLqaiTNydQCS4pQC6CLkYeDNwIh2BGpbGTgtZM2AtpZJ3biva2btpOGEfzPSFP4_E6JLt0wSoel9orSoL565RdtmOUXuJElspW8YYsoWkxS6l8K5Pztp8HGiMYeXOzeYGbfTbva39G3lfd59KrV9XhHF7LipIsC9Ld9H3d8zL5eLAeR9ZheJerJqNKXmknm9rW1HS1MC1QjRFSqctzbuv7XT9jSASci4z5cSZ4FEfIF5RjxCIY-hGAYYgC7N1SByPsBh4eHGJwdMwcr39LQ8rv5n-WN4bfP1nrdLY.MEUCIA1-pP3eRDEfOnGzDHEJO_5cRL2WrthGwPNyFvUSTvbwAiEA_qA8gsy2BPUN-ydrjIruYGuY5d00Vye8J-RWpWPUJeo\">Fair Chance Poster</a>. Any consideration of a candidate’s background check with arrest or conviction records will include an individualized assessment based on the factors required by applicable law, including the candidate’s specific record and the duties and requirements of the specific job.</em></span></p> </div> </div> </div> </div> </div> </div> </div> </div> </div> </div> </div> </div> <p><span><strong>G-P. Global Made Possible.</strong></span></p> <p><span><em>G-P is a proud Equal Opportunity Employer, and we are committed to building and maintaining a diverse, equitable and inclusive culture that celebrates authenticity. We prohibit discrimination and harassment against employees or applicants on the basis of race, color, creed, religion, national origin, ancestry, citizenship status, age, sex or gender (including pregnancy, childbirth, and pregnancy-related conditions), gender identity or expression (including transgender status), sexual orientation, marital status, military service and veteran status, physical or mental disability, genetic information, or any other legally protected status.</em></span></p> <p><span><em><span>G-P also is committed to providing reasonable accommodations to individuals with disabilities. Individuals with disabilities are encouraged to apply for these positions. If you need an accommodation due to a disability during the interview process, please contact us at <a href=\"mailto:careers@globalization-partners.com\">careers@g-p.com.</a></span></em></span></p> <p>&nbsp;</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "3+ years stated (stretch)",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "rok:1138691",
+      "grade": "F",
+      "score": 20,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Grafana Labs",
+      "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+      "posted": "2026-12-07T03:00:05+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "devops"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1138690",
+      "grade": "F",
+      "score": 20,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Grafana Labs",
+      "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+      "posted": "2026-12-07T02:40:04+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "devops"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/firmable/jobs/senior-engineer-quality",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Firmable",
+      "title": "Senior Engineer, Quality",
+      "url": "https://himalayas.app/companies/firmable/jobs/senior-engineer-quality?utm_source=api",
+      "posted": "2026-12-08T08:21:04.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Quality-Engineer",
+        "Analytics-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "pipeline",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/sr-engineer-test-automation",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Sr Engineer - Test Automation",
+      "url": "https://himalayas.app/companies/tjx/jobs/sr-engineer-test-automation?utm_source=api",
+      "posted": "2026-12-08T07:39:31.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Automation-Testing",
+        "SDET",
+        "QA-Engineer",
+        "Software-Test-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "javascript",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): python, javascript, automation",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/sr-staff-engineer-integration-platform-engineering",
+      "grade": "F",
+      "score": -32,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Sr. Staff Engineer – Integration Platform Engineering ",
+      "url": "https://himalayas.app/companies/tjx/jobs/sr-staff-engineer-integration-platform-engineering?utm_source=api",
+      "posted": "2026-12-08T05:02:19.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Platform-Integration-Engineer",
+        "Platform-Engineer",
+        "Enterprise-Architect",
+        "Cloud-Integration-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "Staff-level title",
+        "12+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

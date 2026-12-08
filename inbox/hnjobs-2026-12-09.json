@@ -1,0 +1,40 @@
+{
+  "pulled": "2026-12-09",
+  "windowDays": 30,
+  "scanned": 17,
+  "hits": [
+    {
+      "id": "50807128",
+      "grade": "F",
+      "score": 22,
+      "company": "QuestDB (YC S20)",
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "jobUrl": "https://questdb.com/careers/core-database-engineer/",
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "linux",
+          "c++",
+          "platform",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "why": [
+        "stack (weak): python, aws, linux",
+        "story fit (ai, agents)",
+        "geo: unknown",
+        "3+ years stated (stretch)"
+      ],
+      "source": "hn-jobs-external",
+      "hnUrl": "https://news.ycombinator.com/item?id=50807128",
+      "hnPosted": "2026-12-08T12:02:17Z",
+      "excerpt": "Core Database Engineer | Careers at QuestDB | QuestDB Product Compare Developers Enterprise Docs 10.2.0 | 17.5k Roadmap Search Contact sales Open main menu View all jobs Core Database Engineer London, New York or Remote Engineering Full-time About QuestDB QuestDB is the low-latency time-series database on open formats. It ingests millions of events per second, computes on live data in milliseconds"
+    }
+  ]
+}

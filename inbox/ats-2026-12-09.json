@@ -1,0 +1,184 @@
+{
+  "pulled": "2026-12-09",
+  "scanned": 815,
+  "survived": 64,
+  "hits": [
+    {
+      "id": "ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+      "grade": "B",
+      "score": 63,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Software Development Engineer 2",
+      "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+      "posted": "2026-12-08T05:09:14.709+00:00",
+      "location": "Delhi",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems",
+          "fastapi",
+          "postgresql",
+          "redis",
+          "docker",
+          "kubernetes",
+          "job queue",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems, fastapi, postgresql",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, job queue)",
+        "3+ years stated (stretch)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "ashby:sarvam:327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
+      "grade": "B",
+      "score": 63,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Software Development Engineer 3, AI & Application Security",
+      "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
+      "posted": "2026-12-02T05:44:19.775+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "reachable: India-based",
+        "posted 6d ago"
+      ]
+    },
+    {
+      "id": "ashby:sarvam:fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+      "grade": "C",
+      "score": 57,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Software Development Engineer 2, API Platform",
+      "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+      "posted": "2026-10-29T06:49:35.210+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "fastapi",
+          "postgresql",
+          "redis",
+          "kubernetes",
+          "websocket",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: fastapi, postgresql, redis, kubernetes",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "3+ years stated (stretch)",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "ashby:sarvam:717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
+      "grade": "D",
+      "score": 43,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Software Development Engineer 2, IT Security",
+      "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
+      "posted": "2026-12-02T06:31:00.737+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "cloudflare",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, cloudflare, platform",
+        "reachable: India-based",
+        "posted 6d ago"
+      ]
+    },
+    {
+      "id": "ashby:sarvam:b0ece9d4-b18a-4847-aa25-7b7b05982961",
+      "grade": "F",
+      "score": 28,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Software Development Engineer 3, Governance, Risk and Compliance",
+      "url": "https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961",
+      "posted": "2026-12-02T05:50:42.640+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "senior-titled",
+        "reachable: India-based",
+        "posted 6d ago"
+      ]
+    }
+  ]
+}

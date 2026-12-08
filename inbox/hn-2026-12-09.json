@@ -1,0 +1,51 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-09",
+  "hits": [
+    {
+      "id": "50807781",
+      "author": "Jchevalier",
+      "created": "2026-12-08T13:12:30Z",
+      "url": "https://news.ycombinator.com/item?id=50807781",
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "postgres"
+        ],
+        "weak": [
+          "react",
+          "backend",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freela",
+      "text": "Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and from July we keep one or both in a more permanent role, half- or full-time. Two separate engineers, each running their own side, checking each other&#x27;s work weekly against clear KPIs. One of you reachable every day during the beta. Apply by 22 Dec: info@serendy.ai, \"Mobile\" or \"Backend\" in the subject."
+    },
+    {
+      "id": "50804501",
+      "author": "hamishmckay",
+      "created": "2026-12-08T05:06:47Z",
+      "url": "https://news.ycombinator.com/item?id=50804501",
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Order Editing (Shopify app) <> orderediting.com <> Hiring a Senior Software Engineer Order Editing is a Shopify app used by some of the largest brands on the pl",
+      "text": "Order Editing (Shopify app) <> orderediting.com <> Hiring a Senior Software Engineer Order Editing is a Shopify app used by some of the largest brands on the platform, including Gymshark, Grüns, Represent, LSKD, Mejuri, Ridge and Hexclad. We&#x27;re a team of 15, and three of us are engineers. We let online shoppers edit their order self-service, so customer support teams don’t have to. We validate shipping addresses and take over checkout autocomplete, so fewer packages get lost. We also run upsells at checkout and post-purchase that add $100K+ a year in sales for our clients. Now we&#x27;re building on the storefront itself, and we need your help. This is your opportunity to join a company in its earliest stages and win. Orderediting.com is 36 months old, bootstrapped, and doing $5.7M ARR, profitably! 1. What you&#x27;ll do: - Build a new storefront product end to end, from the code that runs on the merchant&#x27;s site to the backend behind it. - Keep it fast and safe on every theme. Anything that slows the page or breaks a layout costs the merchant sales. - Come up with, pitch and build roadmap ideas for the largest brands on Shopify. How could you make life easier for a brand like Oh Polly? - Own your work from start to finish and manage your own projects, with a lot of autonomy. - Roll the product out to the biggest brands on Shopify. You&#x27;ll work with our PM and designer and report to Kiril Climson, our CTO and co-founder. We&#x27;ll go through the product in detail at the first interview. 2. What we&#x27;re looking for: - 4+ years as a software engineer. - Strong TypeScript. Our app is built in TypeScript. - A strong engineering background and side projects you&#x27;re proud of and happy to show us. - An interest in commerce. Shopify experience is a plus, but we&#x27;ll take a great engineer over Shopify knowledge. APPLY: Email hamish@orderediting.com with your application. Subject line \"{{NAME}} Software Engineer\"."
+    }
+  ]
+}

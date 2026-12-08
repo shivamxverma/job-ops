@@ -1,0 +1,142 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-08",
+  "hits": [
+    {
+      "id": "50801849",
+      "author": "jascaddel",
+      "created": "2026-12-07T22:52:09Z",
+      "url": "https://news.ycombinator.com/item?id=50801849",
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "backend",
+          "real-time",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Sphinx Defense builds software to solve complex national security problems for America and its allies. Founded by engineers and technologists with deep experien",
+      "text": "Sphinx Defense builds software to solve complex national security problems for America and its allies. Founded by engineers and technologists with deep experience across commercial and defense technology, we&#x27;re building a vehicle-agnostic communication infrastructure to enable satellite operators to securely utilize antenna networks and maneuver satellites in real-time. We&#x27;re bootstrapped, profitable, and growing aggressively. To learn more about who we are, our engineering culture, and whether this is the right place for you, https://sphinxdefense.com/ . Our current openings are: Backend Engineer - Chantilly, VA: https://grnh.se/w1c5x7wx8us Backend Engineer - Colorado Springs, CO: https://grnh.se/z0jox39h8us Backend Engineer - Seal Beach, CA: https://grnh.se/j2hr43sx8us Senior Backend Engineer - Colorado Springs, CO: https://grnh.se/auntb4us8us Senior Backend Engineer - Remote: https://grnh.se/kp0xwi9b8us Control Account Manager - Remote: https://grnh.se/r8gbmljb8us Corporate Security Manager - Colorado Springs, CO: https://grnh.se/b3oy9l2o8us Information System Security Officer (ISSO) - Colorado Springs, CO: https://grnh.se/45fc2df48us Product Manager - Colorado Springs, CO: https://grnh.se/pnjn79138us Product Owner (Mission Planning) - Colorado Springs, CO: https://grnh.se/qw1homez8us Product Owner (SATCOM) - Colorado Springs, CO: https://grnh.se/vxpvm77g8us Senior Network Engineer - Colorado Springs, CO: https://grnh.se/v1c47kta8us Senior Software Engineering Manager - Colorado Springs, CO: https://grnh.se/rfsg4jya8us Technical Recruiter - Colorado Springs, CO: https://grnh.se/icyl6kwf8us Don’t see a role that aligns with your interests or don’t have the specific Space/ Command & Control experience? Apply to the general interest application and list what type of role you would be interested in: https://grnh.se/4ce199d68us"
+    },
+    {
+      "id": "50799046",
+      "author": "kirin_memorang",
+      "created": "2026-12-07T19:04:22Z",
+      "url": "https://news.ycombinator.com/item?id=50799046",
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "postgres"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "aws",
+          "backend",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Memorang | Staff Engineer + Design Engineer + Sales Engineer / FDE / Solutions Architect | Full-Time | Los Angeles Only Memorang is an “AI stack for education” ",
+      "text": "Memorang | Staff Engineer + Design Engineer + Sales Engineer / FDE / Solutions Architect | Full-Time | Los Angeles Only Memorang is an “AI stack for education” that helps organizations build, launch, and monetize AI-powered learning and assessment products. Think Vercel plus Shopify for EdTech. We serve as the AI technology and commercial partner behind new product lines for organizations like ETS, McGraw-Hill, Pearson, and ACT. We’re hiring for three roles. Across all of them, we value strong judgment, clear communication, and ownership of outcomes. Our tools and workflows evolve quickly, and we’re looking for people who can adapt, ask good questions, and make thoughtful decisions about what to build and how. Staff Engineer: Own complex technical and product outcomes, from understanding an ambiguous problem to shipping a reliable solution. You’ll work across AI workflows, backend systems, and user interfaces, making architectural decisions and helping other engineers make better ones. We’re looking for someone who thinks in systems, investigates before committing to an approach, and connects technical decisions to customer needs. You should be comfortable directing AI coding agents, evaluating their work critically, and taking responsibility for what ships. Stack: TypeScript, React/Next.js, React Native, Node.js, AWS Lambda, Postgres, and Neo4j. We care more about engineering judgment and your ability to learn than exact stack matches. Design Engineer: Own the experience from early exploration through production. You’ll turn complex workflows into clear, intuitive interfaces, combining strong visual judgment with the ability to build in React and TypeScript. We’re looking for someone who can work through ambiguity, make thoughtful interaction decisions, and deliver polished experiences with attention to typography, accessibility, and detail. Show us products you’ve designed and built, what you personally owned, and the reasoning behind your decisions. Sales Engineer / Forward Deployed Engineer / Solutions Architect: Help enterprise customers turn their goals into working products on Memorang. This role spans technical discovery, tailored demos and proofs of concept, solution design, and hands-on implementation. You’ll lead customer conversations, uncover the underlying need, explain trade-offs, and identify a practical path to a first release. You should be able to write code, work with APIs and SDKs, and collaborate with engineering to validate scope and timelines. We’re looking for someone who builds trust, thinks on their feet, asks useful follow-up questions, and knows when to push back or offer an alternative. You’ll own follow-through, bringing in the right internal expertise and keeping customers moving toward a successful launch. Why join? A small team, meaningful ownership, and products used by millions. You’ll help shape what we build and how we work, with a short path from an idea to seeing it in users’ hands. We invest in AI tools and give people room to rethink how the work gets done. Remote-first within Los Angeles, with health and wellness stipends, home-office support, and paid time off. Apply: Email careers@memorang.com with your CV, the role you’re interested in, and something you’re proud to have built or delivered. Tell us what you owned, a key decision you made, and the outcome."
+    },
+    {
+      "id": "50798628",
+      "author": "mcapistrano",
+      "created": "2026-12-07T18:30:15Z",
+      "url": "https://news.ycombinator.com/item?id=50798628",
+      "matched": {
+        "strong": [
+          "infrastructure engineer"
+        ],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "LiveKit| http://livekit.io/ | VoiceAI | webRTC | Remote | Full Time LiveKit is building the infrastructure layer for the voice-driven era of computing. Our plat",
+      "text": "LiveKit| http://livekit.io/ | VoiceAI | webRTC | Remote | Full Time LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Hiring: >> Solutions Architect | UK (Remote): https://jobs.ashbyhq.com/livekit/63cec43b-4627-4494-b70d-cb7... >> Senior Infrastructure Engineer | North America (Remote): https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-403... >> Software Engineer, Agents | North America (Remote): https://jobs.ashbyhq.com/livekit/1757f49e-7e19-4c45-85f7-e46... >> Forward Deployed Engineer | US (Remote): https://jobs.ashbyhq.com/livekit/b889ef16-4d5d-4b71-b0a9-682... >> Revenue Accounting Manager | US (Remote): https://jobs.ashbyhq.com/livekit/78ab25a9-8bf0-417f-8c37-004... Co-founders: Russ d&#x27;Sa (CEO) https://www.linkedin.com/in/russelldsa/ & David Zhao (CTO) https://www.linkedin.com/in/davidzhao/ Check out our blog: https://livekit.com/blog Our other roles: https://jobs.ashbyhq.com/livekit?utm_source=1bpyr8q375"
+    },
+    {
+      "id": "50798459",
+      "author": "elianahammonds",
+      "created": "2026-12-07T18:17:32Z",
+      "url": "https://news.ycombinator.com/item?id=50798459",
+      "matched": {
+        "strong": [
+          "platform engineer"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Coder | https://coder.com/ | Multiple roles | Multiple locations | Full-time Coder is an AI software development company leading the future of autonomous coding",
+      "text": "Coder | https://coder.com/ | Multiple roles | Multiple locations | Full-time Coder is an AI software development company leading the future of autonomous coding. We empower teams to build software faster, more securely, and at scale through the collaboration of AI coding agents and human developers. Our mission is to make agentic AI a safe, trusted, and integral part of every software development lifecycle. Coder’s self-hosted Agentic Development Environment (ADE) is the foundation for deploying agentic AI in the enterprise. It provides a secure, standardized, and governed workspace to deploy autonomous coding agents alongside human developers, accelerating innovation while maintaining control and compliance. Coder&#x27;s isolated, policy-driven environments improve productivity, cut cloud costs, and reduce data risks. Developers transition to AI at their own pace using their own tools. Platform and security teams can govern, audit, and manage a great developer experience at scale. Check out our OSS product with 100k+ stars on GitHub! https://github.com/coder All positions are fully remote in the countries listed unless otherwise specified. [1]Senior Platform Engineer • United States • Full time [2]Senior Software Engineer (Agentic Engineering) • United Kingdom; Ireland; Poland • Full time • [3]Senior Software Engineer (Agentic Engineering) • United States • Full time [4]Software Engineer (Enterprise Experience, Backend) • Europe • Full time [5]Senior Product Designer • United States; United Kingdom; Ireland • Full time [6]Software Engineering Manager (Agentic Engineering) • United States (Eastern) • Full time [7]Staff Software Engineer (Agentic Engineering) • United Kingdom; Ireland; Poland • Full time [8]Staff Software Engineer (AI Governance) — Research & Development • United States • Full time"
+    },
+    {
+      "id": "50797863",
+      "author": "zyakullc",
+      "created": "2026-12-07T17:27:37Z",
+      "url": "https://news.ycombinator.com/item?id=50797863",
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "firstLine": "ZYAKU LLC | Yerevan, Armenia | ONSITE | Full-time | https://zyaku.com/armenia/careers ZYAKU LLC is the Armenian company that does the software engineering and R",
+      "text": "ZYAKU LLC | Yerevan, Armenia | ONSITE | Full-time | https://zyaku.com/armenia/careers ZYAKU LLC is the Armenian company that does the software engineering and R&D for Zyaku, a publishing and messaging platform built to keep working when the network does not: posts and emergency messages written offline and sent exactly once when signal returns, phone-to-phone messaging over Bluetooth LE and Wi-Fi Direct (in testing), on-device AI, and encrypted identity for journalists who publish anonymously. 13 openings across 12 roles, all senior or above: - Principal Engineer, Offline-First Sync and Distributed Systems (AMD 2,400,000/month) - Lead Engineer, Mesh Networking; Lead Security Engineer, Applied Cryptography (AMD 1,900,000/month) - Senior Mesh, Android (2), iOS, ML On-Device AI, ML Research (low-resource translation), Research Engineer (exactly-once delivery), Web Platform (service workers, offline web), Crisis Alerts and Geospatial (AMD 1,500,000/month) - Senior Test Engineer, unreliable networks and devices (AMD 1,300,000/month) Salaries are fixed monthly gross, no equity. On site in Yerevan only, no remote or hybrid. We accept applications only from people living in Armenia, Russia, India or Georgia; people living in Armenia get first preference. Work and residence permit support where Armenian law allows it. Apply: careers.armenia@zyaku.com with the role title in the subject, plus your CV and GitHub or portfolio. A person reads every application."
+    },
+    {
+      "id": "50797843",
+      "author": "viktor00",
+      "created": "2026-12-07T17:25:52Z",
+      "url": "https://news.ycombinator.com/item?id=50797843",
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "backend",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Hiring a part-time Remote Backend Engineer into buzzabout to help marketing teams bring social media data into their agents. Please, send your cvs to viktor@buz",
+      "text": "Hiring a part-time Remote Backend Engineer into buzzabout to help marketing teams bring social media data into their agents. Please, send your cvs to viktor@buzzabout.ai"
+    }
+  ]
+}

@@ -11,6 +11,17 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **ARKLE Energy Nets ₹20 Cr To Expand Battery Production** — A | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/ | why: stage: early-stage; sector: deeptech; funding: raised
+- [ ] **Lenskart Backs AI Customer Engagement Startup Comify** — B | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/ | why: sector: ai; funding: funding round
+- [ ] **Shravin Bharti Mittal-founded Unbound** — B | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/shravin-bharti-mittal-founded-unbound-raises-200-million-in-fund-iii | why: sector: ai, fintech; funding: raises
+- [ ] **YourNest Venture Capital launches fund IV with corpus of Rs 1,500 Cr** — B | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr | why: sector: deeptech; funding: series a
+- [ ] **Namma Yatri parent Moving Tech** — B | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation | why: sector: platform; funding: raises
+- [ ] **Sauce VC** — C | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/sauce-vc-closes-fourth-seed-fund-at-%e2%82%b9660-cr/ | why: funding: raised
+- [ ] **OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank** — C | Tue, 08 Dec 2026 | YourStory: https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets | why: stage: late-stage; funding: bags
+- [ ] **Mela Ventures** — C | Tue, 08 Dec 2026 | YourStory: https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii | why: funding: raises
+- [ ] **AU Small Finance Bank** — C | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/au-small-finance-bank-100m-financing-aiib-climate-investments | why: funding: secures
+- [ ] **Healthcare focused VC firm HealthKois** — C | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/healthcare-vc-firm-healthkois-80-million-first-close-fund-iii | why: funding: raises
+
 - [ ] **Namma Yatri Parent Moving Tech** — B | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/ | why: sector: platform; funding: raises; 📍 bengaluru
 - [ ] **Trackk** — B | Mon, 07 Dec 2026 | Inc42: https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/ | why: sector: platform; funding: raised
 - [ ] **Gen Z investing platform Trackk** — B | Mon, 07 Dec 2026 | YourStory: https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47 | why: sector: platform; funding: raises

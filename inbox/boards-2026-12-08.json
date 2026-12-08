@@ -1,0 +1,515 @@
+{
+  "pulled": "2026-12-08",
+  "scanned": 355,
+  "survived": 186,
+  "hits": [
+    {
+      "id": "rok:1138680",
+      "grade": "C",
+      "score": 55,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "BHG Financial",
+      "title": "Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+      "posted": "2026-12-06T16:00:20+00:00",
+      "location": "Remote, Florida",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "dev",
+        "design",
+        "c sharp",
+        "react",
+        "redis",
+        "front end",
+        "education",
+        "full stack"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "redis",
+          "docker"
+        ],
+        "weak": [
+          "react",
+          "full stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, redis, docker",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1138679",
+      "grade": "D",
+      "score": 35,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "CFRA Research",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "posted": "2026-12-06T15:40:04+00:00",
+      "location": "Asia",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "devops"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, automation",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rctic7/jobs/network-software-developer",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Аrctic7",
+      "title": "Network Software Developer",
+      "url": "https://himalayas.app/companies/rctic7/jobs/network-software-developer?utm_source=api",
+      "posted": "2026-12-07T21:48:30.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Network-Software-Engineer",
+        "Software-Developer",
+        "Network-Engineer",
+        "Systems-Programmer",
+        "Network-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "linux",
+          "c++",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, linux, c++",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "McFadyen Digital",
+      "title": "Senior Adobe Commerce / Magento UI Developer – Full-Stack Commerce & EDS",
+      "url": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds?utm_source=api",
+      "posted": "2026-12-08T00:03:55.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Front-End-Developer",
+        "Adobe-Commerce-Developer",
+        "Magento-Developer",
+        "Full-Stack-Developer",
+        "Frontend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "javascript",
+          "full-stack",
+          "backend",
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nextgen-healthcare/jobs/sr-staff-engineer-software-development",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "NextGen Healthcare",
+      "title": "Sr. Staff Engineer, Software Development",
+      "url": "https://himalayas.app/companies/nextgen-healthcare/jobs/sr-staff-engineer-software-development?utm_source=api",
+      "posted": "2026-12-07T22:05:00.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Principal-Software-Engineer",
+        "Software-Architect",
+        "Cloud-Data-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "aws",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138681",
+      "grade": "F",
+      "score": 20,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "SimSpace Corporation",
+      "title": "Senior Security Engineer AI and Cloud",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+      "posted": "2026-12-06T16:00:27+00:00",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "infosec",
+        "design",
+        "sys admin",
+        "technical",
+        "customer support",
+        "dev",
+        "testing",
+        "marketing"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, agentic",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/l4b-software/jobs/senior-zephyr-rtos-embedded-systems-engineer-6924396405",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "L4B Software",
+      "title": "Senior Zephyr RTOS / Embedded Systems Engineer",
+      "url": "https://himalayas.app/companies/l4b-software/jobs/senior-zephyr-rtos-embedded-systems-engineer-6924396405?utm_source=api",
+      "posted": "2026-12-07T16:42:05.000Z",
+      "location": "India, Romania",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Embedded-Systems-Engineer",
+        "Embedded-Software-Engineer",
+        "Firmware-Engineer",
+        "RTOS-Engineer",
+        "BSP-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "linux",
+          "c++",
+          "platform",
+          "real-time"
+        ]
+      },
+      "why": [
+        "stack (weak): linux, c++, platform",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/senior-staff-engineer-storeweb-modernization",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Senior Staff Engineer – StoreWeb Modernization",
+      "url": "https://himalayas.app/companies/tjx/jobs/senior-staff-engineer-storeweb-modernization?utm_source=api",
+      "posted": "2026-12-08T01:17:44.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Principal-Software-Engineer",
+        "Cloud-Architect",
+        "Software-Architect"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: platform engineer",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138682",
+      "grade": "F",
+      "score": 5,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Grafana Labs",
+      "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+      "posted": "2026-12-07T00:00:06+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "Staff-level title",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/flexcar/jobs/senior-ruby-on-rails-developer-sdeiii",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Flexcar",
+      "title": "Senior Ruby on Rails Developer (SDEIII)",
+      "url": "https://himalayas.app/companies/flexcar/jobs/senior-ruby-on-rails-developer-sdeiii?utm_source=api",
+      "posted": "2026-12-07T23:47:21.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Ruby-On-Rails-Developer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Full-Stack-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgresql",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgresql, docker, kubernetes",
+        "senior-titled",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rctic7/jobs/software-architect-network-router-os-unix",
+      "grade": "F",
+      "score": -10,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Аrctic7",
+      "title": "⚪️ Software Architect — Network Router OS (Unix)",
+      "url": "https://himalayas.app/companies/rctic7/jobs/software-architect-network-router-os-unix?utm_source=api",
+      "posted": "2026-12-08T01:19:51.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Software-Architect",
+        "Network-Software-Engineer",
+        "Systems-Software-Engineer",
+        "Network-OS-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "linux",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): linux, platform, remote",
+        "Architect-level title",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking",
+      "grade": "F",
+      "score": -10,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "REW Technology",
+      "title": "Domain Architect - AI Networking",
+      "url": "https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking?utm_source=api",
+      "posted": "2026-12-08T00:09:36.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Network-Architect",
+        "Solutions-Architect",
+        "Data-Center-Architect",
+        "Infrastructure-Architect",
+        "Network-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "node",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): node, platform, automation",
+        "Architect-level title",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/java-developer-with-oracle-xstore-senior-engineer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Java Developer with Oracle Xstore - Senior Engineer",
+      "url": "https://himalayas.app/companies/tjx/jobs/java-developer-with-oracle-xstore-senior-engineer?utm_source=api",
+      "posted": "2026-12-07T10:27:08.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Java-Developer",
+        "Software-Engineer",
+        "POS-Developer",
+        "Payments-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

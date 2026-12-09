@@ -11,6 +11,11 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **EarthEn** — C | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/ | why: stage: early-stage; funding: raises
+- [ ] **The Mega Funding Feast, 2026’s New Fund Launches &#038; More** — C | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/ | why: funding: raised
+- [ ] **Basil** — C | Wed, 09 Dec 2026 | YourStory: https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures | why: funding: raises; 📍 bengaluru
+- [ ] **D2C Lunchbox Brand Basil** — D | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/ | why: funding: raises
+
 - [ ] **slice** — B | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/ | why: sector: ai; funding: raises; also: YourStory
 - [ ] **Sachin Bansal’s Navi** — B | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/ | why: sector: fintech; funding: raised
 - [ ] **InCred** — C | Tue, 08 Dec 2026 | Inc42: https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/ | why: stage: late-stage; sector: fintech; funding: raises

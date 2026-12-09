@@ -203,6 +203,7 @@
   "50801849": 461,
   "50804501": 469,
   "50807781": 468,
+  "50818380": 472,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -488,5 +489,6 @@
   "ats:lever:100ms:72671e86-fb7a-4b6a-9100-0c0d44b70a0c": 460,
   "sig:https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/": 467,
   "ats:ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e": 470,
-  "ats:ashby:sarvam:327d0c5d-b58f-4ed3-8df7-555b7ee39a91": 471
+  "ats:ashby:sarvam:327d0c5d-b58f-4ed3-8df7-555b7ee39a91": 471,
+  "ats:lever:zeta:4348c6d2-1d2e-487e-ba16-ea48881de935": 473
 }

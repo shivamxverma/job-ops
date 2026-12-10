@@ -11,6 +11,13 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Oolka** — B | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/ | why: sector: ai; funding: raised
+- [ ] **[Update] LIC &#038; Singapore Govt Lead IPO-Bound PRISM's ₹1,507 Cr Anchor Round** — C | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/ | why: stage: late-stage; funding: raised
+- [ ] **IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors** — C | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/ | why: stage: late-stage; funding: raised
+- [ ] **Frido** — C | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/ | why: funding: raises
+- [ ] **Fibe parent** — C | Thu, 10 Dec 2026 | YourStory: https://yourstory.com/2026/12/fibe-parent-rs-424-cr-from-anchor-investors-ipo-to-open-on-dec-10- | why: stage: late-stage; funding: secures
+- [ ] **Ninjacart** — D | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/ | why: funding: raises
+
 - [ ] **GEO AI startup Curium** — A | Wed, 09 Dec 2026 | YourStory: https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners | why: hiring mention (expand its team); sector: ai; funding: raises
 - [ ] **Oolka** — A | Thu, 10 Dec 2026 | YourStory: https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners | why: hiring mention (hire); sector: ai, agent; funding: raises
 - [ ] **Curium** — B | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/ | why: sector: ai; funding: raises

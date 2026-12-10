@@ -1,0 +1,117 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-11",
+  "hits": [
+    {
+      "id": "50843259",
+      "author": "meetalbert",
+      "created": "2026-12-10T19:45:43Z",
+      "url": "https://news.ycombinator.com/item?id=50843259",
+      "matched": {
+        "strong": [
+          "postgres",
+          "llm",
+          "founding engineer"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "remote",
+          "new grad"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "ALBERT | REMOTE, ALMOST ANYWHERE | New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consumer pro",
+      "text": "ALBERT | REMOTE, ALMOST ANYWHERE | New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consumer products | senior track up to ~$750k cash plus meaningful equity Consumer fintech, 20M+ users, profitable 4+ years, 3.6-year average tenure. People stay because the work is good and the people are sharp. We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We care that you’ve already shipped something with an LLM in it that real people used, and you can show us the link. You haven’t learned to hedge or wait for a ticket yet. Come here before a big company sands that off you. You’ll ship to 20M users in your first weeks, working directly with the principal engineers below. PRINCIPAL/DISTINGUISHED: Building net-new consumer products from zero. Top fraction of a percentile in craft. Builds for fun and ships prototypes on weekends. Owns 0 to 1 end-to-end. Founding engineer experience is a strong signal. Allergic to politics and bureaucracy. Both tracks: comp that beats the market (base, year-end bonus, meaningful 401(k) match, meaningful equity in a profitable unicorn), platinum PPO for your whole family, small senior-heavy teams with no layers, full transparency on business metrics, catered lunches, wellness stipend, offsites. Stack: python, claude, postgres, react.js / react native Email recruiting@albert.com with your track and a link to something you built. We read every application and reply within a few business days if there’s a fit."
+    },
+    {
+      "id": "50840520",
+      "author": "creatoragentsbr",
+      "created": "2026-12-10T16:38:47Z",
+      "url": "https://news.ycombinator.com/item?id=50840520",
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pa",
+      "text": "Stealth AI agents startup (Brazil) | Technical Co-Founder | REMOTE | Equity + R$ 30,000 (~US$ 5,280) contest prize | https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6... We&#x27;re building a team of AI agents for creators and companies: diagnosing a profile and its niche, predicting which scripts will perform before they&#x27;re posted, creating and editing content (image, carousel, video, digital twin) through conversation only, and publishing across platforms on autopilot or with an approval step. It should keep improving cycle after cycle. We&#x27;re choosing our technical co-founder through a contest. The eliminatory requirement is to have taken at least 1 creator profile and 1 company profile from zero to viral, 100% organic, no paid media, with a verifiable before/after. LinkedIn or portfolio is mandatory. You&#x27;d work alongside founders who have already founded a unicorn. The equity percentage and who we are are shared only with finalists, under NDA. Any technology you present stays yours until the partnership is formalized, and both sides sign an NDA before any full demo. To apply, use the page above. Applications close on 21/12/2026. Questions: 63dcx783@mail.grokbot.com"
+    },
+    {
+      "id": "50838749",
+      "author": "mltbconsulting",
+      "created": "2026-12-10T14:33:52Z",
+      "url": "https://news.ycombinator.com/item?id=50838749",
+      "matched": {
+        "strong": [],
+        "weak": [
+          "automation",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "firstLine": "MLT Business Consulting | Commission-only Closer / Setter | REMOTE (worldwide) | Commission only, 40% per sale We&#x27;re a small consulting firm based in Rome,",
+      "text": "MLT Business Consulting | Commission-only Closer / Setter | REMOTE (worldwide) | Commission only, 40% per sale We&#x27;re a small consulting firm based in Rome, Italy, selling personalized action plans for entrepreneurs (strategy, digitalization, process optimization, AI automation, client acquisition). Looking for remote closers/setters who bring their own leads. Plans are €247 / €497 / €997 (VAT incl.), and you earn €98.80 / €198.80 / €398.80 per sale, paid 14 days after the sale. No base pay, no fees for you, no sign-up: you get a personal payment link. Buyers anywhere, English or Italian. Communication by message or email only. Apply: https://tally.so/r/Z96aMo"
+    },
+    {
+      "id": "50835252",
+      "author": "paulcollins484",
+      "created": "2026-12-10T08:26:22Z",
+      "url": "https://news.ycombinator.com/item?id=50835252",
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgresql"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "real-time",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Ta",
+      "text": "Location: Abuja, Nigeria (UTC+1) Remote: Yes Willing to relocate: Yes, abroad Technologies: React Native, Expo, EAS, TypeScript, React, Next.js (App Router), Tailwind, TanStack Query, Zod, Supabase, PostgreSQL, Firebase, Socket.IO, Paystack, Vitest, Sentry Résumé/CV: on request (email below) Email: paulcollins484 [at] gmail [dot] com GitHub: github.com/PCollinx Mobile & frontend engineer, open to full-time, part-time or contract. - Lead mobile at eCampusMart: React Native/Expo marketplace with Paystack wallet + withdrawals, real-time Socket.IO chat, push notifications. iOS + Android, in beta via TestFlight/EAS. - Built iKnowBall (playiknowball.com) solo: football quiz game on Next.js + Supabase with RLS and server-side answer checks; 100+ active users in month one. - Frontend at Confam Odds (confamodds.com): one-screen, answer-first web app for bettors on slow 2G/4G, built on strict TypeScript + Zod contracts. - At Sericode: built Bunex (usebunex.com) crypto trading frontend; cut MokoHost (mokohost.com) load time 15%, Lighthouse 84 → 96."
+    },
+    {
+      "id": "50833268",
+      "author": "userBhuvi",
+      "created": "2026-12-10T03:51:07Z",
+      "url": "https://news.ycombinator.com/item?id=50833268",
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "ci/cd",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "firstLine": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin",
+      "text": "Location: New Delhi, India Remote: Yes (US/UK/EU overlap) Willing to relocate: Yes Technologies: React Native (Expo, New Architecture), TypeScript, Swift/Kotlin native modules, TanStack Query, Zustand, GraphQL, offline-first (SQLite/Drizzle), EAS/Fastlane CI/CD, OpenAI/Gemini APIs Résumé/CV: https://drive.google.com/file/d/1CKnidwjlFh4vX_E5hBmDwMCt3Wc... Email: ranabhuvi98@gmail.com Portfolio: https://itsbhuvirana.github.io/My_Portfolio/ 6+ yrs React Native, Mobile Team Lead (led 5–6 devs). Shipped apps for PwC, Coca-Cola, JSW (100k+ users). Took a maps screen with 3,000+ markers from 1–2 min to 1–2 sec load. Available immediately, full-time or contract."
+    }
+  ]
+}

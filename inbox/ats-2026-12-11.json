@@ -1,0 +1,68 @@
+{
+  "pulled": "2026-12-11",
+  "scanned": 871,
+  "survived": 68,
+  "hits": [
+    {
+      "id": "greenhouse:coursera:6264253004",
+      "grade": "F",
+      "score": 13,
+      "source": "greenhouse (seed list)",
+      "company": "Coursera",
+      "domain": "coursera.org",
+      "title": "Data Engineer II",
+      "url": "https://job-boards.greenhouse.io/coursera/jobs/6264253004",
+      "posted": "2026-12-10T14:23:34-05:00",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, backend, platform",
+        "5+ years stated",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "lever:meesho:e76198e4-cf6f-44c4-94bc-5cddca50ecf2",
+      "grade": "F",
+      "score": -8,
+      "source": "lever (seed list)",
+      "company": "Meesho",
+      "domain": "meesho.com",
+      "title": "Automation Lead Engineer",
+      "url": "https://jobs.lever.co/meesho/e76198e4-cf6f-44c4-94bc-5cddca50ecf2",
+      "posted": "2026-10-15T04:40:10.312Z",
+      "location": "Bangalore, Karnataka",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [],
+        "weak": [
+          "infra",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): infra, automation",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: India-based"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "pulled": "2026-12-11",
+  "scanned": 337,
+  "survived": 166,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Marrina Decisions",
+      "title": "REMOTE (INDIA):   AI Engineer- SaaS Platform",
+      "url": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform?utm_source=api",
+      "posted": "2026-12-10T07:47:44.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Python-Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "fastapi",
+          "celery",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, fastapi, celery, llm",
+        "story fit: CodeSM/Yuvro/Storix (celery)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/ai-ml-engineer-internal-platforms-5918134720",
+      "grade": "B",
+      "score": 70,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "AI/ML Engineer, Internal Platforms",
+      "url": "https://himalayas.app/companies/micro1/jobs/ai-ml-engineer-internal-platforms-5918134720?utm_source=api",
+      "posted": "2026-12-10T15:30:10.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-ML-Platform-Engineer",
+        "Internal-Platform-Engineer",
+        "AI-Platform-Engineer",
+        "Platform-AI-Engineer",
+        "ML-Infrastructure-Engineer",
+        "MLOps-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "fastapi",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: fastapi, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/systems-support-engineer-ii-finance",
+      "grade": "F",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Systems Support Engineer II - Finance",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/systems-support-engineer-ii-finance?utm_source=api",
+      "posted": "2026-12-10T10:04:54.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Systems-Support-Engineer",
+        "IT-Support-Engineer",
+        "Application-Support-Engineer",
+        "ERP-Support-Engineering",
+        "Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": []
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sun-king/jobs/lead-software-engineer-backend",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Sun King",
+      "title": "Lead Software Engineer - Backend",
+      "url": "https://himalayas.app/companies/sun-king/jobs/lead-software-engineer-backend?utm_source=api",
+      "posted": "2026-12-10T17:40:25.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Distributed-Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems"
+        ],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/chegg/jobs/software-engineer-ii",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Chegg",
+      "title": "Software Engineer II",
+      "url": "https://himalayas.app/companies/chegg/jobs/software-engineer-ii?utm_source=api",
+      "posted": "2026-12-10T11:14:45.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Frontend-Engineer",
+        "Software-Engineer",
+        "Web-Developer",
+        "Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "next.js",
+          "react",
+          "python",
+          "aws",
+          "full-stack",
+          "backend"
+        ]
+      },
+      "why": [
+        "stack (weak): next.js, react, python",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/cloudera/jobs/infrastructure-automation-engineer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Cloudera",
+      "title": "Infrastructure Automation Engineer",
+      "url": "https://himalayas.app/companies/cloudera/jobs/infrastructure-automation-engineer?utm_source=api",
+      "posted": "2026-12-10T05:22:49.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Infrastructure-Automation-Engineer",
+        "DevOps-Engineer",
+        "Platform-Engineer",
+        "Cloud-Automation-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, automation",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/chegg/jobs/lead-software-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Chegg",
+      "title": "Lead Software Engineer",
+      "url": "https://himalayas.app/companies/chegg/jobs/lead-software-engineer?utm_source=api",
+      "posted": "2026-12-10T06:39:45.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "full-stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nerdy/jobs/principal-software-engineer",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Nerdy",
+      "title": "Principal Software Engineer",
+      "url": "https://himalayas.app/companies/nerdy/jobs/principal-software-engineer?utm_source=api",
+      "posted": "2026-12-10T08:11:45.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Principal-Software-Engineer",
+        "Software-Engineer",
+        "Software-Architect",
+        "AI-ML-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "redis",
+          "kafka"
+        ],
+        "weak": [
+          "aws",
+          "linux",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "real-time"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, redis, kafka",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "Principal-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138820",
+      "grade": "F",
+      "score": 28,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Graylog",
+      "title": "Senior Detection Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+      "posted": "2026-12-09T18:00:21+00:00",
+      "location": "US Only",
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "real-time",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, real-time, remote",
+        "senior-titled",
+        "reachable: remote worldwide",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/labcorp/jobs/software-development-engineer-iii",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Labcorp",
+      "title": "Software Development Engineer III",
+      "url": "https://himalayas.app/companies/labcorp/jobs/software-development-engineer-iii?utm_source=api",
+      "posted": "2026-12-10T21:04:28.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Automation-Engineer",
+        "Automation-Lead",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/majesco/jobs/senior-lead-engineer-information-security-7530182691",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Majesco",
+      "title": "Senior Lead Engineer, Information Security",
+      "url": "https://himalayas.app/companies/majesco/jobs/senior-lead-engineer-information-security-7530182691?utm_source=api",
+      "posted": "2026-12-10T09:06:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Information-Security-Engineer",
+        "Application-Security-Engineer",
+        "Security-Automation-Engineer",
+        "DevSecOps-Engineer",
+        "Cybersecurity-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/v4c-ai/jobs/lead-data-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "V4C.ai",
+      "title": "Lead Data Engineer",
+      "url": "https://himalayas.app/companies/v4c-ai/jobs/lead-data-engineer?utm_source=api",
+      "posted": "2026-12-10T13:18:00.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering-Manager",
+        "Analytics-Engineer",
+        "Big-Data-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "ci/cd",
+          "platform",
+          "automation",
+          "etl",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: rag",
+        "story fit: Hireflow/klimb.io AI metering (rag)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alight-solutions/jobs/ai-ml-architect",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Alight Solutions",
+      "title": "AI/ML Architect",
+      "url": "https://himalayas.app/companies/alight-solutions/jobs/ai-ml-architect?utm_source=api",
+      "posted": "2026-12-10T19:32:09.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-ML-Architect",
+        "Machine-Learning-Architect",
+        "Generative-AI-Architect",
+        "Applied-AI-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "Architect-level title",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nerdy/jobs/staff-engineer",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Nerdy",
+      "title": "Staff Engineer",
+      "url": "https://himalayas.app/companies/nerdy/jobs/staff-engineer?utm_source=api",
+      "posted": "2026-12-10T04:38:23.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "real-time"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, real-time",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/senior-engineer-net-full-stack-6187122900",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Senior Engineer - .Net Full Stack",
+      "url": "https://himalayas.app/companies/tjx/jobs/senior-engineer-net-full-stack-6187122900?utm_source=api",
+      "posted": "2026-12-10T03:44:26.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Full-Stack-Developer",
+        ".NET-Developer",
+        "Cloud-Software-Engineer",
+        "Web-Application-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "react",
+          "full-stack",
+          "full stack",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): react, full-stack, full stack",
+        "senior-titled",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

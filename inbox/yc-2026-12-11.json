@@ -1,0 +1,82 @@
+{
+  "pulled": "2026-12-11",
+  "scanned": 640,
+  "survived": 14,
+  "hits": [
+    {
+      "id": 123479,
+      "grade": "A",
+      "score": 92,
+      "company": "Revion",
+      "batch": "W26",
+      "title": "Founding Engineer",
+      "location": "London, England, GB / Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "Any (new grads ok)",
+      "salaryRange": "£90K - £150K GBP",
+      "equityRange": "0.01% - 0.50%",
+      "skills": [
+        "Go",
+        "Python",
+        "TypeScript"
+      ],
+      "oneLiner": "Intelligence for Automotive Operations",
+      "createdAt": "23 days",
+      "lastActive": null,
+      "teamSize": 10,
+      "stage": "Early",
+      "tags": [
+        "AI",
+        "Automotive"
+      ],
+      "website": "https://revion.inc",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/revion/jobs/bThXRcL-founding-engineer",
+      "companyUrl": "https://www.ycombinator.com/companies/revion",
+      "why": [
+        "stack: typescript, founding engineer",
+        "10-person team",
+        "founding-eng seat",
+        "story fit (AI vocab only): ai",
+        "remote",
+        "0-1 years ok"
+      ],
+      "source": "yc-grid"
+    },
+    {
+      "id": 126833,
+      "grade": "B",
+      "score": 67,
+      "company": "Autostep",
+      "batch": "P26",
+      "title": "SWE/AI Engineer/FDE Contractor",
+      "location": "Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "Any (new grads ok)",
+      "salaryRange": "",
+      "equityRange": "",
+      "skills": [
+        "React"
+      ],
+      "oneLiner": "The P&L for knowledge work",
+      "createdAt": "9 days",
+      "lastActive": "33 minutes",
+      "teamSize": 1,
+      "stage": "Early",
+      "tags": [],
+      "website": "https://autostep.ai/",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor",
+      "companyUrl": "https://www.ycombinator.com/companies/autostep",
+      "why": [
+        "stack (weak): react, full stack",
+        "1-person team",
+        "story fit (AI vocab only): ai",
+        "remote",
+        "0-1 years ok",
+        "posted 9 days ago"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

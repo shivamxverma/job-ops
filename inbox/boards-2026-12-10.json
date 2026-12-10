@@ -1,0 +1,746 @@
+{
+  "pulled": "2026-12-10",
+  "scanned": 362,
+  "survived": 184,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/solvative/jobs/ai-security-engineer",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Solvative",
+      "title": "AI Security Engineer",
+      "url": "https://himalayas.app/companies/solvative/jobs/ai-security-engineer?utm_source=api",
+      "posted": "2026-12-09T15:22:18.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Security-Engineer",
+        "Application-Security-Engineer",
+        "Product-Security-Engineer",
+        "Cloud-Security-Engineer",
+        "DevSecOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "code execution",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, code execution, llm",
+        "story fit: CodeSM/Yuvro/Storix (code execution)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer",
+      "grade": "B",
+      "score": 70,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "Release and Quality Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/release-and-quality-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:26.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Release-Engineer",
+        "Build-And-Release-Engineer",
+        "Release-Management-Engineer",
+        "DevOps-Release-Engineer",
+        "Release-Implementation-Engineer",
+        "Build-And-Release-Engineering",
+        "Release-Engineering",
+        "Software-QA-and-Testing-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "playwright"
+        ],
+        "weak": [
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: typescript, playwright",
+        "story fit: Hireflow/klimb.io AI metering (playwright)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-backend-engineer-saas-platform-2747446828",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Marrina Decisions",
+      "title": "REMOTE (INDIA): Backend Engineer- SaaS platform",
+      "url": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-backend-engineer-saas-platform-2747446828?utm_source=api",
+      "posted": "2026-12-09T23:49:49.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "NodeJS-Developer",
+        "SaaS-Engineer",
+        "API-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "node.js",
+          "nodejs",
+          "express.js",
+          "typescript",
+          "redis",
+          "bullmq",
+          "job queue"
+        ],
+        "weak": [
+          "node",
+          "mongodb",
+          "prisma",
+          "aws",
+          "s3",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, node.js, nodejs, express.js",
+        "story fit: CodeSM/Yuvro/Storix (bullmq, job queue)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-forward-deployed-systems-engineer-5297928052",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Marrina Decisions",
+      "title": "REMOTE (INDIA):  Forward Deployed Systems Engineer",
+      "url": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-forward-deployed-systems-engineer-5297928052?utm_source=api",
+      "posted": "2026-12-09T19:42:35.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Forward-Deployed-Engineer",
+        "Systems-Engineer",
+        "DevOps-Engineer",
+        "Infrastructure-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgresql",
+          "docker"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "linux",
+          "ci/cd",
+          "backend",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgresql, docker",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/data-meaning/jobs/it-infrastructure-engineer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Data Meaning",
+      "title": "IT & Infrastructure Engineer",
+      "url": "https://himalayas.app/companies/data-meaning/jobs/it-infrastructure-engineer?utm_source=api",
+      "posted": "2026-12-09T20:56:09.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Infrastructure-Engineer",
+        "Cloud-Engineer",
+        "IT-Systems-Engineer",
+        "Platform-Engineer",
+        "Systems-Administrator"
+      ],
+      "matched": {
+        "strong": [
+          "infrastructure engineer",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "cloudflare",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: infrastructure engineer, kubernetes",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/platform-engineer",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "Platform Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/platform-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:26.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Platform-Services-Engineer",
+        "Infrastructure-Platform-Engineer",
+        "Platform-Engineering",
+        "Developer-Platform-Engineer",
+        "Platform-Architect",
+        "Infrastructure-Engineer",
+        "Platform-Engineer",
+        "Software-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "node.js",
+          "typescript",
+          "postgres",
+          "docker"
+        ],
+        "weak": [
+          "node",
+          "cloudflare",
+          "linux",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, node.js, typescript, postgres",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/description-ciklum/jobs/full-stack-engineer",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Description Ciklum",
+      "title": "Full Stack Engineer",
+      "url": "https://himalayas.app/companies/description-ciklum/jobs/full-stack-engineer?utm_source=api",
+      "posted": "2026-12-09T22:25:18.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Java-Developer",
+        "React-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "full-stack",
+          "full stack",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/sdk-engineer",
+      "grade": "C",
+      "score": 45,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "SDK Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/sdk-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:25.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "SDK-Engineer",
+        "Mobile-SDK-Engineer",
+        "SDK-Engineering",
+        "SDK-Developer",
+        "Unity-SDK-Engineer",
+        "SDK-Development",
+        "Software-Engineer",
+        "Developer-Experience-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/partner-engineer-certified-integrators",
+      "grade": "C",
+      "score": 45,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "Partner Engineer, Certified Integrators",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/partner-engineer-certified-integrators?utm_source=api",
+      "posted": "2026-12-09T23:11:27.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Partner-Engineer",
+        "Partner-Integrations-Engineer",
+        "Partner-Solutions-Engineer",
+        "Partner-Solution-Engineering",
+        "Partner-Solutions-Engineering",
+        "Partner-Engineering",
+        "Integration-Engineer",
+        "Integration-Solutions-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "javascript"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/security-engineer",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "Security Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/security-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:26.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Security-Engineer",
+        "IT-Security-Engineer",
+        "Information-Security-Engineer",
+        "Cybersecurity-Engineer",
+        "Security-Engineering",
+        "Software-Security-Engineer",
+        "Security-Software-Engineer",
+        "Network-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/android-engineer",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "Android Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/android-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:26.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Android-Engineer",
+        "Android-Software-Engineer",
+        "Mobile-Android-Engineer",
+        "Mobile-Engineer-(Android)",
+        "Android-Engineering",
+        "Engineering-Android",
+        "Android-Software-Engineering",
+        "Android-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/ios-engineer",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "iOS Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/ios-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:25.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "iOS-Developer",
+        "IOS-Mobile-Engineer",
+        "iOS-macOS-Engineer",
+        "IOS-Engineering",
+        "IOS-Mobile-Engineering",
+        "IOS-SDK-Engineer",
+        "IOS-Software-Engineering",
+        "Mobile-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": []
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/solutions-engineer",
+      "grade": "F",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "Solutions Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/solutions-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:28.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Solutions-Engineer",
+        "Solutions-Sales-Engineer",
+        "Technical-Solutions-Engineer",
+        "IT-Solutions-Engineer",
+        "Solutions-Design-Engineer",
+        "Solution-Design-Engineer",
+        "Solution-Sales-Engineer",
+        "Solutions-Application-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "javascript"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "non-eng title: Solutions Engineer",
+        "non-engineering seat",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tensorpass/jobs/ai-engineer",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TensorPass",
+      "title": "AI Engineer",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/ai-engineer?utm_source=api",
+      "posted": "2026-12-09T23:11:25.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "AI-ML-Engineer",
+        "AI-Engineering-Specialist",
+        "AI-Engineering",
+        "Artificial-Intelligence-Engineering",
+        "Python-AI-Engineer",
+        "AI-Agent-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "python"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Cato Networks",
+      "title": "NOC Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 18 Nov 2026 11:31:11 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6822/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Manila, Metro Manila, Philippines <br /><strong>URL:</strong> <a href=\"https://www.catonetworks.com\">https://www.catonetworks.com</a> </p> <div><p><span>Cato Networks is the converged network and security cloud for the AI era.</span><span>&nbsp;</span></p> <p><span>As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents.</span><span>&nbsp;</span></p> <p><span>Join us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide.</span><span>&nbsp;</span></p> <p>&nbsp;</p></div><div>Cato Networks is seeking a NOC Engineer to join the team. In this critical role, you will be monitoring, supporting, and providing advanced troubleshooting of a large complex data network infrastructure by using network monitoring and management tools. You will work closely with teams from our business areas, network engineering, and management as a team representative on major incident bridges. This is a remote position based in the Philippines.<br><br><strong>Key Responsibilities</strong></div> <ul> <li>Own and manage the uptime, stability, and overall functionality of the company’s production systems. This includes troubleshooting and resolving system and network issues end-to-end.</li> <li>Monitor and respond to NetOps alerts during working hours, and review/follow up on alerts triggered outside business hours as required.</li> <li>Continuously track and analyze system performance to identify risks, bottlenecks, capacity constraints, and opportunities for optimization.</li> <li>Proactively mitigate outages and system malfunctions to prevent customer impact. When necessary, prepare clear and prioritized escalations to the relevant Development teams.</li> <li>Coordinate with third-party service providers (e.g., carriers, SMS providers, IX providers, and other vendors) to resolve network and system-related issues.</li> <li>Provide advanced (higher-tier) technical support to internal Customer Support teams (T1–T3).</li> <li>Design, implement, and maintain dashboards and alerting mechanisms to ensure system visibility and operational awareness.</li> <li>Serve as a technical focal point for Customer Support and Field Engineering teams by understanding business use cases and translating them into operational requirements.</li> <li>Contribute to building, improving, and expanding NetOps ownership, processes, documentation, and operational best practices.</li> </ul> <div><strong>Role Scope</strong></div> <ul> <li>The role is primarily driven by automated system alerts requiring investigation, troubleshooting, and escalation when necessary.</li> <li>The role also involves handling customer-impacting issues escalated by the Customer Support organization.</li> <li>In addition to reactive tasks, the position includes ongoing projects and operational initiatives to be managed during working hours.</li> </ul> <div><strong>Required Skills &amp; Experience</strong></div> <ul> <li>Strong experience in network architecture, cloud architecture, and security architecture.</li> <li>Deep knowledge of TCP/IP networking, routing, firewalls, proxy servers, and related technologies.</li> <li>Strong ability to analyze system and application logs to identify root causes of issues.</li> <li>Advanced troubleshooting and problem-solving skills with the ability to diagnose complex network and system incidents.</li> <li>Experience working in a Cloud or SaaS technology environment.</li> <li>Excellent written and verbal communication skills, with the ability to clearly document findings and communicate with cross-functional teams.</li> <li>Ability to work effectively in a fast-paced, dynamic environment and manage multiple concurrent projects and incidents simultaneously.</li> </ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/cato-networks-noc-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, ai agent",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vertex-inc/jobs/principal-software-engineer",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Vertex Inc.",
+      "title": "Principal Software Engineer",
+      "url": "https://himalayas.app/companies/vertex-inc/jobs/principal-software-engineer?utm_source=api",
+      "posted": "2026-12-09T11:58:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Principal-Software-Engineer",
+        "Software-Architect",
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Principal-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/first-advantage/jobs/sr-cloud-engineer-aws",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "First Advantage",
+      "title": "Sr Cloud Engineer (AWS)",
+      "url": "https://himalayas.app/companies/first-advantage/jobs/sr-cloud-engineer-aws?utm_source=api",
+      "posted": "2026-12-09T23:17:23.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Cloud-Engineer",
+        "AWS-Cloud-Engineer",
+        "Platform-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "s3",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, s3, ci/cd",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/first-advantage/jobs/principal-cloud-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "First Advantage",
+      "title": "Principal Cloud Engineer",
+      "url": "https://himalayas.app/companies/first-advantage/jobs/principal-cloud-engineer?utm_source=api",
+      "posted": "2026-12-09T21:11:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Cloud-Engineer",
+        "Cloud-Architect",
+        "Azure-Cloud-Engineer",
+        "Cloud-Platform-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "Principal-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

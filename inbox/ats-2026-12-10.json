@@ -1,0 +1,91 @@
+{
+  "pulled": "2026-12-10",
+  "scanned": 852,
+  "survived": 68,
+  "hits": [
+    {
+      "id": "lever:100ms:9d9e50c6-39a1-4d9e-b2c2-921fe9d88406",
+      "grade": "B",
+      "score": 63,
+      "source": "lever (seed list)",
+      "company": "100ms",
+      "domain": "100ms.live",
+      "title": "Senior Application Security Engineer - AI Agents (Healthcare)",
+      "url": "https://jobs.lever.co/100ms/9d9e50c6-39a1-4d9e-b2c2-921fe9d88406",
+      "posted": "2026-12-09T14:22:04.314Z",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: kubernetes, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "ashby:plane:d992de0a-dc1f-4db1-8aa0-959edbd21288",
+      "grade": "F",
+      "score": 18,
+      "source": "ashby (seed list)",
+      "company": "Plane",
+      "domain": "plane.so",
+      "title": "Staff Software Engineer, Backend (Python)",
+      "url": "https://jobs.ashbyhq.com/plane/d992de0a-dc1f-4db1-8aa0-959edbd21288",
+      "posted": "2026-12-09T13:20:48.935+00:00",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "node.js",
+          "postgres",
+          "redis",
+          "kafka",
+          "kubernetes",
+          "message queue"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "real-time",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: node.js, postgres, redis, kafka",
+        "story fit: CodeSM/Yuvro/Storix (kafka, message queue)",
+        "Staff-level title",
+        "7+ years stated",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

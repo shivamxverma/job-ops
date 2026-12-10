@@ -11,6 +11,10 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **GEO AI startup Curium** — A | Wed, 09 Dec 2026 | YourStory: https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners | why: hiring mention (expand its team); sector: ai; funding: raises
+- [ ] **Oolka** — A | Thu, 10 Dec 2026 | YourStory: https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners | why: hiring mention (hire); sector: ai, agent; funding: raises
+- [ ] **Curium** — B | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/ | why: sector: ai; funding: raises
+
 - [ ] **EarthEn** — C | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/ | why: stage: early-stage; funding: raises
 - [ ] **The Mega Funding Feast, 2026’s New Fund Launches &#038; More** — C | Wed, 09 Dec 2026 | Inc42: https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/ | why: funding: raised
 - [ ] **Basil** — C | Wed, 09 Dec 2026 | YourStory: https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures | why: funding: raises; 📍 bengaluru

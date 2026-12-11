@@ -11,6 +11,14 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Wealthtech Startup ZFunds** — B | Fri, 11 Dec 2026 | Inc42: https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/ | why: sector: ai; funding: raises
+- [ ] **Banking Infrastructure Startup TBX** — C | Fri, 11 Dec 2026 | Inc42: https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/ | why: stage: late-stage; sector: fintech; funding: raises
+- [ ] **[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals** — C | Fri, 11 Dec 2026 | YourStory: https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals | why: funding: raised
+- [ ] **ZFunds** — C | Fri, 11 Dec 2026 | YourStory: https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital | why: funding: raises
+- [ ] **Fintech startup TBX** — C | Fri, 11 Dec 2026 | YourStory: https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound | why: stage: late-stage; sector: ai, fintech; funding: raises
+- [ ] **Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation** — D | Fri, 11 Dec 2026 | Inc42: https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/ | why: stage: late-stage; funding: raised
+- [ ] **Consumer health brand Frido** — D | Fri, 11 Dec 2026 | YourStory: https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed | why: funding: raises
+
 - [ ] **Oolka** — B | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/ | why: sector: ai; funding: raised
 - [ ] **[Update] LIC &#038; Singapore Govt Lead IPO-Bound PRISM's ₹1,507 Cr Anchor Round** — C | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/ | why: stage: late-stage; funding: raised
 - [ ] **IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors** — C | Thu, 10 Dec 2026 | Inc42: https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/ | why: stage: late-stage; funding: raised

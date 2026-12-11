@@ -209,6 +209,8 @@
   "50833268": 486,
   "50835252": 485,
   "50843259": 484,
+  "50849597": 492,
+  "50850868": 491,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -507,5 +509,7 @@
   "boards:him:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform": 487,
   "boards:him:https://himalayas.app/companies/micro1/jobs/ai-ml-engineer-internal-platforms-5918134720": 488,
   "yc:123479": 489,
-  "yc:126833": 490
+  "yc:126833": 490,
+  "boards:him:https://himalayas.app/companies/pairsoft/jobs/qa-automation-engineer": 493,
+  "boards:him:https://himalayas.app/companies/bigbinary/jobs/react-native-engineer": 494
 }

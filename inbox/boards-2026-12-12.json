@@ -1,0 +1,992 @@
+{
+  "pulled": "2026-12-12",
+  "scanned": 347,
+  "survived": 180,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Appen Butler Hill Inc",
+      "title": "Applied AI Research Engineer",
+      "url": "https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317?utm_source=api",
+      "posted": "2026-12-11T22:30:52.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Research-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "Research-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "automation",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/satellogic/jobs/platform-engineer-2-india",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Satellogic",
+      "title": "Platform Engineer 2 (India)",
+      "url": "https://himalayas.app/companies/satellogic/jobs/platform-engineer-2-india?utm_source=api",
+      "posted": "2026-12-12T04:37:51.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Platform-Engineer",
+        "Site-Reliability-Engineer",
+        "Cloud-Engineer",
+        "Infrastructure-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, kubernetes",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251",
+      "grade": "C",
+      "score": 59,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Backend Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api",
+      "posted": "2026-12-11T18:32:18.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Backend-Engineering",
+        "Backend-Infrastructure-Engineer",
+        "Backend-Systems-Engineer",
+        "Backend-Services-Engineer",
+        "Product-Backend-Engineer",
+        "Backend-Platform-Engineer",
+        "Backend-Design-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "c++",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, typescript",
+        "0-1 years ok",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367",
+      "grade": "C",
+      "score": 59,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Full Stack Developer",
+      "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
+      "posted": "2026-12-11T18:32:18.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Full-Stack-Developer",
+        "Full-Stack-Software-Developer",
+        "Full-Stack-Web-Developer",
+        "Full-Stack-Engineer",
+        "Fullstack-Development",
+        "Full-Stack-JavaScript-Developer",
+        "Full-Stack",
+        "Full-Stack-Web-Development"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "full-stack",
+          "full stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "0-1 years ok",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "C",
+      "score": 57,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Volga Partners",
+      "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
+      "url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 18 Nov 2026 11:31:31 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7071/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> India <br /><strong>URL:</strong> <a href=\"https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners\">https://jobs.workable.com/company/vBHEuzwk8ghJwdk43HHAzt/jobs-at-volga-partners</a> </p> <p>AI Engineer | India&nbsp;</p><p>Department: Engineering&nbsp;<br>Reports To: Product &amp; Engineering Leadership&nbsp;<br>Location: India - Fully Remote&nbsp;<br>Employment Type: Full-Time&nbsp;<br>Experience Level: Mid-Level&nbsp;<br>Compensation: ₹15,00,000 – ₹22,00,000 per year (15–22 LPA), commensurate with experience and technical expertise&nbsp;<br>&nbsp;</p><p>Position Overview&nbsp;</p><p>The AI Engineer at Volga Partners will design, develop, and deploy advanced, production-ready AI solutions, including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) systems, agentic AI workflows, and intelligent automation technologies.</p><p> </p><p>This role requires a strong combination of AI research, hands-on model training and optimization, and software engineering expertise, with the ability to translate innovative AI concepts into scalable, reliable, and practical business applications.</p><p> </p><p>Working closely with software engineers, product teams, and leadership, the AI Engineer will lead the development and integration of high-performance AI solutions that solve complex business challenges, enhance operational efficiency, and deliver measurable value to our global clients.</p><p></p><p>Key Responsibilities&nbsp;</p><p>AI System Development&nbsp;</p><ul><li>Design, develop, and deploy AI systems, including LLMs, RAG, agentic workflows, and ML/DL solutions. </li><li>Select appropriate models and architectures while balancing accuracy, latency, cost, and complexity. </li><li>Train and fine-tune models using PyTorch or Keras, including data preparation and evaluation. </li><li>Implement and benchmark research methods before adoption. </li><li>Build APIs, inference pipelines, and backend integrations. </li></ul><p>Production &amp; Optimization&nbsp;</p><ul><li>Own evaluation of metrics and track quality, latency, and cost. </li><li>Monitor, debug, and optimize AI systems post-launch. </li><li>Ensure production readiness and identify regressions before they impact users. </li></ul><p>Collaboration</p><ul><li>Partner with software engineers and product teams to integrate AI into applications. </li><li>Contribute to technical discussions and technical decision-making. </li><li>Document architecture, implementation approaches, and key technical decisions. </li></ul><p>Research &amp; Experimentation&nbsp;</p><ul><li>Read and evaluate ML research papers.&nbsp;&nbsp;</li></ul><ul><li>Implement promising methods and reproducing results where applicable.&nbsp;&nbsp;</li></ul><ul><li>Adapt emerging techniques into production-ready systems.&nbsp;&nbsp;</li><li>Contribute to continued innovation across AI and engineering initiatives.&nbsp;&nbsp;</li></ul><p></p><p>Working Relationships&nbsp;</p><p>The AI Engineer will collaborate with:&nbsp;</p><ul><li>Engineering leadership and product teams. </li><li>Software engineers and backend developers. </li><li>Global AI research and development teams. <br></li></ul><p>Success in This Role&nbsp;</p><p>Success means you can build with AI and deliver reliable production solutions, not simply experiment with AI models.&nbsp;</p><p>You should be able to:&nbsp;</p><ul><li>Deliver production-ready AI systems with measurable impact. </li><li>Translate research into practical engineering solutions. </li><li>Collaborate effectively across distributed teams. </li><li>Document and share technical knowledge for scalability. </li><li>Adapt to evolving technical and business priorities. <br><br></li></ul><p>Work Environment&nbsp;</p><p>This is a fully remote position based in India. Candidates should be comfortable working independently and collaborating with globally distributed teams across different time zones.&nbsp;<br>&nbsp;<br></p><p>Required Work Schedule&nbsp;</p><p>This AI Engineer role requires working Monday through Friday, 7:30 PM–4:30 AM or 8:30 PM–5:30 AM IST in India, depending on U.S. daylight saving time?</p><p>The ability to consistently work the assigned schedule is a required and non-negotiable condition of this role. Candidates must be comfortable working overnight hours and maintaining reliable availability throughout the assigned shift.</p><p>Due to project deadlines, production needs, client requirements, or other business priorities, occasional weekend availability or schedule adjustments may be required. Weekend work is not intended to be the standard schedule but flexibility to support business needs when necessary is expected</p><p></p><p>Our Hiring Process&nbsp;</p><p>We value your time and aim to keep our recruitment process transparent, efficient, and engaging.&nbsp;</p><p>1. Initial Recruiter Screening&nbsp;</p><p>An introductory video call with a member of our Recruiting team to discuss your background, experience, career goals, salary expectations, and any initial questions you may have about the role or Volga Partners.&nbsp;</p><p>2. Practical Skills Assessment&nbsp;</p><p>Candidates who successfully complete the initial screening will receive a practical assessment to complete asynchronously.&nbsp;</p><p>The assessment is designed to evaluate technical knowledge, problem-solving ability, and how you approach a real-world engineering scenario.&nbsp;</p><p>3. Assessment Review&nbsp;</p><p>Our team will review your submission against the technical requirements of the role.&nbsp;</p><p>Candidates who meet the required criteria will advance to the final interview stage.</p><p>4. Technical / Coding Interview<br> Candidates who pass the assessment will meet with our Engineering team to further evaluate their technical skills, experience, and AI Engineering knowledge</p><p>5. Final Interview – CTO&nbsp;</p><p>A deep-dive conversation with our Chief Technology Officer focused on technical alignment, your assessment approach, architectural thinking, problem-solving, and overall alignment with the role and team.&nbsp;</p> <p>Required Qualifications&nbsp;</p><ul><li>3+ years of hands-on AI/ML engineering experience, with at least one system deployed to production. </li><li>Strong NLP fundamentals, including tokenization, embeddings, classification, NER, and information extraction. </li><li>Strong engineering skills across coding, Git, testing, API/system design, and debugging. </li><li>Hands-on model training experience using PyTorch or Keras. </li><li>Understanding generative model architectures, including Transformers and VAEs. </li><li>Production experience with LLMs, including RAG, embeddings/vector databases, and prompt/evaluation design. </li><li>Experience with FastAPI or similar frameworks, Docker, and at least one cloud platform such as AWS, GCP, or Azure. </li><li>Ability to read ML research papers and translate ideas into working code. </li></ul><p></p><p>Preferred Qualifications&nbsp;</p><ul><li>Experience with LLM fine-tuning, including LoRA and RL-based methods. </li><li>SQL database knowledge. </li><li>Familiarity with agent frameworks such as LangGraph or LangChain. </li><li>Experience with Kubernetes, CI/CD, and model-serving infrastructure. </li><li>Open-source contributions or experience reproducing research results. </li></ul> <p>Compensation &amp; Benefits&nbsp;</p><ul><li>Annual Compensation: ₹15,00,000-₹22,00,000 (15-22 LPA), based on experience and technical expertise.&nbsp;&nbsp;</li></ul><ul><li>Contract and payment administration facilitated through Deel.&nbsp;&nbsp;</li></ul><ul><li>90-day probationary period.&nbsp;&nbsp;</li></ul><ul><li>Benefits eligibility upon successful completion of probation, including:&nbsp;&nbsp;</li></ul><ul><ul><li>Paid Time Off (PTO) in accordance with company policy.&nbsp;&nbsp;</li></ul></ul><ul><ul><li>Holiday pay for company-observed holidays.&nbsp;&nbsp;</li></ul></ul><ul><ul><li>Career growth and professional development opportunities.&nbsp;</li></ul></ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "remote incl. India/Asia"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "backend developer",
+          "fastapi",
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer, fastapi, docker, kubernetes",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "3+ years stated (stretch)",
+        "reachable: remote incl. India/Asia"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mrsool/jobs/software-development-engineer-ii-react-native",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mrsool",
+      "title": "Software Development Engineer - II (React Native)",
+      "url": "https://himalayas.app/companies/mrsool/jobs/software-development-engineer-ii-react-native?utm_source=api",
+      "posted": "2026-12-12T04:01:21.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Mobile-Software-Engineer",
+        "React-Native-Developer",
+        "Software-Developer",
+        "Android-Developer",
+        "iOS-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209",
+      "grade": "C",
+      "score": 49,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Frontend Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api",
+      "posted": "2026-12-11T18:32:23.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Frontend-Engineer",
+        "Web-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "Software-Engineer-Frontend",
+        "Frontend-Web-Software-Engineer",
+        "React-Frontend-Engineer",
+        "Front-End-Developer",
+        "Frontend-Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "0-1 years ok",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/software-developer-8968717856",
+      "grade": "C",
+      "score": 49,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Software Developer",
+      "url": "https://himalayas.app/companies/micro1/jobs/software-developer-8968717856?utm_source=api",
+      "posted": "2026-12-11T18:32:17.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Software-Developer",
+        "Software-Engineer-Developer",
+        "Software-Application-Developer",
+        "Software-Applications-Developer",
+        "Software-Development",
+        "Software-Developer-Python",
+        "Software-Development-Specialist",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "javascript",
+          "c++",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "0-1 years ok",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/jeeves/jobs/senior-backend-engineer-5457876368",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Jeeves",
+      "title": "Senior Backend Engineer",
+      "url": "https://himalayas.app/companies/jeeves/jobs/senior-backend-engineer-5457876368?utm_source=api",
+      "posted": "2026-12-11T15:22:36.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer",
+        "Platform-Engineer",
+        "Payments-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "node.js",
+          "typescript",
+          "postgresql",
+          "redis",
+          "message queue",
+          "llm"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "mongodb",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, node.js, typescript, postgresql",
+        "story fit: CodeSM/Yuvro/Storix (message queue)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/hire-hangar/jobs/senior-full-stack-engineer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Hire Hangar",
+      "title": "Senior Full Stack Engineer",
+      "url": "https://himalayas.app/companies/hire-hangar/jobs/senior-full-stack-engineer?utm_source=api",
+      "posted": "2026-12-12T03:15:21.000Z",
+      "location": "Argentina, Chile, Colombia, Dominican Republic, Ecuador, Egypt, Honduras, India, Jamaica, Mexico, Nicaragua, Panama, Paraguay, Peru, Poland, South Africa, Ukraine, Uruguay",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Full-Stack-Engineering",
+        "Full-Stack-Developer",
+        "Senior-Full-Stack-Development",
+        "¿Senior-Fullstack-Engineering",
+        "Senior-Full-Stack-Engineer-(React-Node.Js)",
+        "Fullstack-DevOps-Engineer",
+        "Frontend-Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "aws",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sprinto/jobs/full-stack-engineer-remote",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Sprinto",
+      "title": "Full-Stack Engineer - Remote",
+      "url": "https://himalayas.app/companies/sprinto/jobs/full-stack-engineer-remote?utm_source=api",
+      "posted": "2026-12-12T01:09:43.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Web-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "postgres"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "javascript",
+          "mongodb",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgres",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-630278728",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Bjak",
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-630278728?utm_source=api",
+      "posted": "2026-12-12T02:52:03.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Fintech-Backend-Engineer",
+        "Backend-AI-Engineer",
+        "AI-Backend-Engineer",
+        "Backend-Software-Engineer-(Fintech)",
+        "Backend-Engineer-(Fintech)",
+        "Fintech-Backend-Developer",
+        "Backend-AI-Engineering",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Ensemble Health Partners",
+      "title": "Senior AI Engineer",
+      "url": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer?utm_source=api",
+      "posted": "2026-12-12T01:40:02.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Applied-AI-Engineer",
+        "LLM-Engineer",
+        "AI-Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "platform",
+          "automation",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/clanx/jobs/senior-applied-ai-engineer-remote",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "ClanX",
+      "title": "Senior Applied AI Engineer - Remote",
+      "url": "https://himalayas.app/companies/clanx/jobs/senior-applied-ai-engineer-remote?utm_source=api",
+      "posted": "2026-12-11T22:21:31.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Applied-AI-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "MLOps-Engineer",
+        "LLM-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql",
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql, docker, kubernetes, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/kong/jobs/software-engineer-2-4298464473",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Kong",
+      "title": "Software Engineer 2",
+      "url": "https://himalayas.app/companies/kong/jobs/software-engineer-2-4298464473?utm_source=api",
+      "posted": "2026-12-12T02:52:11.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Software-Engineer-Level",
+        "Software-Engineer-II-Financial-Systems",
+        "Software-Developer",
+        "Software-Developer-Level",
+        "Software-Engineer-C++",
+        "Software-Engineer-Developer",
+        "Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "c++",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, c++, platform",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "HighLevel",
+      "title": "Software Development Engineer III - Conversations",
+      "url": "https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations?utm_source=api",
+      "posted": "2026-12-11T21:13:34.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Fullstack-Development",
+        "Backend-Development",
+        "Frontend-Development",
+        "API-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "node.js"
+        ],
+        "weak": [
+          "node",
+          "mongodb",
+          "full stack",
+          "backend",
+          "infra",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/description-ciklum/jobs/senior-javascript-engineer",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Description Ciklum",
+      "title": "Senior JavaScript Engineer",
+      "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-javascript-engineer?utm_source=api",
+      "posted": "2026-12-12T03:04:36.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "Angular-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "websocket"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "backend"
+        ]
+      },
+      "why": [
+        "stack: websocket",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/chargepoint/jobs/senior-application-security-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "ChargePoint",
+      "title": "Senior Application Security Engineer",
+      "url": "https://himalayas.app/companies/chargepoint/jobs/senior-application-security-engineer?utm_source=api",
+      "posted": "2026-12-12T05:45:04.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Application-Security-Engineer",
+        "Security-Engineer",
+        "Penetration-Tester",
+        "Product-Security-Engineer",
+        "DevSecOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, platform, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "NextGen Healthcare",
+      "title": "Sr Engineer II, Enterprise AI Platform",
+      "url": "https://himalayas.app/companies/nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform?utm_source=api",
+      "posted": "2026-12-12T04:19:45.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Platform-Engineer",
+        "Automation-Engineer",
+        "RPA-Engineer",
+        "Machine-Learning-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "platform",
+          "automation",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/altimate-ai/jobs/staff-software-engineer-india",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Altimate.ai",
+      "title": "Staff Software Engineer - India",
+      "url": "https://himalayas.app/companies/altimate-ai/jobs/staff-software-engineer-india?utm_source=api",
+      "posted": "2026-12-12T02:06:05.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Staff-Engineer",
+        "Software-Engineer",
+        "Principal-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "fastapi",
+          "docker",
+          "kubernetes",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "automation",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: fastapi, docker, kubernetes, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "Staff-level title",
+        "10+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -8,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "ProArch",
+      "title": "Senior ServiceNow Developer",
+      "url": "https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 18 Nov 2026 11:31:21 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6824/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Pune, Maharashtra, India <br /><strong>URL:</strong> <a href=\"https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch\">https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch</a> </p> <p>Overview:</p><p>We are seeking an experienced ServiceNow Developer with strong expertise in Strategic Portfolio Management (SPM) to design, configure, develop, and support enterprise ServiceNow solutions. The ideal candidate will have hands-on experience implementing and customizing SPM modules, integrating ServiceNow with external applications, and working closely with business stakeholders to optimize portfolio, project, and resource management processes. </p><p>Key Responsibilities </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Design, develop, configure, and maintain ServiceNow applications and workflows. Implement and support ServiceNow Strategic Portfolio Management (SPM) solutions, including: Demand Management Project Portfolio Management (PPM) Agile Development Resource Management Portfolio Planning Investment Funding Innovation Management </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Develop and customize ServiceNow components using: Business Rules Client Scripts Script Includes UI Policies Flow Designer Integration Hub Workflows Build and maintain integrations with third-party systems using REST, SOAP, APIs, and MID Server. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Configure dashboards, reports, KPIs, and performance analytics for portfolio and project tracking. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Collaborate with business stakeholders to gather requirements and translate them into technical solutions. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Participate in solution design, coding, testing, deployment, and post-production support. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Perform platform upgrades and ensure adherence to ServiceNow best practices. Troubleshoot and resolve platform issues while maintaining system performance and scalability. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Create technical documentation and provide knowledge transfer to support teams. </p><p></p><p> </p> <p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Bachelor's degree in Computer Science, Information Technology, or related field. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 10+ years of ServiceNow development experience. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hands-on experience implementing and supporting ServiceNow SPM/PPM solutions.</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Strong knowledge of: JavaScript HTML/CSS ServiceNow Scripting Glide API Flow</p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Designer Integration Hub Experience with ServiceNow Agile and Resource Management modules. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Experience developing REST/SOAP integrations. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Strong understanding of Agile and Waterfall project management methodologies. </p><p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ability to work independently and collaborate with cross-functional teams. </p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/proarch-senior-servicenow-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, full-stack, platform",
+        "senior-titled",
+        "10+ years stated",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/remote-people/jobs/senior-back-end-engineer-python",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "RemotePeople",
+      "title": "Senior Back-End Engineer (Python)",
+      "url": "https://himalayas.app/companies/remote-people/jobs/senior-back-end-engineer-python?utm_source=api",
+      "posted": "2026-12-11T17:36:38.000Z",
+      "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include British Indian Ocean Territory/India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer",
+        "API-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, backend, platform",
+        "senior-titled",
+        "7+ years stated",
+        "reachable: restrictions include British Indian Ocean Territory/India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-agile-dev-team-member-iv-senior-cisco-webex-contact-center-developer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Capgemini Technology Services",
+      "title": "FBS - Agile Dev Team Member IV - Senior Cisco Webex Contact Center Developer",
+      "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-agile-dev-team-member-iv-senior-cisco-webex-contact-center-developer?utm_source=api",
+      "posted": "2026-12-12T05:38:59.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Contact-Center-Developer",
+        "Cisco-Webex-Contact-Center-Developer",
+        "Telephony-Engineer",
+        "Integration-Developer",
+        "Cloud-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, junior",
+        "senior-titled",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

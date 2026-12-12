@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **From Navi To Raphe mPhibr — Indian Startups** — C | Sat, 12 Dec 2026 | Inc42: https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/ | why: funding: raised
+
 - [ ] **Wealthtech Startup ZFunds** — B | Fri, 11 Dec 2026 | Inc42: https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/ | why: sector: ai; funding: raises
 - [ ] **Banking Infrastructure Startup TBX** — C | Fri, 11 Dec 2026 | Inc42: https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/ | why: stage: late-stage; sector: fintech; funding: raises
 - [ ] **[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals** — C | Fri, 11 Dec 2026 | YourStory: https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals | why: funding: raised

@@ -1,0 +1,99 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-12",
+  "hits": [
+    {
+      "id": "50862074",
+      "author": "chiragdeshpande",
+      "created": "2026-12-12T02:45:56Z",
+      "url": "https://news.ycombinator.com/item?id=50862074",
+      "matched": {
+        "strong": [
+          "typescript",
+          "playwright"
+        ],
+        "weak": [
+          "react",
+          "cloudflare",
+          "full-stack",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent",
+      "text": "Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we&#x27;re adding AI assistants and agentic workflows. You&#x27;ll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, and we use AI coding agents every day. We&#x27;re looking for someone who loves the fundamentals of coding, is excited about what AI adds, and drives work forward on their own. To apply, email recruiting@stradem.com with \"HN\" in the subject and all five of these: a link to code you&#x27;re proud of, a few lines on something you built and how you tested it, a recording of up to five minutes of you working with a coding agent, your time zone and CET overlap, and your resume or LinkedIn profile. We only consider complete applications."
+    },
+    {
+      "id": "50858355",
+      "author": "martinbuess",
+      "created": "2026-12-11T19:56:42Z",
+      "url": "https://news.ycombinator.com/item?id=50858355",
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full stack",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "firstLine": "Global Development Incubator (GDI) | Head of Engineering, Head of Applied AI, Lead Full Stack Engineer | REMOTE (global; London hub preferred) | Full-time GDI i",
+      "text": "Global Development Incubator (GDI) | Head of Engineering, Head of Applied AI, Lead Full Stack Engineer | REMOTE (global; London hub preferred) | Full-time GDI is incubating a new initiative, launching Q1 2027, that helps governments in low- and middle-income countries use AI to improve public services. We&#x27;re building a non-commercial, mostly open-source team that works directly with governments to find high-value problems, build and deploy AI tools, and hand them over. The initiative is co-founded by Shahrukh Wani ( https://www.linkedin.com/in/shahrukhwani/ ) and Oliver Hanney ( https://www.linkedin.com/in/oliver-hanney-114822151/ ), who are joined on the founding leadership team by Joanne Ke Edelman ( https://www.linkedin.com/in/jkedelman/ ) and Laura Gilbert ( https://www.linkedin.com/in/dr-laura-gilbert/ ). We&#x27;re looking for people who have shipped production AI systems and want to use that for public good: hands-on engineers for the engineering roles, and for Head of Applied AI, someone who can turn government problems into AI tools that actually get adopted. No visa sponsorship. Up to 20% travel. Head of Engineering: https://jobs.ashbyhq.com/GDI/96aae89c-4214-46e6-b5c5-624ec67... Head of Applied AI: https://jobs.ashbyhq.com/GDI/9d3c297a-f042-4fb3-a4a4-c6fb0de... Lead Full Stack Engineer: https://jobs.ashbyhq.com/GDI/1290f83e-3e24-4983-8ed2-fee50a1..."
+    },
+    {
+      "id": "50858341",
+      "author": "eddyvalverd",
+      "created": "2026-12-11T19:55:50Z",
+      "url": "https://news.ycombinator.com/item?id=50858341",
+      "matched": {
+        "strong": [
+          "postgresql",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "linux",
+          "platform",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerSh",
+      "text": "Location: Costa Rica (UTC-6) Remote: Yes Willing to relocate: No Technologies: Azure, SQL Server, PostgreSQL, Log Analytics (KQL), Application Insights, PowerShell, Bash, Docker, Azure DevOps, GitHub Actions, Linux Résumé/CV: https://www.linkedin.com/in/eddyvalverde/ | https://eddyvalverd.github.io/ Email: eddy.valverde [at] outlook [dot] com Technical support and SRE engineer with about 6 years of L1-L3 production support, plus DBA work(Willing to become Forward Deployed Engineer). Most recently at Softensity, I owned Sev1/Sev2 incidents and customer cases on a multi-tenant Azure SaaS platform with 400+ client tenants, tracing bugs from HAR traces through logs and SQL and cutting MTTR from 8 hours to 4. I also built AI-assisted troubleshooting workflows in OpenCode. Looking for application or production support (L2-L3), cloud support, SRE or DBA roles. I&#x27;m not authorized to work in the US, so I work as a contractor or through an employer of record. Not looking for Kubernetes- or Terraform-heavy platform work."
+    },
+    {
+      "id": "50854406",
+      "author": "builder34",
+      "created": "2026-12-11T15:29:05Z",
+      "url": "https://news.ycombinator.com/item?id=50854406",
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "cloudflare"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "Consumer social app (stealth name) | Co-founder & CTO | San Francisco (relocating; Europe-based for now) | Equity I&#x27;m the founder of a consumer social app ",
+      "text": "Consumer social app (stealth name) | Co-founder & CTO | San Francisco (relocating; Europe-based for now) | Equity I&#x27;m the founder of a consumer social app (iOS, Android and web), launched in Europe and the Americas, now heading to San Francisco. I&#x27;m looking for a technical co-founder with real equity, not an employee. Stack: TypeScript API on Cloudflare Workers, Postgres, Expo (React Native) for iOS/Android, Next.js for the web. What you would own: security, scaling to millions of users, and production reliability. French speaker strongly preferred (the founding team works in French). Interested? DM me on X: @AdamLepell56172"
+    }
+  ]
+}

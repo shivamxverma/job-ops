@@ -211,6 +211,9 @@
   "50843259": 484,
   "50849597": 492,
   "50850868": 491,
+  "50854406": 497,
+  "50858341": 496,
+  "50862074": 495,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -511,5 +514,7 @@
   "yc:123479": 489,
   "yc:126833": 490,
   "boards:him:https://himalayas.app/companies/pairsoft/jobs/qa-automation-engineer": 493,
-  "boards:him:https://himalayas.app/companies/bigbinary/jobs/react-native-engineer": 494
+  "boards:him:https://himalayas.app/companies/bigbinary/jobs/react-native-engineer": 494,
+  "boards:him:https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317": 498,
+  "boards:him:https://himalayas.app/companies/satellogic/jobs/platform-engineer-2-india": 499
 }

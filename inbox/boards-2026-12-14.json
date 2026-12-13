@@ -1,0 +1,678 @@
+{
+  "pulled": "2026-12-14",
+  "scanned": 351,
+  "survived": 188,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer",
+      "grade": "F",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "EVS, Inc.",
+      "title": "AI Solutions Engineer",
+      "url": "https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer?utm_source=api",
+      "posted": "2026-12-13T08:11:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Solutions-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "LLM-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "fastapi",
+          "docker",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "pipeline",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: fastapi, docker, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "non-eng title: Solutions Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Srijan Technologies",
+      "title": "AI Engineer",
+      "url": "https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer?utm_source=api",
+      "posted": "2026-12-13T11:44:14.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Agentic-AI-Engineer",
+        "Generative-AI-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "fastapi",
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: fastapi, docker, kubernetes, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/evs-inc/jobs/optimization-algorithms-engineer",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "EVS, Inc.",
+      "title": "Optimization & Algorithms Engineer",
+      "url": "https://himalayas.app/companies/evs-inc/jobs/optimization-algorithms-engineer?utm_source=api",
+      "posted": "2026-12-13T06:53:46.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Optimization-Engineer",
+        "Algorithms-Engineer",
+        "Mathematician",
+        "Software-Optimization-Engineer",
+        "Operations-Research-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/enhance-digi-solutions/jobs/software-developer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Enhance Digi Solutions",
+      "title": "Software Developer",
+      "url": "https://himalayas.app/companies/enhance-digi-solutions/jobs/software-developer?utm_source=api",
+      "posted": "2026-12-13T06:33:16.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Web-Developer",
+        "Full-Stack-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, automation",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/wex/jobs/senior-software-engineer-semantic-data-lake",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "wex",
+      "title": "Senior Software Engineer - Semantic Data Lake",
+      "url": "https://himalayas.app/companies/wex/jobs/senior-software-engineer-semantic-data-lake?utm_source=api",
+      "posted": "2026-12-13T10:44:34.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Data-Engineering",
+        "Semantic-Layer-Semantic-Data-Platforms",
+        "AI-Native-Engineering",
+        "Platform-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "rag"
+        ],
+        "weak": [
+          "platform",
+          "automation",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: rag",
+        "story fit: Hireflow/klimb.io AI metering (rag)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "D",
+      "score": 34,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Lemon.io",
+      "title": "Senior React Full-stack Developer",
+      "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 16:12:15 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6623/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> New York, NY <br /><strong>URL:</strong> <a href=\"https://lemon.io\">https://lemon.io</a> </p> <p><a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_react_node/python/ruby_nov_2026_job_ad\">Lemon.io</a> helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.</p> <p>New roles for Senior React Full-stack Engineers come in all the time, and several are open right now.</p> <p><strong>Two ways to work with clients</strong></p> <ul> <li><strong>Contract:</strong> most roles are contract-based. You join the client’s team and work as part of it.</li> <li><strong>Direct hire:</strong> some clients hire engineers full-time, and we support you through the process.</li> </ul> <p>Because companies trust our vetting, applying through <a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_react_node/python/ruby_nov_2026_job_ad\">Lemon.io</a> is often a shortcut. You get to the client faster than going through their full hiring process on your own.</p> <p><strong>What you get:</strong></p> <ul> <li>Competitive rate, based on your seniority and skills</li> <li>We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.</li> <li>Flexible schedule. Work async or with a small overlap with the team’s hours.</li> <li>No micromanagement, no screen trackers</li> <li>Direct work with clients, most of them with technical backgrounds</li> <li>Ongoing support from your application through every project, plus a community of engineers from 75+ countries</li> </ul> <p><strong>Who we’re looking for<br>Senior React &amp; Python Developers with:</strong></p> <ul> <li>5+ years of software development experience.</li> <li>Relevant commercial experience, meeting one of these combinations:<br>React.js 3+ years &amp; Python 3+ years<br>React.js 2+ years &amp; Python 5+ years<br>React.js 5+ years &amp; Python 2+ years</li> <li>Experience with AWS, GCP, or Azure is required.</li> </ul> <p><strong>Senior Node &amp; React Developers with:</strong></p> <ul> <li>5+ years of software development experience</li> <li>Relevant commercial experience, meeting one of these combinations:<br>React.js: 3+ years, Node.js: 5+ years<br>React.js: 5+ years, Node.js: 3+ years</li> <li>2+ years of commercial experience with Next.js</li> <li>Expertise in TypeScript, AWS and AI-assisted coding is a must.</li> </ul> <p><strong>Senior Ruby &amp; React Developers with:</strong></p> <ul> <li>5+ years of software development experience</li> <li>Relevant commercial experience, meeting one of these combinations:<br>React.js: 2+ years, Ruby/Ruby on Rails: 5+ years<br>React.js: 5+ years, Ruby/Ruby on Rails: 2+ years</li> <li>Experience with AWS, GCP, or Azure is required.</li> </ul> <p><strong>Other requirements:</strong></p> <ul> <li>You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production.</li> <li>You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents).</li> <li>You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls.</li> <li>You work remotely on a full-time basis and deliver independently, without close supervision.</li> <li>You ramp up quickly and start shipping within your first few weeks.</li> </ul> <p><strong>How it works</strong></p> <ol> <li>Apply and complete your profile</li> <li>Verify your role</li> <li>Once approved, we match you with a project. Typical time to first project: 3 weeks</li> </ol> <p>Ready? Apply and join the <a href=\"https://lemon.io/for-developers/?utm_source=weworkremotely&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_react_node/python/ruby_nov_2026_job_ad\">Lemon.io</a> community.</p> <p><strong>NOT YOUR TECH STACK?</strong></p> <p>We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: Data Analyst, Site Reliability Engineer, Data Engineer, Back-end: Golang Developer, Architect (back-end: Golang &amp; Python), Back-end: TypeScript Developer, DevOps, Network Operations Engineer, Storage Engineer, Back-end: Python &amp; LLM Developer, Full-Stack/Mobile: React Native &amp; Node Developer, Full-Stack: Web &amp; Blockchain Developer, AI Engineer, Full-Stack/Mobile: React &amp; Node &amp; React Native Developer, UI/UX Designer, Full-Stack: React &amp; .NET Developer, Front-end: Vue &amp; Nuxt Developer, Full-Stack: Angular &amp; .NET Developer, Full-Stack: Vue &amp; .NET Developer, Full-Stack: React &amp; Python &amp; Node Developer, Full-Stack: Python &amp; Vue Developer, Platform Engineer, Embedded Software Engineer, Back-end: Node &amp; TypeScript Developer, Back-end: Magento 2 Developer, Full-Stack: PHP &amp; Angular Developer, Blockchain: Solidity Developer, Full-Stack: Svelte Developer, Unreal Engine Engineer, Full-Stack: React &amp; Golang Developer, Mobile: iOS &amp; Android Developer, Full-Stack: Angular &amp; Node Developer, Animator, Blockchain: Solana Developer, C++, Electron Developer, Project Manager, Product Manager, Machine Learning Engineer, Forward Deployed Engineer, MLOps, Back-end: Python &amp; Node Developer, Back-end: Rust Developer, Back-end: Golang Developer, Shopify Developer, WordPress Developer, Scala Developer, Full-Stack: React Native &amp; Ruby Developer, Full-Stack: React Native &amp; Python Developer, AI Automation Architect, Manual QA, Data Architect. Reach out!</p> <p>We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.</p> <p>We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa).</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "node.js",
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "python",
+          "aws",
+          "c++",
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sherweb/jobs/developer-i-tests",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Sherweb",
+      "title": "Developer I, Tests",
+      "url": "https://himalayas.app/companies/sherweb/jobs/developer-i-tests?utm_source=api",
+      "posted": "2026-12-13T15:24:26.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "QA-Engineer",
+        "Software-Test-Engineer",
+        "Automation-Testing",
+        "QA-Analyst"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, automation, pipeline",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Benchmark Construction Technology Corp",
+      "title": "Junior Lead ML Engineer - Computer Vision",
+      "url": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision?utm_source=api",
+      "posted": "2026-12-13T17:59:19.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "Computer-Vision-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "linux",
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack (weak): python, linux, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sherweb/jobs/senior-developer-software",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Sherweb",
+      "title": "Senior Developer, Software",
+      "url": "https://himalayas.app/companies/sherweb/jobs/senior-developer-software?utm_source=api",
+      "posted": "2026-12-13T07:50:53.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        ".NET-Developer",
+        "Full-Stack-Developer",
+        "Cloud-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "mongodb",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 19,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "CircleCI",
+      "title": "Senior Software Engineer, Query",
+      "url": "https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 06:01:49 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0018/9519/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Canada (Remote), United States (Remote), United Kingdom (Remote) Mexico City, Mexico - Hybrid </p> <h3>About CircleCI Engineering</h3> <p>CI/CD has been solved. Now it's being reinvented. AI agents don't just run pipelines. They write code, trigger builds, interpret failures, and propose fixes. The interfaces that developers use to understand and trust that work don't exist yet. We're building them.</p> <p>At CircleCI, our guiding principles aren't posters on a wall. We learn fast: we run experiments, accept failure, and scale what works. We think like the customer: every decision connects back to the developer sitting in front of a failing build at 2 am. We own the outcome: not just our slice of it, but the whole thing. If that's how you already work, you'll fit here.</p> <h3>About the Query Team</h3> <p>Every pipeline, job, and test that runs on CircleCI generates data, and that history is one of our biggest advantages in an agentic software delivery lifecycle. Flaky test detection, test insights, pipeline search, and agents that reason about why a build failed all depend on fast, reliable access to it.</p> <p>The Query team owns the system that makes this possible. We pull product data out of the transactional services that create it and store it in datastores built for historical and analytical workloads. We serve it through domain-level APIs to CircleCI's product teams and to customers through our public API. Our goal is to make storing data \"fire and forget\" for every other team, and querying it fast and dependable at a scale that keeps growing.</p> <h3>What You'll Do</h3> <ul> <li><strong>Build AI-natively.</strong> AI is how we work. It's not a productivity layer on top of engineering, but the default starting point for how problems get approached and solved.</li> <li><strong>Shape how we store data at scale.</strong> Own and harden our ClickHouse-based storage layer. Design schemas for known and emerging access patterns, and tune ingestion and query performance to support production-scale data.</li> <li><strong>Build the pipelines that move our data.</strong> Design and own ingestion from event streams and durable workflows built on Temporal. Data should arrive reliably, stay queryable while it's in transit, and never slow down the critical path of the services that produce it.</li> <li><strong>Serve data to the product and to customers.</strong> Evolve our platform into the default path for historical queries. Make getting historical data easy, not a bottleneck. Teams should be able to get what they need quickly and with minimal hand-holding, while Query keeps enough visibility into how the data is used to optimize ingestion and reads across every consumer. Build in the indexing, caching, and tiered storage required to keep it performant.</li> <li><strong>Set technical direction.</strong> When the problem is complex or the answer isn't obvious, you lead the design discussion, write up the architecture decision, and make the call. You help decide which data domain we migrate next and how.</li> <li><strong>Champion observability.</strong> Use Honeycomb, Datadog, and Rollbar to understand ingestion lag, query latency, and data correctness. For a data platform, operational data drives stability, not just incident response.</li> <li><strong>Keep things moving.</strong> You take ambiguous data problems from design to production quickly, and you help the people around you move faster too.</li> </ul> <p>You don't just patch problems, you ask why they happened. You'll fix the immediate issue, then solve the underlying team practice, process, or system that let it through.</p> <h3>What You'll Bring</h3> <ul> <li><strong>AI-native engineering practices.</strong> You use AI tools daily and can speak to what you've built, where they changed your approach, and where they fall short.</li> <li><strong>Hands-on data experience.</strong> You've built or owned data-intensive systems such as ingestion pipelines, event-driven architectures, or analytical and time-series datastores. You understand the tradeoffs between transactional and analytical storage, and you've designed schemas and tuned queries for high-volume workloads. Experience with ClickHouse or another columnar database is a strong plus.</li> <li><strong>Backend depth in Go.</strong> You're strong in Go, or strong in a comparable language and eager to work in Go: interface design, data modeling, service integration, and concurrency. Familiarity with React and TypeScript is a plus, since you'll occasionally work on the product surfaces that display this data.</li> <li><strong>Distributed systems judgment.</strong> You understand delivery guarantees, idempotency, backpressure, and failure recovery. You know when to rely on a framework's reliability guarantees rather than building your own.</li> <li><strong>Technical leadership.</strong> You've led the design of complex systems and made tradeoffs deliberately. You leave foundations others can build on. You raise the quality bar through reviews, mentoring, and direct feedback, not just through the code you write.</li> <li><strong>A track record of shipping.</strong> 5+ years building and operating production backend systems. Your work has served real users, and you've treated latency, reliability, and correctness as design concerns.</li> </ul> <h3>Sound like you?</h3> <p>You care about how data powers the product, not just where it lives. You know how to make a datastore fast at scale, and have tuned schemas and queries against real production load. You think like a platform engineer, measuring your work by how much it unblocks the teams building on it. AI isn't a tool you reach for occasionally; it's a core part of how you approach and solve problems. If that sounds like you, we want to talk.</p> <div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">Canada Base Pay Range</div><div class=\"pay-range\"><span>$156,500</span><span class=\"divider\">—</span><span>$215,000 CAD</span></div></div><div class=\"pay-input\"><div class=\"description\"><p>Expected salary range for San Francisco and the surrounding area.</p></div><div class=\"title\">US SF Bay Area (Metro Zone 3)</div><div class=\"pay-range\"><span>$185,000</span><span class=\"divider\">—</span><span>$255,000 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><p>Expected salary range for specific metro areas including Boston, Washington DC, Denver, Los Angeles, New York, Portland, San Diego, and Seattle. These metro areas may change periodically.</p></div><div class=\"title\">US Metro Zone 2</div><div class=\"pay-range\"><span>$175,000</span><span class=\"divider\">—</span><span>$245,000 USD</span></div></div><div class=\"pay-input\"><div class=\"description\"><p>Expected pay range for all other US locations not falling into Metro Zone 3 or Metro Zone 2.</p></div><div class=\"title\">US General</div><div class=\"pay-range\"><span>$165,000</span><span class=\"divider\">—</span><span>$225,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p> <p>We will ensure that individuals with disabilities are provided reasonable&nbsp;accommodation to participate in the job application or interview process, to perform&nbsp;essential job functions, and to receive other benefits and privileges of employment.&nbsp;Please contact us to request accommodation.</p> <p><strong>About CircleCI</strong></p> <p>CircleCI is the world’s largest continuous integration/continuous delivery (CI/CD)&nbsp;platform, and the hub where code moves from idea to delivery. As one of the most-used&nbsp;DevOps tools - processing more than 3 million jobs a day - CircleCI has unique access to&nbsp;data on how the most effective engineering teams work, and the tools to help software&nbsp;companies successfully leverage the power of AI into their commercial applications.&nbsp;Companies like Hinge, HuggingFace, and Samsung use us to improve engineering team&nbsp;productivity, release better products, and get to market faster.</p> <p><br>Founded in 2011 and headquartered in downtown San Francisco with a global, remote&nbsp;workforce, CircleCI is venture-backed by Base10, Greenspring Associates, Eleven Prime,&nbsp;IVP, Sapphire Ventures, Top Tier Capital Partners, Baseline Ventures, Threshold<br>Ventures, Scale Venture Partners, Owl Rock Capital, Next Equity Partners, Heavybit, and&nbsp;Harrison Metal Capital.&nbsp;</p> <p>CircleCI is an Equal Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin, sexual orientation, gender,&nbsp;gender identity, gender expression, transgender status, sexual stereotypes, age, status&nbsp;as a protected veteran, status as an individual with a disability, or other applicable&nbsp;legally protected characteristics. We also consider qualified applicants with criminal&nbsp;histories, consistent with applicable federal, state and local law.</p> <p><strong>How CircleCI Uses AI in Hiring</strong></p> <p>At CircleCI, people make our hiring decisions. We use technology to support our recruiting team so they can spend more time on what matters most: getting to know you.</p> <p><strong>Where we may use AI</strong></p> <ul> <li><em>Job descriptions and messaging</em>: AI may help draft job descriptions and role-specific messaging so they are clear and accurate.</li> <li><em>Application review</em>: For some roles, we use an AI tool to review applications, including resumes and application responses, against criteria our hiring team sets for the role. The tool generates a fit score and summary to help recruiters organize and prioritize applications.<span class=\"Apple-converted-space\">&nbsp;</span></li> <li><em>Interview notes</em>: With advance notice, an AI note-taking tool may join interviews to record, transcribe, and summarize the conversation. This lets interviewers focus on talking with you. You will be told before each interview, and you may opt out at any stage by letting your recruiter know. If you opt out, the tool will not join, and your candidacy is not affected.</li> <li><em>Outreach</em>: AI may help draft candidate outreach and scheduling messages, which our team reviews before sending.</li> </ul> <p><strong>Our commitment</strong></p> <p>AI does not make hiring decisions at CircleCI. Our recruiters and hiring teams review candidates and make every decision to advance or reject an application. No candidate is rejected based solely on an AI score. We have tools and processes in place to test for bias and to review how these tools perform, and we adjust our approach as AI technology and the laws that govern it change.</p> <p><strong>Your choices</strong></p> <p>You can ask for human-only review of your application, opt out of AI interview note-taking, request an accommodation, or ask questions about how we use AI. Contact <a href=\"mailto:recruiting@circleci.com\">recruiting@circleci.com</a>.<span class=\"Apple-converted-space\">&nbsp; </span>For how we handle your data, including retention, see our Privacy Policy.</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "pipeline",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "5+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/c-software-developer-fully-remote-upto-130-task-task-based-9086983246",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "C Software Developer - Fully Remote | Upto $130/task Task based",
+      "url": "https://himalayas.app/companies/mercor/jobs/c-software-developer-fully-remote-upto-130-task-task-based-9086983246?utm_source=api",
+      "posted": "2026-12-13T14:47:31.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "C++-Software-Engineering",
+        "Systems-Programming",
+        "Software-Engineer",
+        "Contract-Software-Development"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "c++",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): c++, platform, remote",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Saaf Finance",
+      "title": "Senior Data Engineer",
+      "url": "https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236?utm_source=api",
+      "posted": "2026-12-13T03:19:01.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineering",
+        "Data-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "real-time",
+          "automation",
+          "etl",
+          "pipeline",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, real-time, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/forbes/jobs/lead-data-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Forbes",
+      "title": "Lead Data Engineer",
+      "url": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer?utm_source=api",
+      "posted": "2026-12-13T14:10:53.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering-Manager",
+        "Data-Platform-Lead"
+      ],
+      "matched": {
+        "strong": [
+          "kafka"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "etl",
+          "pipeline",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: kafka",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/clera/jobs/core-systems-engineer",
+      "grade": "F",
+      "score": 5,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Clera",
+      "title": "Core Systems Engineer",
+      "url": "https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api",
+      "posted": "2026-12-13T03:20:23.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Core-Systems-Software-Engineer",
+        "Core-Systems-Engineering",
+        "Systems-Engineer",
+        "Distributed-Systems-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "c++",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): c++, backend, platform",
+        "8+ years stated",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -1,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Armada",
+      "title": "Field CTO, AI Factory",
+      "url": "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 17:03:19 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6871/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> California, United States <br /><strong>URL:</strong> <a href=\"https://www.armada.ai\">https://www.armada.ai</a> </p> <div><p><strong>About the Company</strong></p> <div> <p><span>Armada is the&nbsp;hyperscaler&nbsp;for the edge, delivering modular AI infrastructure from first deployment to AI factory with speed,&nbsp;scale&nbsp;and sovereignty. Named&nbsp;one of Fast Company's Most Innovative Companies&nbsp;and&nbsp;to&nbsp;the CNBC Disruptor 50, Armada’s solutions are deployed in over 60 countries globally for organizations ranging from energy to defense.&nbsp;</span></p> <p>With nearly $500 million in funding to date, Armada is backed by leading investors including Founders&nbsp;Fund, Lux, BlackRock and Microsoft (M12), alongside strategic partnerships with Microsoft, Dell,&nbsp;Palantir, NVIDIA, SpaceX, and Skydio. We are building the infrastructure layer for sovereign and edge&nbsp;AI - rugged, deployable compute for customers that cannot rely on centralized cloud.</p> <p><span>Working at Armada means taking ownership, driving autonomy, and delivering impact. You’ll tackle challenges that haven’t been solved before and help build something transformative from the ground up. What you do here will not only define your career but help further Armada’s mission to bridge the digital divide for customers around the world.</span><span>&nbsp;</span></p> </div> <p>&nbsp;</p></div><p><span><strong>About the Role</strong></span></p> <p><span>The Field CTO, AI Factory is Armada's most senior technical voice in front of the largest players in the AI ecosystem. You are the trusted advisor who helps them design, justify and land multi-megawatt deployments of the latest xPU infrastructure on Armada's modular platform.</span><span>&nbsp;</span></p> <p><span>This is a customer-facing executive technologist role. You will spend your time in the room with CTOs, heads of infrastructure and chief architects; on stage at the industry's most important events; and alongside senior technical leaders within the AI partner ecosystem. You will also carry what you hear back into Armada as the voice of the customer, shaping the product roadmap.</span><span>&nbsp;</span></p> <ul> <li><strong><span>Team:</span></strong><span> Solutions Engineering</span></li> <li><strong><span>Reports to:</span></strong><span> SVP, Solutions Engineering</span></li> <li><strong><span>Location:</span></strong><span> United States Remote</span></li> <li><strong><span>Travel:</span></strong><span> Significant; customer sites, partner and industry events</span></li> </ul> <p><strong>Location</strong></p> <p><span>United States (Remote)</span></p> <p><strong><span>What you'll do</span></strong><span>&nbsp;</span></p> <ol> <li><strong><span> Engage the biggest players in the AI ecosystem</span></strong></li> </ol> <ul> <li><span>Own the senior technical relationship with Armada's most strategic customers, such as the hyperscalers, frontier model builders, neoclouds, sovereign AI programs and the largest enterprise AI adopters at the edge.</span></li> <li><span>Engage with CTOs, chief architects and heads of infrastructure and compute, earning a seat in their capacity and architecture planning well ahead of any procurement.</span></li> <li><span>Translate their constraints (time to power, time to first token, density, sovereignty, cost per token) into a clear point of view on where modular AI factories fit in their capacity strategy.</span></li> <li><span>Partner with Armada's sales and commercial leaders to help shape and close solutions architectures for multi-megawatt, multi-site agreements.</span></li> </ul> <ol> <li><strong><span> Lead complex solutioning on the latest GPU infrastructure, as a trusted advisor</span></strong></li> </ol> <ul> <li><span>Lead architecture for large-scale deployments of current and next-generation xPU platforms on Leviathan, covering rack-scale systems, high-density power, direct liquid cooling, and high-performance back-end and front-end networking.</span></li> <li><span>Guide customers through the hard trade-offs: density versus serviceability, power source and redundancy, cooling topology, network fabric design, interconnected tenancy models (dedicated and sovereign versus multi-tenant), and phasing from first module to 100+ MW campus.</span></li> <li><span>Stay ahead of the leading chip design roadmap and reference architectures, so customers hear what is coming from you before they hear it elsewhere.</span></li> <li><span>Stay engaged from design through delivery. Requirements shift constantly on deployments of this scale, and you remain the customer's technical point of trust until the site is live.</span></li> <li><span>Set the technical bar for Armada's Solutions Engineers on AI factory pursuits, and coach them on the most complex deals.</span></li> </ul> <ol> <li><strong><span> Build Armada's market presence and bring the customer's voice home</span></strong></li> </ol> <ul> <li><span>Represent Armada as a keynote speaker, panelist and briefing lead at the industry's flagship events, including events such as NVIDIA GTC, Dell Technologies World, Supercomputing, OCP Global Summit and Data Center World to name a few.&nbsp;</span></li> <li><span>Build deep working relationships with senior technical leaders across the partner ecosystem (exsmples: NVIDIA, Dell, Microsoft, power, cooling and networking, and integration partners) and drive joint reference architectures and co-authored points of view.</span></li> <li><span>Publish and present original thinking on AI infrastructure: modular versus or as augments to traditional builds, speed to capacity, stranded and alternative power, liquid cooling at scale, and sovereignty dynamics.</span></li> <li><span>Act as the voice of the customer inside Armada. Bring structured, evidence-based insight from the field to Product and Engineering, and directly influence the Leviathan and platform roadmap.</span></li> <li><span>Brief analysts, press and investors as an authoritative technical voice for the company.</span></li> </ul> <p><strong><span>Core competencies</span></strong><span>&nbsp;</span></p> <p><span>We are looking for someone who operates at the highest level in all five of these areas.</span><span>&nbsp;</span></p> <ul> <li><strong><span>Executive presence + making the complex simple.</span></strong><span> Commands a room of C-level technologists and a keynote stage equally well. Explains a gigawatt-class architecture to in five minutes, without notes and without jargon, and goes as deep as the engineers want in the next meeting.</span><span>&nbsp;</span></li> </ul> <ul> <li><strong><span>Technical fluency across the AI factory stack.</span></strong><span> Expert, current knowledge of data center design (power distribution, redundancy, density), xPU platforms and reference architectures, liquid cooling (direct-to-chip, CDUs, facility loops), and AI networking (InfiniBand, Ethernet fabrics, optics, interconnection, wireless connectivity). Credible with specialists in each domain.</span><span>&nbsp;</span></li> </ul> <ul> <li><strong><span>Demonstrated ability to influence and mentor.</span></strong><span> A track record of changing the direction of customer architectures, partner programs and internal product roadmaps without direct authority. Can point to specific decisions that went differently because they were in the room. Experience mentoring other solutions engineers.&nbsp;</span><span>&nbsp;</span></li> </ul> <ul> <li><strong><span>Partner ecosystem experience.</span></strong><span> Established senior relationships at NVIDIA, Dell and other silicon, OEM, cooling, power, and networking partners. Has built joint solutions, co-sold at the executive level, and knows how to move a partner organization.</span><span>&nbsp;</span></li> </ul> <ul> <li><strong><span>Tenure as a senior customer-facing technologist.</span></strong><span> A long, progressive career in roles such as Field CTO, Principal Architect, or senior Solutions Engineering, with repeated ownership of the technical win on the largest and most complex infrastructure deals.</span><span>&nbsp;</span></li> </ul> <p><strong><span>Required Qualifications</span></strong><span>&nbsp;</span></p> <ul> <li><span>10-15 years in senior customer-facing technical infrastructure roles.</span></li> <li><span>Direct, recent experience architecting large-scale xPU deployments, including liquid-cooled, high-density environments.</span></li> <li><span>Deep working knowledge of data center power, cooling, networking and interconnection at multi-megawatt scale.</span></li> <li><span>Experience selling to and advising hyperscalers, AI-native companies, neoclouds or sovereign programs at the executive level.</span></li> <li><span>A visible public profile: keynotes, panels, published writing or recognized standing in the AI infrastructure community.</span></li> <li><span>Proven record of feeding field insight into product decisions that shipped.</span></li> <li><span>Comfortable in a fast-moving, entrepreneurial environment where the playbook is still being written.</span></li> <li><span>Relevant certifications (for example NVIDIA) are a plus. Bachelor's degree or equivalent experience.</span></li> </ul> <p><span><strong>Compensation &amp; Benefits</strong></span></p> <p><span>For U.S. Based candidates: To ensure fairness and transparency, the <strong>On-Target Earnings (OTE)</strong>&nbsp;for this role for candidates in the U.S. are listed below, varying based on location experience, skills, and qualifications. &nbsp;In addition to base salary, this role will also be offered equity and subsidized benefits <em>(details available upon request)</em>.</span></p> <p><span><span>#LI-DA1</span></span></p> <p><span><span>#LI-REMOTE</span></span></p> <p>&nbsp;</p><div><div><div>Compensation</div><div><span>$310,000</span><span>—</span><span>$387,000 USD</span></div></div></div><div><p><strong>You're a Great Fit if You're</strong></p> <ul> <li>A go-getter with a growth mindset.&nbsp;You're intellectually curious, have strong business acumen, and actively seek opportunities to build relevant skills and knowledge&nbsp;</li> <li>A detail-oriented problem-solver.&nbsp;You can independently gather information, solve problems efficiently, and deliver results with a \"get-it-done\" attitude&nbsp;</li> <li>Thrive in a fast-paced environment.&nbsp;You're energized by an entrepreneurial spirit, capable of working quickly, and excited to contribute to a growing company</li> <li>A collaborative team player.&nbsp;You focus on business success and are motivated by team accomplishment vs personal agenda&nbsp;</li> <li>Highly organized and results-driven.&nbsp;Strong prioritization skills and a dedicated work ethic are essential for you&nbsp;</li> </ul> <p>&nbsp;</p> <p><strong>Equal Opportunity Statement</strong></p> <p>At Armada, we are committed to fostering a work environment where everyone is given equal opportunities to thrive. As an equal opportunity employer, we strictly prohibit discrimination or harassment based on race, color, gender, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other characteristic protected by law. This policy applies to all employment decisions, including hiring, promotions, and compensation. Our hiring is guided by qualifications, merit, and the business needs at the time.</p> <p>&nbsp;</p> <p><strong>Unsolicited Resumes and Candidates</strong></p> <p><span>Armada does not accept unsolicited resumes or candidate submissions from external agencies or recruiters. All candidates must apply directly through our careers page. Any resumes submitted by agencies without a prior signed agreement will be considered unsolicited and Armada will not be obligated to pay any fees.</span></p> <p>&nbsp;</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, remote",
+        "CTO-level title",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -6,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Dremio",
+      "title": "Staff Software Engineer - Query Planner & Reflections",
+      "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 06:01:14 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7536/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Portugal - Remote </p> <div class=\"content-intro\"><h2><strong>Be Part of Building the Future</strong></h2> <p>Dremio is the unified lakehouse platform for self-service analytics and AI, serving hundreds of global enterprises, including Maersk, Amazon, Regeneron, NetApp, and S&amp;P Global. Customers rely on Dremio for cloud, hybrid, and on-prem lakehouses to power their data mesh, data warehouse migration, data virtualization, and unified data access use cases. Based on open source technologies, including Apache Iceberg and Apache Arrow, Dremio provides an open lakehouse architecture enabling the fastest time to insight and platform flexibility at a fraction of the cost.&nbsp; Learn more at&nbsp;<a class=\"c-link\" href=\"http://www.dremio.com/\">www.dremio.com.</a></p></div><p><strong>About the role</strong></p> <p>Dremio's Query Planner &amp; Reflections (QPR) team owns the SQL planner and optimizer — built on Apache Calcite — and the reflections substitution engine that transparently rewrites queries to hit pre-computed materializations instead of raw source data. As a Staff Software Engineer, you'll set technical direction for this system: driving ambiguous, cross-team initiatives, raising the bar through design and code review, and helping other engineers.</p> <p><strong>What you'll be doing</strong></p> <ul> <li>Set architecture and technical direction for the Query Planner and Reflections team spanning next-generation features across OSS, Enterprise, and Cloud editions.</li> <li>Own design, implementation, and delivery of complex initiatives that cross team boundaries (Query Execution, Catalog, Datalake).</li> <li>Work deeply with Apache Calcite and Apache Iceberg, including driving contributions upstream where it benefits Dremio.</li> <li>Diagnose the hardest correctness and performance issues in query planning and reflection matching using query profiles, telemetry, and production data.</li> <li>Use AI-assisted development tools for code comprehension, debugging, test generation, documentation, and incident analysis, and apply engineering judgment to validate AI-generated code through review, testing, and benchmarking.</li> <li>Design architectures that run correctly across deployment models and public clouds.</li> <li>Participate in design and code reviews and set technical standards for the team.</li> <li>Partner with Product on multi-quarter roadmap decisions and with Support and field teams on the highest-impact customer issues.</li> </ul> <p><strong>What we're looking for</strong></p> <ul> <li>B.S./M.S/Equivalent in Computer Science or a related technical field or equivalent experience</li> <li>8-10+ years of experience developing production-level software.</li> <li>Fluency in Java/C++ is a plus.</li> <li>Deep understanding of query planning and optimization: cost-based optimizers, rule-based rewriting, ideally hands-on with Apache Calcite or a similar framework.</li> <li>Strong database fundamentals: SQL, performance, schema design.</li> <li>Track record of driving system-level architecture decisions and leading complex, cross-team initiatives.</li> <li>Setting technical direction for the team or major component.</li> <li>Ability to evaluate tradeoffs and make sound decisions when working with unfamiliar or AI-assisted implementations.</li> <li>Ability to navigate ambiguous, cross-org problems independently; strong communication skills.</li> <li>Understanding of distributed file systems such as S3, ADLS, or HDFS; AWS, Azure, or GCP experience is a plus.</li> </ul> <p><strong>Bonus points if you have</strong></p> <ul> <li>Experience with distributed query engines.</li> <li>Hands-on experience in query processing or optimization, materialized view matching, distributed systems, concurrency control, code generation, Apache Arrow, caching, or disk spilling.</li> <li>Contributions to Apache Calcite, Apache Iceberg, or similar open-source planner projects.</li> </ul><div class=\"content-conclusion\"><h3><strong>What we value&nbsp;</strong></h3> <p><span>At Dremio, we hold ourselves to high standards when it comes to People, Thinking, and Action. Our Gnarlies (that's what we call our employees) communicate with clarity, drive accountability, and are respectful towards each other. We confront brutal facts and focus on results while operating with a sense of urgency and building a \"flywheel\". People who like to jump in and drive momentum will thrive in our #GnarlyLife.</span></p> <p><em><span>Dremio is an equal opportunity employer supporting workforce diversity. We do not discriminate on the basis of race, religion, color, national origin, gender identity, sexual orientation, age, marital status, protected veteran status, disability status, or any other unlawful factor.</span></em></p> <p><em><span>Dremio is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request accommodation due to a disability, please inform your recruiter.</span></em></p> <p><em><span>Dremio has policies in place to protect the personal information that employees and applicants disclose to us. Please click </span></em><a href=\"https://docs.google.com/document/d/1CB96QFmOX-bFy48YFOe2GO5lmdawOpKKBj8DpTgsuNg/edit?usp=sharing\"><em><span>here</span></em></a><em><span> to review the privacy notice.&nbsp;</span></em></p> <h3><strong>Important Security Notice for Candidates</strong></h3> <p><span>At Dremio, we uphold trust and transparency as paramount values in all our interactions with customers, partners, employees, and the general public. We have been targeted by individuals creating fake domains similar to ours to scam prospects and candidates. Please note that all official communications from us will be from an @dremio.com domain. If you suspect you've been targeted by a scam, it's imperative to report the incident to your local law enforcement agencies. For more information about this type of scam, please refer to Dremio's official statement&nbsp;<a href=\"https://www.dremio.com/blog/stay-alert-for-fraudulent-recruitment-attempts-that-falsely-claim-association-with-dremio/\">here</a>.</span></p> <p><em>Dremio is not responsible for any fees related to unsolicited resumes and will not pay fees to any third-party agency or company that does not have a signed agreement with the Company.</em></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-query-planner-reflections?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "aws",
+          "s3",
+          "c++",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Staff-level title",
+        "8+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/quant-ais/jobs/sr-c-embedded-developer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Quant AIs",
+      "title": "Sr. C/Embedded Developer",
+      "url": "https://himalayas.app/companies/quant-ais/jobs/sr-c-embedded-developer?utm_source=api",
+      "posted": "2026-12-13T17:33:14.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Embedded-Systems",
+        "Embedded-Software-Engineer",
+        "C++-Developer",
+        "Software-Development",
+        "Systems-Programming",
+        "Embedded-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "linux",
+          "c++",
+          "platform",
+          "real-time",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): linux, c++, platform",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,9 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **How Basil grew to Rs 80 Cr revenue building a kids’ brand** — C | Sun, 13 Dec 2026 | YourStory: https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand | why: funding: series a
+- [ ] **Indian Unicorn Tracker: Funding, Investors, Revenue And More** — D | Sat, 12 Dec 2026 | Inc42: https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/ | why: funding: raised
+
 - [ ] **From Navi To Raphe mPhibr — Indian Startups** — C | Sat, 12 Dec 2026 | Inc42: https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/ | why: funding: raised
 
 - [ ] **Wealthtech Startup ZFunds** — B | Fri, 11 Dec 2026 | Inc42: https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/ | why: sector: ai; funding: raises

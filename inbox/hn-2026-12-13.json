@@ -1,0 +1,33 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-13",
+  "hits": [
+    {
+      "id": "50865310",
+      "author": "nirajkhumkar24",
+      "created": "2026-12-12T13:11:27Z",
+      "url": "https://news.ycombinator.com/item?id=50865310",
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "python",
+          "javascript",
+          "cloudflare",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "firstLine": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willi",
+      "text": "Location: Pune, India (UTC+5:30) Remote: Yes — seeking a paid frontend or full-stack engineering internship with a team that can hire remotely from India. Willing to relocate: Seeking remote work for this internship. Technologies: React, Next.js, TypeScript, JavaScript, Python, Flask, SQL, Cloudflare Workers, Cloudflare D1, REST APIs Résumé/CV: Available by email. GitHub: https://github.com/nemesis0007 Email: niraj.khumkar24@vit.edu I&#x27;m a B.Tech. student in Artificial Intelligence and Data Science at VIT Pune, graduating in 2028. I built and deployed PhysioTwin, a Next.js rehabilitation app with on-device pose tracking for 26 exercise protocols, and Worldling, a voice-first language learning app with 12 destinations across 10+ languages. I&#x27;m interested in building and shipping frontend features, API integrations, and AI-enabled tools on a small engineering team. PhysioTwin: https://github.com/nemesis0007/physio-pose Worldling demo: https://worldling.vercel.app Worldling code: https://github.com/nemesis0007/worldling"
+    }
+  ]
+}

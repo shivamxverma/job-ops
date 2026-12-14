@@ -11,6 +11,15 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Constl** — B | Mon, 14 Dec 2026 | Inc42: https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/ | why: sector: ai; funding: raises; also: YourStory
+- [ ] **Deeptech startup Sciverse** — B | Mon, 14 Dec 2026 | YourStory: https://yourstory.com/2026/12/deeptech-startup-sciverse-bags-two-patents-microscopy-blood-diagnostics | why: sector: deeptech; funding: bags
+- [ ] **Toy Maker Skillmatics** — C | Mon, 14 Dec 2026 | Inc42: https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/ | why: funding: raises
+- [ ] **Exclusive: Former Swiggy Executives Raise $2.2 Mn For Fitness Startup FreeFly** — C | Mon, 14 Dec 2026 | Inc42: https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/ | why: stage: early-stage; funding: raised; 📍 bengaluru
+- [ ] **SpiceJet appoints new auditors amid fundraising push, fresh regulatory scrutiny** — C | Mon, 14 Dec 2026 | YourStory: https://yourstory.com/2026/12/spicejet-appoints-new-statutory-auditors-amid-rs-5500-cr-fundraising-push | why: funding: raising
+- [ ] **Toys and games brand Skillmatics** — C | Mon, 14 Dec 2026 | YourStory: https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest | why: funding: raises
+- [ ] **Nabhdrishti Aerospace** — D | Mon, 14 Dec 2026 | Inc42: https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/ | why: sector: deeptech; funding: raises; 📍 bengaluru; also: YourStory
+- [ ] **Hyderabad-based Trefoil Packaging** — D | Mon, 14 Dec 2026 | YourStory: https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore | why: funding: raises
+
 - [ ] **How Basil grew to Rs 80 Cr revenue building a kids’ brand** — C | Sun, 13 Dec 2026 | YourStory: https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand | why: funding: series a
 - [ ] **Indian Unicorn Tracker: Funding, Investors, Revenue And More** — D | Sat, 12 Dec 2026 | Inc42: https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/ | why: funding: raised
 

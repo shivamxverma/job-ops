@@ -215,6 +215,7 @@
   "50858341": 496,
   "50862074": 495,
   "50865310": 500,
+  "50889573": 506,
   "fu:Interview Resources:2026-10-13": 11,
   "fu:CyberAtlas:2026-10-13": 12,
   "fu:OpenAlex:2026-10-06": 13,
@@ -522,5 +523,6 @@
   "boards:him:https://himalayas.app/companies/customertimes/jobs/jr-235713-node-js-developer-middle": 502,
   "boards:him:https://himalayas.app/companies/webengage/jobs/data-engineer": 503,
   "boards:him:https://himalayas.app/companies/infracloud/jobs/spark-developer": 504,
-  "boards:him:https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer": 505
+  "boards:him:https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer": 505,
+  "boards:him:https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer": 507
 }

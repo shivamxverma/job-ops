@@ -1,0 +1,88 @@
+{
+  "pulled": "2026-12-14",
+  "scanned": 865,
+  "survived": 67,
+  "hits": [
+    {
+      "id": "ashby:plane:4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+      "grade": "C",
+      "score": 48,
+      "source": "ashby (seed list)",
+      "company": "Plane",
+      "domain": "plane.so",
+      "title": "Senior Software Engineer, Frontend (React)",
+      "url": "https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3",
+      "posted": "2026-12-14T12:50:49.877+00:00",
+      "location": "Hyderabad, India",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "typescript",
+          "postgres",
+          "redis",
+          "websocket",
+          "playwright"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "backend",
+          "platform",
+          "real-time",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, typescript, postgres, redis",
+        "story fit: Hireflow/klimb.io AI metering (playwright)",
+        "senior-titled",
+        "4+ years stated (stretch)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "greenhouse:razorpaysoftwareprivatelimited:4762060005",
+      "grade": "F",
+      "score": 23,
+      "source": "greenhouse (YC Winter 2015)",
+      "company": "Razorpay",
+      "domain": "razorpay.com",
+      "title": "Lead Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+      "posted": "2026-12-14T02:25:25-05:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "automation",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

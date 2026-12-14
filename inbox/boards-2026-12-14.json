@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-14",
-  "scanned": 351,
-  "survived": 188,
+  "scanned": 702,
+  "survived": 374,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer",
@@ -671,6 +671,45 @@
         "5+ years stated",
         "reachable: restrictions include India",
         "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Proofpoint",
+      "title": "Backend Golang Developer",
+      "url": "https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer?utm_source=api",
+      "posted": "2026-12-14T01:29:19.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineering",
+        "Golang-Development",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Go-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems"
+        ],
+        "weak": [
+          "backend",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "reachable: restrictions include India",
         "posted 0d ago"
       ]
     }

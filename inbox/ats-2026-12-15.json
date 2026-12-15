@@ -1,0 +1,46 @@
+{
+  "pulled": "2026-12-15",
+  "scanned": 831,
+  "survived": 65,
+  "hits": [
+    {
+      "id": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
+      "grade": "F",
+      "score": 23,
+      "source": "greenhouse (YC Winter 2015)",
+      "company": "Razorpay",
+      "domain": "razorpay.com",
+      "title": "Lead Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+      "posted": "2026-12-15T08:37:39-05:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "automation",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

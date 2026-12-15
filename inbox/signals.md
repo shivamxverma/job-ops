@@ -11,6 +11,16 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **ASTRM Intelligence Labs** — B | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech | why: sector: ai, software; funding: bags
+- [ ] **InsurTech platform Probus** — B | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital | why: sector: platform; funding: raises
+- [ ] **Small issues, big debuts: Startup IPOs of 2026** — C | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/11/india-startup-ipos-2026 | why: funding: raised
+- [ ] **Y Combinator backed Kara** — C | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding | why: stage: early-stage; funding: raises
+- [ ] **Country Delight** — D | Tue, 15 Dec 2026 | Inc42: https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/ | why: funding: raised; also: YourStory
+- [ ] **Defence Tech Startup ASTRM** — D | Tue, 15 Dec 2026 | Inc42: https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/ | why: sector: ai, platform; funding: raises; 📍 bengaluru
+- [ ] **Home Appliances Brand SOLARA** — D | Tue, 15 Dec 2026 | Inc42: https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/ | why: funding: raised
+- [ ] **Creme Castle** — D | Tue, 15 Dec 2026 | Inc42: https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/ | why: funding: raised
+- [ ] **Kitchen appliances brand Solara** — D | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital | why: funding: raises
+
 - [ ] **Constl** — B | Mon, 14 Dec 2026 | Inc42: https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/ | why: sector: ai; funding: raises; also: YourStory
 - [ ] **Deeptech startup Sciverse** — B | Mon, 14 Dec 2026 | YourStory: https://yourstory.com/2026/12/deeptech-startup-sciverse-bags-two-patents-microscopy-blood-diagnostics | why: sector: deeptech; funding: bags
 - [ ] **Toy Maker Skillmatics** — C | Mon, 14 Dec 2026 | Inc42: https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/ | why: funding: raises

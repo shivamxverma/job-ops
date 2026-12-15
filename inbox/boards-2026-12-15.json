@@ -1,0 +1,309 @@
+{
+  "pulled": "2026-12-15",
+  "scanned": 349,
+  "survived": 189,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Outsourced Pro Global",
+      "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+      "url": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api",
+      "posted": "2026-12-15T03:31:06.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Web-Developer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "postgresql",
+          "docker",
+          "llm"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "prisma",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, postgresql, docker",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Synthlane Technologies Private Limited",
+      "title": "AI Engineer",
+      "url": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer?utm_source=api",
+      "posted": "2026-12-14T20:21:19.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "LLM-Engineer",
+        "AI-Platform-Engineer",
+        "AI-Agent-Systems-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/csg/jobs/software-development-engineer-i-2",
+      "grade": "C",
+      "score": 51,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "CSG",
+      "title": "Software Development Engineer I-2",
+      "url": "https://himalayas.app/companies/csg/jobs/software-development-engineer-i-2?utm_source=api",
+      "posted": "2026-12-15T02:28:25.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Mainframe-Software-Engineer",
+        "Mainframe-Engineer",
+        "DevOps-Engineer",
+        "CI-CD-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "javascript",
+          "ci/cd",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, javascript, ci/cd",
+        "junior/new-grad seat",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138911",
+      "grade": "D",
+      "score": 35,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Ensono",
+      "title": "AI Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+      "posted": "2026-12-14T00:20:08+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/senior-infrastructure-engineer-platform-and-scale",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Benchmark Construction Technology Corp",
+      "title": "Senior Infrastructure Engineer - Platform and Scale",
+      "url": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/senior-infrastructure-engineer-platform-and-scale?utm_source=api",
+      "posted": "2026-12-14T15:42:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Infrastructure-Engineer",
+        "Platform-Engineer",
+        "Site-Reliability-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "infrastructure engineer",
+          "postgres",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "linux",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: infrastructure engineer, postgres, docker, kubernetes",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Armada",
+      "title": "AI Factory Customer Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 17:03:21 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6871/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Australia <br /><strong>URL:</strong> <a href=\"https://www.armada.ai\">https://www.armada.ai</a> </p> <div><p><strong>About the Company</strong></p> <div> <p><span>Armada is the&nbsp;hyperscaler&nbsp;for the edge, delivering modular AI infrastructure from first deployment to AI factory with speed,&nbsp;scale&nbsp;and sovereignty. Named&nbsp;one of Fast Company's Most Innovative Companies&nbsp;and&nbsp;to&nbsp;the CNBC Disruptor 50, Armada’s solutions are deployed in over 60 countries globally for organizations ranging from energy to defense.&nbsp;</span></p> <p>With nearly $500 million in funding to date, Armada is backed by leading investors including Founders&nbsp;Fund, Lux, BlackRock and Microsoft (M12), alongside strategic partnerships with Microsoft, Dell,&nbsp;Palantir, NVIDIA, SpaceX, and Skydio. We are building the infrastructure layer for sovereign and edge&nbsp;AI - rugged, deployable compute for customers that cannot rely on centralized cloud.</p> <p><span>Working at Armada means taking ownership, driving autonomy, and delivering impact. You’ll tackle challenges that haven’t been solved before and help build something transformative from the ground up. What you do here will not only define your career but help further Armada’s mission to bridge the digital divide for customers around the world.</span><span>&nbsp;</span></p> </div> <p>&nbsp;</p></div><p><strong><span>About the Role</span></strong> <span>&nbsp;</span></p> <p><span>The AI Factory Customer Engineer plays a pivotal role in bridging the gap between customer modular AI-ready data center requirements and Armada's Product and Engineering teams. This role requires deep technical credibility, hands-on infrastructure experience, and strong interpersonal skills to translate complex AI infrastructure and data center architectures into clear, practical solutions for customers looking to deploy sovereign AI infrastructure at speed. </span><span>&nbsp;</span></p> <p><span>This role goes beyond traditional pre-sales. The Customer Engineer acts as the technical interface between high-profile customers and Armada Engineering, ensuring customer requirements, constraints, and feedback are accurately represented and incorporated into solution design and future platform evolution. </span><span>&nbsp;</span></p> <p><span>Armada's AI Factory serves a broad and growing set of customers across enterprise, industrial, and infrastructure-heavy verticals. A meaningful and growing subset of strategic targets includes AI-focused datacenter co-location providers and Neocloud operators which represent a primary segment where Armada's high-density, liquid-cooled modular solutions are a compelling fit for capacity expansion and rapid deployment. Additionally, renewable energy operators who own or control significant land, power, and stranded energy assets are increasingly positioned to host or operate AI compute infrastructure at scale. </span><span>&nbsp;</span></p> <p><span>The ideal candidate brings an engineering and customer-first mindset, strong data center and AI-ready infrastructure expertise, particularly around AI, HPC, liquid-cooling, modular data center solutions, Nvidia reference architectures, along with the energy, curiosity, and positivity required to operate in a fast-moving, hyper-growth environment. This role is instrumental in driving adoption, trust, and long-term success for Armada's AI Factory modular solutions. </span><span>&nbsp;</span></p> <p>&nbsp;</p> <p><strong>Location</strong></p> <p><span>Australia (Remote)</span></p> <p>&nbsp;</p> <p><strong><span>What You'll Do — Key Responsibilities</span></strong><span>&nbsp;</span><span>&nbsp;</span></p> <p><strong><span>Core Technical Customer Engagement</span></strong><span>&nbsp;</span><span>&nbsp;</span></p> <ul> <li><span>Act as the primary technical interface between customers and Armada's Product and Engineering teams, translating real-world requirements into actionable technical inputs.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Provide expert technical guidance to Armada's AI Factory customers, including Modular Data Center (MDC)solutions, high-density and liquid-cooled designs, and GPU-based reference architectures created with partners such as NVIDIA.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Understand customer workloads and objectives deeply and advise on solution details including rack-level design, systems architectures, cooling and power draw advisory, and deployment strategy tradeoffs.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Lead technical demonstrations and workshops, tailoring content to customer constraints and operational realities.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Cultivate trusted-advisor relationships with customer engineering, infrastructure, IT, OT, and security stakeholders and teams</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Engage with solution partners and supply chain, including MEP, OEM, xPU vendors, in service to end-to-end customer solutions</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Enable field and sales teams by simplifying complex technical concepts into clear, customer-relevant narratives</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Support RFI/P and ongoing customer-facing technical documentation required to support lighthouse customer requirements</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Bring a high-ownership, self-starting mindset with the energy and curiosity to fill gaps, solve problems, and drive outcomes end-to-end.&nbsp;</span><span>&nbsp;</span></li> </ul> <p><span>&nbsp;</span><strong><span>AI Datacenter Co-Lo &amp;&nbsp;Neocloud&nbsp;Engagement</span></strong><span>&nbsp;</span><span>&nbsp;</span></p> <ul> <li><span>Engage AI-focused datacenter co-location operators and Neocloud providers as a critical customer segment, positioning Armada's AI Factory as a solution for rapid capacity expansion, modular overflow deployments, and high-density liquid-cooled compute environments.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Develop sufficient familiarity with co-lo and Neocloud operational models — GPU cluster economics, high-density power and cooling requirements, multi-tenant compute, and deployment velocity expectations — to hold credible technical conversations and scope solutions appropriately.</span></li> </ul> <ul> <li><span>Collaborate with Sales to identify where AI Factory's modular, rapidly deployable infrastructure is most differentiated against co-lo and Neocloud alternatives, and tailor technical positioning accordingly.</span><span>&nbsp;</span></li> </ul> <p><span>&nbsp;</span><strong><span>Renewable Energy &amp; Land-and-Power Operator Engagement</span></strong><span>&nbsp;</span><span>&nbsp;</span></p> <ul> <li><span>Engage renewable energy operators, independent power producers, and upstream oil and gas companies (e.g., Chord Energy, Devon Energy, and similar) as a strategic and growing customer segment for Armada's AI Factory — helping them understand how their existing power generation capacity, land assets, and fiber infrastructure make them natural hosts for modular AI compute deployments.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Articulate the value proposition of Armada's MDC platform to energy sector operators: rapid deployment timelines, self-contained power and cooling architecture, scalable capacity, and the ability to monetize stranded or excess power assets through AI compute hosting.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Develop familiarity with the operational model of energy companies: power generation economics, land and lease structures, regulatory constraints, and the OT/IT boundary — and translate these into informed AI Factory deployment conversations.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Navigate both the OT and IT stakeholder landscape within energy companies, building credibility with infrastructure, operations, and executive teams alike.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Identify and communicate the specific deployment considerations relevant to energy sector environments: remote or off-grid locations, variable power availability, environmental and permitting requirements, and physical security constraints.&nbsp;</span><span>&nbsp;</span></li> </ul> <p><span>&nbsp;</span> <strong><span>Cross-Functional Collaboration &amp; Field Strategy</span></strong><span>&nbsp;</span><span>&nbsp;</span></p> <ul> <li><span>Collaborate cross-functionally with Sales, Product, and Engineering to support customer engagements, technical scoping, and solution design across all target verticals.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Stay current on industry trends related to AI infrastructure, energy sector AI adoption, data center design, liquid cooling, and modular systems — and share insights internally to shape future product strategy.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Attend industry events and conferences, representing Armada with customers, partners, and industry insiders</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Bring positive energy, curiosity, and a collaborative mindset to every engagement — this role values technical excellence and having fun while building something meaningful.&nbsp;</span><span>&nbsp;</span></li> </ul> <p><strong><span>Required Qualifications</span></strong><span>&nbsp;</span><span>&nbsp;</span></p> <ul> <li><span>Bachelor's degree in Engineering, Computer Science, or a related field (or equivalent hands-on engineering experience). Advanced engineering degrees are a plus.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>10-15+ years of relevant experience in data center engineering, infrastructure engineering, pre-sales, sales engineering, or solution architecture roles.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Strong understanding of compute, networking, and storage fundamentals, including AI and GPU-based systems </span><span>&nbsp;</span></li> </ul> <ul> <li><span>Hands-on experience with mechanical, electrical, thermal, advanced cooling and networking components of data center solutionsFamiliarity with modular data centers (MDCs) landscape</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Engineering mindset with curiosity about what lives inside the rack, including openness to evolving beyond current AI and HPE reference designs (e.g., B300 / GB300) as architectures evolve.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Familiarity with foundational cloud platforms, containerization, virtualization, and modern enterprise infrastructure.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Ability to navigate and build credibility with technical infrastructure buying personas at all levels </span><span>&nbsp;</span></li> </ul> <ul> <li><span>Strong troubleshooting skills and comfort operating in complex, live customer environments.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Excellent communication skills, with the ability to engage both highly technical engineers and non-technical stakeholders.</span><span>&nbsp;</span></li> </ul> <ul> <li><span>Willingness to travel as required.&nbsp;</span><span>&nbsp;</span></li> </ul> <p><span><span>#LI-DA1</span></span></p> <p><span><span>#LI-REMOTE</span></span></p> <p>&nbsp;</p><div><div><div>Compensation</div><div><span>$213,000</span><span>—</span><span>$266,000 AUD</span></div></div></div><div><p><strong>You're a Great Fit if You're</strong></p> <ul> <li>A go-getter with a growth mindset.&nbsp;You're intellectually curious, have strong business acumen, and actively seek opportunities to build relevant skills and knowledge&nbsp;</li> <li>A detail-oriented problem-solver.&nbsp;You can independently gather information, solve problems efficiently, and deliver results with a \"get-it-done\" attitude&nbsp;</li> <li>Thrive in a fast-paced environment.&nbsp;You're energized by an entrepreneurial spirit, capable of working quickly, and excited to contribute to a growing company</li> <li>A collaborative team player.&nbsp;You focus on business success and are motivated by team accomplishment vs personal agenda&nbsp;</li> <li>Highly organized and results-driven.&nbsp;Strong prioritization skills and a dedicated work ethic are essential for you&nbsp;</li> </ul> <p>&nbsp;</p> <p><strong>Equal Opportunity Statement</strong></p> <p>At Armada, we are committed to fostering a work environment where everyone is given equal opportunities to thrive. As an equal opportunity employer, we strictly prohibit discrimination or harassment based on race, color, gender, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other characteristic protected by law. This policy applies to all employment decisions, including hiring, promotions, and compensation. Our hiring is guided by qualifications, merit, and the business needs at the time.</p> <p>&nbsp;</p> <p><strong>Unsolicited Resumes and Candidates</strong></p> <p><span>Armada does not accept unsolicited resumes or candidate submissions from external agencies or recruiters. All candidates must apply directly through our careers page. Any resumes submitted by agencies without a prior signed agreement will be considered unsolicited and Armada will not be obligated to pay any fees.</span></p> <p>&nbsp;</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/armada-ai-factory-customer-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, remote",
+        "non-eng title: Customer Engineer",
+        "non-engineering seat",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 22,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Go1 Australia",
+      "title": "Finance Systems Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 17:03:28 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6874/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Australia <br /><strong>URL:</strong> <a href=\"https://www.go1.com\">https://www.go1.com</a> </p> <div><p><strong>Why Go1 exists:</strong></p> <p>Work keeps changing. Skills evolve, compliance requirements increase, and people need to continually learn and adapt. Go1 builds technology around how people learn and work. We bring together technology innovation, trusted content and intelligence to help organizations develop their people and support workforce progress.&nbsp;</p> <p><strong>Why join Go1?</strong></p> <ul> <li><strong>Build what comes next.</strong> Go1 is evolving from a trusted learning foundation into a broader workforce enablement portfolio, including Morgan by Go1. There is still plenty to shape, build and improve.</li> <li><strong>Have real ownership.</strong> We’re founder-led, start-up minded and deliberately low on layers. You’ll have scope to influence decisions, solve problems beyond a narrow job description and be accountable for outcomes.</li> <li><strong>Work AI-native.</strong> AI is becoming part of how we work across Go1. We expect people to experiment, build smarter workflows and use technology to improve the quality and speed of their work, while applying strong judgement.</li> <li><strong>Grow through the work.</strong> Growth isn’t limited to promotion. It comes through harder problems, broader scope, new capabilities, cross-functional exposure and increasing the impact you can have.</li> <li><strong>Work globally, with flexibility and trust.</strong> We’re remote-first across APAC, EMEA and North America. You’ll have autonomy and flexibility, alongside the responsibility to communicate clearly, build relationships proactively and stay connected across time zones.</li> </ul></div><p>&nbsp;</p> <p><span>We’re looking for a Finance Systems Engineer who is obsessed with end-to-end operational outcomes across systems. You’ll improve the reliability and efficiency of Go1’s finance operations, starting with quote-to-cash, working with Finance, RevOps and technical partners. Strong finance-domain expertise comes first, supported by practical familiarity with data, APIs and AI tools. Experience applying AI to finance workflows is a bonus.</span><span>&nbsp;</span></p> <p><strong><span><span>What </span><span>you’ll</span><span> do</span></span></strong><span>&nbsp;</span></p> <ul> <li><span><span>Own defined improvements to NetSuite </span><span>order-to-cash workflows</span><span>, from customer and sales-order data through invoicing, payments, credits, refunds, </span><span>reconciliation</span><span> and close support.</span></span></li> <li><span>Configure and troubleshoot NetSuite workflows, transaction forms, saved&nbsp;</span><span>searches</span><span> and invoice templates. Work with technical partners on changes that require deeper scripting or integration </span><span>expertise</span><span>.</span></li> <li><span>Follow data between systems, investigate mapping and integration errors, and help improve APIs,&nbsp;</span><span>webhooks</span><span> and automated workflows. Check that records </span><span>remain</span><span> complete, </span><span>accurate</span><span>,</span><span> and reconciled.</span></li> <li><span>Investigate financial-system incidents and data-quality issues.&nbsp;</span><span>Identify</span><span> root causes, coordinate fixes</span><span>,</span><span> and reduce recurring manual work.</span></li> <li><span>Work&nbsp;</span><span>with </span><span>&nbsp;Accounting</span><span>,</span><span> Tax and </span><span>RevOps</span><span> to turn operational needs into clear requirements. Escalate accounting and tax-policy decisions to the accountable owner.</span></li> <li><span>Test changes in the&nbsp;</span><span>appropriate environment</span><span>, coordinate user </span><span>acceptance</span><span> and release readiness, and </span><span>maintain</span><span> clear documentation and support guidance. Preserve approvals, exception handling</span><span>,</span><span> and financial controls.</span></li> <li><span>Use AI tools where they help with analysis, documentation, troubleshooting</span><span>,</span><span> or test preparation. Check their outputs, protect financial </span><span>data</span><span> and </span><span>retain</span><span> human review before using results in a financial workflow.</span><span>&nbsp;</span></li> </ul> <p><strong><span><span>What </span><span>you’ll</span><span> bring</span></span></strong><span>&nbsp;</span></p> <p><span>Four or more years of experience in finance systems, ideally in B2B. We’ll assess your experience in this order:</span><span>&nbsp;</span></p> <p><strong><span><span>1</span><span>.</span><span> Finance</span><span>-domain </span><span>expertise</span></span></strong><br><span><span>Hands</span><span>-on NetSuite experience and a strong understanding of operational finance </span><span>and order-to-cash.</span><span> You </span><span>understand invoices, payments, refunds, reconciliation, revenue </span><span>dates,</span><span> and multi-currency considerations, and can explain the downstream impact of a system chang</span><span>. </span><span>Y</span><span>ou</span><span> can </span><span>de</span><span>monstrate</span><span> o</span><span>wnership of a finance workflow or system improvement, investigate discrepancies </span><span>methodically,</span><span> and </span><span>re</span><span>cognise</span><span> w</span><span>hen Finance or Tax approval is needed. Clear communication and careful testing are essential.</span><span> Familiarity with record to report is nice to have.</span></span><span>&nbsp;</span></p> <p><strong><span><span>2&nbsp; </span><span>Data</span><span> and</span><span> API </span><span>fundamentals</span></span></strong>&nbsp;<br><span><span>You</span><span> understand records, identifiers, field mappings and how data moves between systems. You can inspect an API request or response, follow an integration </span><span>error</span><span> and work with technical partners to diagnose the issue.</span> <span>Practical familiarity with APIs, </span><span>webhooks</span><span> or workflow automation is expected. You do not need to be an integration architect or an expert across every tool in our environment.</span></span><span>&nbsp;</span></p> <p><strong><span><span>3</span><span>.</span><span> Practical</span><span> AI </span><span>familiarity</span></span></strong><br><span><span>You</span><span> have some experience using AI tools for everyday work, such as analysis, documentation, </span><span>troubleshooting</span><span> or test preparation. You can check the output, </span><span>recognise</span> <span>limitations</span><span> and explain when human review is </span><span>We</span><span> value curiosity and a willingness to develop this capability. Advanced AI engineering, machine-learning </span><span>expertise</span><span> and production agent-building experience are not prerequisites.</span></span><span>&nbsp;</span></p> <p><strong><span>The Technology environment </span></strong>&nbsp;<br><span>Hands-on NetSuite experience is required. Experience with the other platforms listed below is helpful, but not essential.</span><span>&nbsp;</span></p> <ul> <li><span>NetSuite: OneWorld, ARM, </span><span>SuiteScript, SuiteFlow, SuiteAnalytics, SQL, SuiteQL, </span><span>consolidated reporting,&nbsp;reconciliation and reporting</span></li> <li>Experience in a subscription based B2B or multi-entity environment, or with more advanced integrations and AI-assisted workflows preferable</li> <li>Salesforce, Stripe and Upflow across customer and order data, billing, payments and collections.</li> <li>Tipalti, Expensify and Brex across supplier payments, expenses and spend management.</li> <li>Vertex and Pagero for indirect-tax and e-invoicing workflows.</li> <li>Workato, APIs and webhooks to connect systems, investigate data flows and improve automation.</li> <li>NetSuite reporting tools, SQL and emerging AI capabilities to support analysis, troubleshooting and controlled improvement</li> <li>Enterprise access to Chatgpt and Codex<span>&nbsp;</span></li> </ul> <p><strong><span>What this role is not</span></strong><span>&nbsp;</span></p> <ul> <li><span>A NetSuite administrator role limited to access management and routine configuration.</span></li> <li>A transactional accounting, invoice-processing or reporting-only role.</li> <li>A project manager coordinating technical work without hands-on involvement.</li> <li>A role limited to maintaining existing workflows without addressing underlying problems<br><span><br>#LI-REMOTE #LI-AD1</span><span>&nbsp;</span></li> </ul> <p>&nbsp;</p><div><p><strong>Benefits:</strong></p> <p>At Go1, our employee benefits go far beyond a pay cheque, ensuring our team feels supported, valued, and empowered to bring their best selves to work each day at each stage of life.</p> <ul> <li>In addition to your base salary: Annual bonus or commission plan.</li> <li><span>Employee Stock Option Plan: Opportunity to share directly in our success through stock options.</span></li> <li>Public Holiday Swap: Swap a public holiday for another preferred day.&nbsp;</li> <li>Flexible Working: We are a fully remote organisation with team events and travel throughout the year.&nbsp;</li> <li>Wellbeing &amp; Learning Days: An additional five days of paid leave per year.&nbsp;</li> <li>Learning Budget: $500 USD per financial year, plus access to additional Career Growth Budget.</li> <li>WFH/Transport Budget: Monthly allowance for internet/phone expenses or public transport.</li> <li>Home Office Setup Budget: One-off allowance for desk, chair and/or monitor.</li> <li>Parental Leave: Minimum of 18 weeks paid parental leave for primary carers + 6 weeks paid parental leave for secondary carers.&nbsp;</li> <li>Wellbeing Support: Access to counselling and wellbeing initiatives&nbsp;</li> </ul> <p><strong>Check out&nbsp;Life at Go1: <a href=\"https://www.linkedin.com/company/go1/life/c821246a-00a5-4484-bb3b-f5fe898e8851/?viewAsMember=true\">LET'S GO!</a></strong></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "remote incl. India/Asia"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, automation",
+        "4+ years stated (stretch)",
+        "reachable: remote incl. India/Asia"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -31,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Mozilla",
+      "title": "Staff Software Engineer, OS Integration",
+      "url": "https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 19 Nov 2026 17:03:26 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6873/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Netherlands <br /><strong>URL:</strong> <a href=\"http://www.mozilla.org\">http://www.mozilla.org</a> </p> <div> <div> <p><strong>Why Mozilla?</strong></p> <p><span>Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.&nbsp;</span></p> <p><span>The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute </span><strong>open-source</strong><span> software that enables people to enjoy the internet on their terms.&nbsp;</span></p> <p><strong>About the OS Integration team:</strong></p> <p><span>The OS Integration team ensures Firefox works well with the host operating system and environment. We’re a distributed team with expertise in Windows, macOS, and Linux-based operating systems. Our responsibilities include developing fixes and improvements for Firefox related to Windows, macOS, and Linux environments. This might include integration with a new OS feature or fixing an OS-specific user interface bug. Other responsibilities include native crash reporting, OS abstraction layers, sandboxing, hardening, installer, updater, device APIs, and enterprise DLP support.&nbsp;</span></p> <p><strong>About the role:</strong></p> <p><span>As a member of the OS Integration team, you’ll develop fixes, improvements, and new features for Firefox. The role will lean on your Windows expertise, but projects may have a cross-platform component. This role will include development of features for Firefox in enterprise environments especially implementation of Data Loss Prevention (DLP) features. As a Staff Software Engineer, you’re a clear communicator and expert in your domain, ready to work on multi-month projects. You’ll contribute to the team through code review, mentoring, and discussion.</span></p> <p><strong>What you’ll do:&nbsp;</strong></p> <ul> <li><span>Improve the quality of Firefox and other Mozilla products by debugging and fixing software defects, improving the browsing experience for hundreds of millions of users.</span></li> <li><span>Lead projects that improve the stability, security, and performance of Firefox.</span></li> <li><span>Collaborate with experienced software engineers.</span></li> <li><span>Perform code reviews and provide technical direction.</span></li> <li><span>Work with a geographically-distributed development team.</span></li> <li><span>Interact with teams throughout the organization.</span></li> </ul> <p><strong>What you’ll bring:&nbsp;</strong></p> <ul> <li><span>7+ years of overall software engineering experience.</span></li> <li><span>Experience with desktop application development on Windows with C++.</span></li> <li><span>Advanced knowledge of C and C++ and a solid understanding of assembly language such as x64, x86, or arm64.</span></li> <li><span>Knowledge of web technologies such as Javascript, HTML, and CSS.</span></li> <li><span>Knowledge of secure coding practices and memory safety concerns.</span></li> <li><span>Strong problem-solving and debugging skills.</span></li> <li><span>Written and verbal communication skills with a collaborative mindset.</span></li> <li><span>Willingness to work effectively in a distributed team environment.</span></li> <li><span>Commitment to our values:</span></li> <ul> <li><span>Welcoming differences</span></li> <li><span>Being relationship-minded</span></li> <li><span>Practicing responsible participation</span></li> <li><span>Having grit</span></li> </ul> </ul> <p><strong>Bonus Points for experience with:</strong></p> <ul> <li><span>Enterprise DLP development or deployment</span></li> <li><span>Open-source contributions or personal engineering projects</span></li> </ul> <p><strong>What you’ll get:</strong></p> <ul> <li><span>Generous performance-based bonus plans to all eligible employees - we share in our success as one team</span></li> <li><span>Generous retirement contributions with 100% immediate vesting (regardless of whether you contribute)</span></li> <li><span>Quarterly all-company wellness days where everyone takes a pause together</span></li> <li><span>Country specific holidays plus a day off for your birthday</span></li> <li><span>One-time home office stipend</span></li> <li><span>Annual professional development budget</span></li> <li><span>Considerable paid parental leave</span></li> <li><span>Employee referral bonus program</span></li> <li><span>Other benefits (life/AD&amp;D, disability, EAP, etc. - varies by country)</span></li> </ul> <p><strong>About Mozilla&nbsp;</strong></p> <p>Mozilla exists to build the Internet as a public resource accessible to all because we believe that open and free is better than closed and controlled. When you work at Mozilla, you give yourself a chance to make a difference in the lives of Web users everywhere. And you give us a chance to make a difference in your life every single day. Join us to work on the Web as the platform and help create more opportunity and innovation for everyone online.</p> <p><strong>Commitment to diversity, equity, inclusion, and belonging</strong></p> <p>Mozilla understands that valuing diverse creative practices and forms of knowledge are crucial to and enrich the company’s core mission.&nbsp; We encourage applications from everyone, including members of all equity-seeking communities, such as (but certainly not limited to) women, racialized and Indigenous persons, persons with disabilities, persons of all sexual orientation<span>s, </span>gender identities, and expressions.</p> <p>We will ensure that qualified individuals with disabilities are provided reasonable accommodations to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment, as appropriate. Please contact us at <a href=\"mailto:hiringaccommodation@mozilla.com\">hiringaccommodation@mozilla.com</a> to request accommodation.</p> <p>We are an equal opportunity employer. We do not discriminate on the basis of race (including hairstyle and texture), religion (including religious grooming and dress practices), gender, gender identity, gender expression, color, national origin, pregnancy, ancestry, domestic partner status, disability, sexual orientation, age, genetic predisposition, medical condition, marital status, citizenship status, military or veteran status, or any other basis covered by applicable laws.&nbsp; Mozilla will not tolerate discrimination or harassment based on any of these characteristics or any other unlawful behavior, conduct, or purpose.</p> <p>Group: C</p> <p>#LI-REMOTE</p> <p>Req ID: R3252</p> </div> </div><div><div><div><p><strong>Hiring Ranges:</strong></p></div><div>Remote Netherlands</div><div><span>€78.375</span><span>—</span><span>€104.500 EUR</span></div></div></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "linux",
+          "c++",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, linux, c++",
+        "Staff-level title",
+        "7+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    }
+  ]
+}

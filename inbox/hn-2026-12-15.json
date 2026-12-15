@@ -1,0 +1,105 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-15",
+  "hits": [
+    {
+      "id": "50904448",
+      "author": "anilkakar",
+      "created": "2026-12-15T13:17:07Z",
+      "url": "https://news.ycombinator.com/item?id=50904448",
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "javascript",
+          "linux",
+          "ci/cd",
+          "real-time",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "aboutGolf | Senior Software & Systems Engineer | Full-time | [Location / Remote Policy] | https://www.aboutgolf.com I&#x27;m the Senior Director of Engineering ",
+      "text": "aboutGolf | Senior Software & Systems Engineer | Full-time | [Location / Remote Policy] | https://www.aboutgolf.com I&#x27;m the Senior Director of Engineering at aboutGolf, and we&#x27;re looking to add another strong engineering generalist to our team. We build commercial golf simulators and the software ecosystem that powers them. Our technology spans gaming, cloud applications, computer vision, connected hardware and real-time simulation. We&#x27;re looking for someone who is comfortable working across: - Front-end and back-end development - C#, .NET, JavaScript and TypeScript - Azure infrastructure and CI/CD - Windows and Linux systems - Hardware integration, cameras, sensors and networking - APIs, databases and distributed systems We&#x27;re also expanding our work with Unreal Engine, Unity, computer vision and AI. You don&#x27;t need to be an expert in everything. We&#x27;re more interested in someone who is technically curious, resourceful, enjoys solving unfamiliar problems and can independently take ownership of projects. We&#x27;re a relatively small engineering team with a large technology footprint. You won&#x27;t be pigeonholed into working on one component of one application. Golf experience is not required. If this sounds interesting, email me directly at [your email address]. I&#x27;d love to hear about something interesting you&#x27;ve built or a particularly challenging technical problem you&#x27;ve solved. No recruiters, please. Apply: https://aboutgolf.jobspage.co/SWhComR2-senior-software-syste..."
+    },
+    {
+      "id": "50899659",
+      "author": "InstaSupply",
+      "created": "2026-12-15T01:12:46Z",
+      "url": "https://news.ycombinator.com/item?id=50899659",
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "react",
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "remote incl. India/Asia"
+      },
+      "firstLine": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform",
+      "text": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Looking for 5 to 7 years of full-stack experience with backend as the main strength. Must have production experience with Supabase (PostgreSQL, Auth, Row Level Security, Edge Functions), Stripe (payments, refunds, payouts) and React Native (Expo) apps live on the App Store or Google Play. Apply: send your CV and links to apps you have built that are in use today to hiring@instasupply.ca"
+    },
+    {
+      "id": "50895401",
+      "author": "MA_NI",
+      "created": "2026-12-14T19:24:37Z",
+      "url": "https://news.ycombinator.com/item?id=50895401",
+      "matched": {
+        "strong": [],
+        "weak": [
+          "automation",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "firstLine": "MANI | Founding Software Architect, OT Cybersecurity Engineer, UI/UX Design Fellow | REMOTE ([eligible countries]) I’m Shannon Feagin, founder of MANI. We build",
+      "text": "MANI | Founding Software Architect, OT Cybersecurity Engineer, UI/UX Design Fellow | REMOTE ([eligible countries]) I’m Shannon Feagin, founder of MANI. We build software that connects the machines, sensors, and systems manufacturers already use so they can add new automation with less custom integration. We’re pre-seed and turning a pilot that connected 945 machines across seven systems into an on-premises product we can deploy across factories. Founding Software Architect — Design and build our first repeatable production deployment. You’ll work on machine-data ingestion, local processing and storage, and keeping data collection running when a factory loses its connection. Experience shipping self-hosted data systems or edge software is especially relevant. OT Cybersecurity Engineer — Help us connect to factory networks safely. You’ll design IT/OT segmentation, secure data transfer between factories and MANI, and access controls for our team and integration partners. We’re looking for hands-on experience with industrial or other uptime-sensitive environments. UI/UX Design Fellow — Design dashboards and workflows for the people who run manufacturing facilities. You’ll turn machine status, quality alerts, and production data into interfaces that help operators and engineers decide what to do during a shift. Please include a portfolio with one or two projects and a short description of what you designed. Hours and compensation — Architect [1.5-5% equity, 12- 20 hrs weekly]. Cybersecurity [1.5-5% equity, 12- 20 hrs weekly]. UI/UX [1.5-5% equity, 12- 20 hrs weekly]. Apply through the MANI internship application. Include the role you’re applying for and a brief note about relevant work you personally owned. If you have questions about a role, you can book a meeting with me. MANI application https://docs.google.com/forms/d/e/1FAIpQLSdcK767Xm55e59Wm4zb... Book a meeting with Shannon Feagin https://cal.com/shannon-feagin-akk7n0"
+    },
+    {
+      "id": "50893107",
+      "author": "halfradaition",
+      "created": "2026-12-14T17:09:17Z",
+      "url": "https://news.ycombinator.com/item?id=50893107",
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres",
+          "postgresql",
+          "sandbox",
+          "llm"
+        ],
+        "weak": [
+          "next.js",
+          "python",
+          "cloudflare",
+          "linux",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "firstLine": "half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high",
+      "text": "half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook infrastructure. we operate as an ai-native engineering team - coding agents write most of our boilerplate, so we ship fast and need an attacker-minded security engineer to break our systems before anyone else does. stack: python, typescript/next.js, postgresql, cloudflare workers/r2, linux. what you&#x27;ll break and harden: - source-assisted white-box auditing and exploit chaining across multi-tenant apis, auth/session boundaries, postgres rls, ssrf, race conditions, and webhook signature/replay bypasses. - adversarial red teaming of llm/agent tool-use pipelines (prompt injection, indirect data exfiltration, mcp/tool-call abuse, sandbox/container escapes). - ai-assisted variant analysis, custom fuzzing harnesses, reproducible exploit pocs, and automated ci regression gates so patched bug classes stay dead. ai-native workflow preferred: you use llms, custom scripts, and fuzzers to audit codebases at machine speed - no compliance theater, no grc spreadsheets, no meetings, no slop. hard filter (0 exceptions): you must have shipped or broken something in the real world and have verifiable receipts - either published cves/bug-bounty write-ups or a live product/stripe-monetized tool you built yourself. no automated job-application bots (jad/ai auto-appliers), no resumes without live proof, and no llm-generated fantasy exploit stories. starts with a small, paid scope-based audit milestone before ongoing engagement. apply: email gontoregames@gmail.com with (1) a link to a real cve, bounty report, github security repo, or live monetized product you built, (2) 3-4 plain-text sentences on how you found or built it, (3) your location/time zone, and (4) your target hourly or fixed-audit rate. put \"sec-probe-v2\" in the subject line."
+    }
+  ]
+}

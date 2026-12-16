@@ -1,0 +1,140 @@
+{
+  "pulled": "2026-12-16",
+  "scanned": 837,
+  "survived": 71,
+  "hits": [
+    {
+      "id": "ashby:apollo:56e5f46c-83e4-423c-82fe-e4a57405c0d3",
+      "grade": "F",
+      "score": 19,
+      "source": "ashby (YC Winter 2022)",
+      "company": "Apollo",
+      "domain": "apollofirst.xyz",
+      "title": "Staff Engineer, Detection and Response",
+      "url": "https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3",
+      "posted": "2026-10-16T19:32:56.327+00:00",
+      "location": "US - Remote",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "cloudflare",
+          "ci/cd",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "Staff-level title",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "ashby:apollo:53ac06fa-43ba-4975-9403-24e8ce34bb09",
+      "grade": "F",
+      "score": 19,
+      "source": "ashby (YC Winter 2022)",
+      "company": "Apollo",
+      "domain": "apollofirst.xyz",
+      "title": "Staff Engineer, Security Operations",
+      "url": "https://jobs.ashbyhq.com/apollo/53ac06fa-43ba-4975-9403-24e8ce34bb09",
+      "posted": "2026-10-21T13:29:42.991+00:00",
+      "location": "US - Remote",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "cloudflare",
+          "ci/cd",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "Staff-level title",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "ashby:apollo:2216f42c-6f3c-4944-93b5-cb2c463effbd",
+      "grade": "F",
+      "score": 14,
+      "source": "ashby (YC Winter 2022)",
+      "company": "Apollo",
+      "domain": "apollofirst.xyz",
+      "title": "Senior Application Security Engineer",
+      "url": "https://jobs.ashbyhq.com/apollo/2216f42c-6f3c-4944-93b5-cb2c463effbd",
+      "posted": "2026-10-16T19:32:09.391+00:00",
+      "location": "US - Remote",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "linux",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): python, linux, platform",
+        "senior-titled",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "ashby:apollo:f3eca546-3b17-411b-938a-2690480e6246",
+      "grade": "F",
+      "score": -11,
+      "source": "ashby (YC Winter 2022)",
+      "company": "Apollo",
+      "domain": "apollofirst.xyz",
+      "title": "Staff Application Security Engineer",
+      "url": "https://jobs.ashbyhq.com/apollo/f3eca546-3b17-411b-938a-2690480e6246",
+      "posted": "2026-10-16T19:32:39.704+00:00",
+      "location": "US - Remote",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "mongodb",
+          "linux",
+          "backend",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "Staff-level title",
+        "10+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    }
+  ]
+}

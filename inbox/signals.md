@@ -11,6 +11,14 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai** — B | Tue, 15 Dec 2026 | Inc42: https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/ | why: sector: ai; funding: raised
+- [ ] **Probus** — C | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/ | why: funding: raises
+- [ ] **Former Peak XV trio launch Mettle Capital with $335M fund** — C | Wed, 16 Dec 2026 | YourStory: https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund | why: funding: series b
+- [ ] **Aktoria Robotics** — C | Wed, 16 Dec 2026 | YourStory: https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel | why: stage: early-stage; funding: raises
+- [ ] **GenWorks Health** — C | Wed, 16 Dec 2026 | YourStory: https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity | why: funding: raises
+- [ ] **Deeptech Startup Dynolt** — D | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/ | why: sector: deeptech; funding: raises; 📍 bengaluru
+- [ ] **Dynolt** — D | Wed, 16 Dec 2026 | YourStory: https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc | why: funding: raises; 📍 bengaluru
+
 - [ ] **ASTRM Intelligence Labs** — B | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech | why: sector: ai, software; funding: bags
 - [ ] **InsurTech platform Probus** — B | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital | why: sector: platform; funding: raises
 - [ ] **Small issues, big debuts: Startup IPOs of 2026** — C | Tue, 15 Dec 2026 | YourStory: https://yourstory.com/2026/11/india-startup-ipos-2026 | why: funding: raised

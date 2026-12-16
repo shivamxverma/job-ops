@@ -1,0 +1,282 @@
+{
+  "pulled": "2026-12-16",
+  "scanned": 348,
+  "survived": 188,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-5423745077",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Software Engineer",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-5423745077?utm_source=api",
+      "posted": "2026-12-15T22:34:58.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Developer-Tools-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "developer tools"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: developer tools",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "FlexQ",
+      "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+      "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+      "posted": "2026-12-16T01:14:04.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Full-Stack-Engineer-(Node.Js-TypeScript)",
+        "Full-Stack-Developer-(Node.Js-TypeScript)",
+        "Full-Stack-Engineer-(TypeScript-Angular-Node)",
+        "Full-Stack-Engineer-(Angular-React-Node.Js)",
+        "Full-Stack-Engineer-React-Node.Js",
+        "Full-Stack-Developer-(Angular-Node)",
+        "Full-Stack-JavaScript-Engineer",
+        "Full-Stack-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "javascript",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1138937",
+      "grade": "C",
+      "score": 45,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Kagi",
+      "title": "Platform Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+      "posted": "2026-12-14T15:17:14+00:00",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "dev",
+        "engineer",
+        "programming",
+        "api"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer"
+        ],
+        "weak": [
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: platform engineer",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1138965",
+      "grade": "D",
+      "score": 43,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "UV Cyber",
+      "title": "Splunk SOAR Engineer II",
+      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+      "posted": "2026-12-15T00:20:23+00:00",
+      "location": "US Only",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [
+        "devops"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "real-time",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, real-time, automation",
+        "reachable: India-based",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/backend-c-net-developer-8844757817",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Backend C#/.NET Developer",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-c-net-developer-8844757817?utm_source=api",
+      "posted": "2026-12-15T19:05:25.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "C#-Backend-Developer",
+        ".NET-Backend-Developer",
+        ".Net-Backend-Engineer",
+        ".NET-Backend-Development",
+        "Backend-API-Developer",
+        "C#-.NET-Developer",
+        "Backend-Platform-Developer",
+        ".NET-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, backend, platform",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/alphasense/jobs/staff-engineer-software",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "AlphaSense",
+      "title": "Staff Engineer, Software",
+      "url": "https://himalayas.app/companies/alphasense/jobs/staff-engineer-software?utm_source=api",
+      "posted": "2026-12-15T22:59:17.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Platform-Engineer",
+        "Principal-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482",
+      "grade": "F",
+      "score": 15,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "vCluster Labs",
+      "title": "Senior Software Engineer (Backend)",
+      "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api",
+      "posted": "2026-12-16T03:32:16.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-Engineering",
+        "Backend-Development",
+        "Backend-Engineer-(Java-Kotlin)",
+        "Java-Backend-Engineer",
+        "Java-Backend-Developer",
+        "Ruby-Backend-Engineer",
+        "Backend-Developer-(Java-Spring-AWS)",
+        "Backend-Engineer-(Fintech)"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "backend",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

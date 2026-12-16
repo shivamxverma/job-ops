@@ -11,6 +11,11 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform** — B | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/ | why: sector: platform; funding: raised; 📍 bengaluru
+- [ ] **VyomIC** — C | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/ | why: funding: raised; 📍 bengaluru
+- [ ] **Aktoria Robotics** — C | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/ | why: stage: early-stage; funding: raises
+- [ ] **Satellite navigation startup VyomIC** — C | Wed, 16 Dec 2026 | YourStory: https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network | why: funding: funding round
+
 - [ ] **Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai** — B | Tue, 15 Dec 2026 | Inc42: https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/ | why: sector: ai; funding: raised
 - [ ] **Probus** — C | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/ | why: funding: raises
 - [ ] **Former Peak XV trio launch Mettle Capital with $335M fund** — C | Wed, 16 Dec 2026 | YourStory: https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund | why: funding: series b

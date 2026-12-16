@@ -1,0 +1,34 @@
+{
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "threadId": "50716606",
+  "pulled": "2026-12-17",
+  "hits": [
+    {
+      "id": "50919474",
+      "author": "SeemaOjin",
+      "created": "2026-12-16T13:38:59Z",
+      "url": "https://news.ycombinator.com/item?id=50919474",
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "aws",
+          "backend",
+          "platform",
+          "real-time",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "open",
+        "reason": "fully distributed"
+      },
+      "firstLine": "Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time Hi HN! I&#x27;m Seema, Tech Recruiter at Ojin. We build real-time AI agents wit",
+      "text": "Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time Hi HN! I&#x27;m Seema, Tech Recruiter at Ojin. We build real-time AI agents with a face and a voice, running on a globally distributed GPU fabric and we&#x27;re now opening our technology up as a developer platform. We need a Staff Platform Engineer to run our GPU fleet across clouds, build the backend services next to it, and make the architecture calls as we scale. It&#x27;s a senior individual contributor role, working directly with our founder. We&#x27;re looking for someone who still loves writing code. Looking for: 10+ years running live systems on AWS, GPU workloads in production, low-latency distributed systems, TypeScript or Go, and daily work with AI agents. Not a fit if you&#x27;ve moved into managing people. We&#x27;re unable to offer visa sponsorship or relocation. You must be based within CET ±2h. Apply or read more: https://ojin.ai"
+    }
+  ]
+}

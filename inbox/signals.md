@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Nothing Joins Smartphone Price Hike Wave,** — C | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%e2%82%b92000/ | why: funding: raises
+
 - [ ] **Men’s Fashion Startup Drip Club** — C | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/ | why: stage: early-stage; funding: raises
 - [ ] **FincFriends** — C | Thu, 17 Dec 2026 | YourStory: https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt | why: funding: raises
 

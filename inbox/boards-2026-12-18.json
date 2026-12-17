@@ -1,0 +1,121 @@
+{
+  "pulled": "2026-12-18",
+  "scanned": 359,
+  "survived": 190,
+  "hits": [
+    {
+      "id": "rok:1139062",
+      "grade": "F",
+      "score": 55,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Red Hat",
+      "title": "Principal Technical Support Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+      "posted": "2026-12-16T14:40:08+00:00",
+      "location": "Asia",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "customer support"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "linux",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/description-ciklum/jobs/senior-net-engineer-6232718441",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Description Ciklum",
+      "title": "Senior .NET Engineer",
+      "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-net-engineer-6232718441?utm_source=api",
+      "posted": "2026-12-17T19:02:05.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        ".Net-Engineer",
+        "Backend-Engineer",
+        "C++-Developer",
+        "Asp-Net-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "docker"
+        ],
+        "weak": [
+          "ci/cd",
+          "c++",
+          "backend",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: docker",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "HighLevel",
+      "title": "Sr. SDE (Forward Deployment Engineer)",
+      "url": "https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer?utm_source=api",
+      "posted": "2026-12-17T20:16:35.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Forward-Deployment-Engineer",
+        "Solutions-Engineer",
+        "Applied-AI-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, agentic, remote",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

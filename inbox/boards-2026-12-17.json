@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-17",
-  "scanned": 351,
-  "survived": 186,
+  "scanned": 706,
+  "survived": 373,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
@@ -196,6 +196,432 @@
       },
       "why": [
         "stack (weak): platform, automation, ai agent",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/arting-digital/jobs/full-stack-engineer",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Arting Digital",
+      "title": "Full Stack Engineer",
+      "url": "https://himalayas.app/companies/arting-digital/jobs/full-stack-engineer?utm_source=api",
+      "posted": "2026-12-16T21:19:31.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Web-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "fastapi",
+          "postgresql",
+          "kafka",
+          "docker",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "javascript",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, fastapi, postgresql, kafka",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/ascendion/jobs/python-ai-engineer",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Ascendion",
+      "title": "Python AI Engineer",
+      "url": "https://himalayas.app/companies/ascendion/jobs/python-ai-engineer?utm_source=api",
+      "posted": "2026-12-16T22:26:31.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Python-Engineer",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "Generative-AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690",
+      "grade": "B",
+      "score": 65,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Clera",
+      "title": "Founding Harness Engineer",
+      "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690?utm_source=api",
+      "posted": "2026-12-17T02:49:39.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Harness-Engineer",
+        "Harness-Engineering",
+        "Founding-Engineer",
+        "Harness-Design-Release-Engineer",
+        "Wiring-Harness-Engineer",
+        "Hardware-Engineer",
+        "Electrical-Hardware-Engineer",
+        "Principal-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "founding-eng seat",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-7779478351",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "UBQ Group",
+      "title": "Python Finance Developer (100% Remote)",
+      "url": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-7779478351?utm_source=api",
+      "posted": "2026-12-16T20:51:07.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Finance-Developer",
+        "Python-Developer",
+        "Backend-Engineer",
+        "Data-Application-Developer",
+        "Fintech-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "fastapi",
+          "redis"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, fastapi, redis",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Scopic",
+      "title": "Remote Machine Learning Engineer",
+      "url": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer?utm_source=api",
+      "posted": "2026-12-17T05:25:06.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "LLM-Engineer",
+        "MLOps-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "postgresql",
+          "docker",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "javascript",
+          "aws",
+          "ci/cd",
+          "platform",
+          "real-time",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, postgresql, docker",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Med-Metrix",
+      "title": "Senior Software Engineer - Remote",
+      "url": "https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416?utm_source=api",
+      "posted": "2026-12-16T22:55:32.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Full-Stack-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "docker",
+          "websocket"
+        ],
+        "weak": [
+          "node",
+          "aws",
+          "s3",
+          "full-stack",
+          "full stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, docker, websocket",
+        "senior-titled",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Forbes",
+      "title": "Lead Data Engineer",
+      "url": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662?utm_source=api",
+      "posted": "2026-12-16T21:44:30.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering-Manager",
+        "Analytics-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation, pipeline",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/teladoc-health/jobs/principal-full-stack-engineer",
+      "grade": "F",
+      "score": -12,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Teladoc Health",
+      "title": "Principal, Full Stack Engineer",
+      "url": "https://himalayas.app/companies/teladoc-health/jobs/principal-full-stack-engineer?utm_source=api",
+      "posted": "2026-12-17T00:08:23.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Principal-Software-Engineer",
+        "Full-Stack-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "nodejs",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: nodejs, kubernetes",
+        "Principal-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/fortive/jobs/senior-software-engineer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Fortive",
+      "title": "Senior Software Engineer",
+      "url": "https://himalayas.app/companies/fortive/jobs/senior-software-engineer?utm_source=api",
+      "posted": "2026-12-16T22:40:57.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Cloud-Software-Engineer",
+        "Backend-Engineer",
+        ".NET-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "s3",
+          "backend"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, s3, backend",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/atlassian/jobs/senior-frontend-software-engineer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Atlassian",
+      "title": "Senior Frontend Software Engineer",
+      "url": "https://himalayas.app/companies/atlassian/jobs/senior-frontend-software-engineer?utm_source=api",
+      "posted": "2026-12-16T22:17:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Front-End-Software-Engineer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "UI-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "react",
+          "javascript",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack (weak): react, javascript, junior",
         "senior-titled",
         "5+ years stated",
         "reachable: restrictions include India",

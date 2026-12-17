@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **D2C Jewellery Brand Jewelbox** — D | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/ | why: funding: raises
+
 - [ ] **GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform** — B | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/ | why: sector: platform; funding: raised; 📍 bengaluru
 - [ ] **VyomIC** — C | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/ | why: funding: raised; 📍 bengaluru
 - [ ] **Aktoria Robotics** — C | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/ | why: stage: early-stage; funding: raises

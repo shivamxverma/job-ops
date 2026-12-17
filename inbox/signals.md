@@ -11,6 +11,9 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Men’s Fashion Startup Drip Club** — C | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/ | why: stage: early-stage; funding: raises
+- [ ] **FincFriends** — C | Thu, 17 Dec 2026 | YourStory: https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt | why: funding: raises
+
 - [ ] **D2C Jewellery Brand Jewelbox** — D | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/ | why: funding: raises
 
 - [ ] **GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform** — B | Wed, 16 Dec 2026 | Inc42: https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/ | why: sector: platform; funding: raised; 📍 bengaluru

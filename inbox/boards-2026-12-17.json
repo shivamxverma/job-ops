@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-17",
-  "scanned": 706,
-  "survived": 373,
+  "scanned": 1065,
+  "survived": 563,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
@@ -622,6 +622,176 @@
       },
       "why": [
         "stack (weak): react, javascript, junior",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/qa-automation-engineer-7422070892",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Velocix Solutions USA Inc.",
+      "title": "QA Automation Engineer",
+      "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/qa-automation-engineer-7422070892?utm_source=api",
+      "posted": "2026-12-17T12:04:42.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "QA-Automation-Engineer",
+        "Automation-Testing",
+        "Software-Test-Engineer",
+        "Quality-Assurance-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation",
+          "ai agent",
+          "junior",
+          "graduate"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Newsweek",
+      "title": "QA Engineer",
+      "url": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api",
+      "posted": "2026-12-17T03:05:48.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer",
+        "Software-Engineer",
+        "React-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, typescript",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/portainer-io/jobs/platform-engineer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Portainer.io",
+      "title": "Platform Engineer",
+      "url": "https://himalayas.app/companies/portainer-io/jobs/platform-engineer?utm_source=api",
+      "posted": "2026-12-17T05:13:25.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Platform-Engineer",
+        "DevOps-Engineer",
+        "Site-Reliability-Engineer",
+        "Infrastructure-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, docker, kubernetes",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/jumpcloud/jobs/senior-salesforce-developer-india",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "JumpCloud",
+      "title": "Senior Salesforce Developer - India",
+      "url": "https://himalayas.app/companies/jumpcloud/jobs/senior-salesforce-developer-india?utm_source=api",
+      "posted": "2026-12-17T13:18:21.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Salesforce-Developer",
+        "Salesforce-Integration-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation, ai agent",
         "senior-titled",
         "5+ years stated",
         "reachable: restrictions include India",

@@ -1,0 +1,133 @@
+{
+  "pulled": "2026-12-17",
+  "scanned": 821,
+  "survived": 73,
+  "hits": [
+    {
+      "id": "lever:hevodata:3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "grade": "B",
+      "score": 63,
+      "source": "lever (seed list)",
+      "company": "Hevodata",
+      "domain": "hevodata.com",
+      "title": "Platform Engineer III",
+      "url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+      "posted": "2026-12-17T13:08:20.314Z",
+      "location": "Bangalore, India",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "distributed systems",
+          "typescript",
+          "redis",
+          "kafka",
+          "docker"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "ci/cd",
+          "infra",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, distributed systems, typescript, redis",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "3+ years stated (stretch)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "ashby:smallest:ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+      "grade": "B",
+      "score": 63,
+      "source": "ashby (seed list)",
+      "company": "Smallest",
+      "domain": "smallest.ai",
+      "title": "Backend Engineer - Payments",
+      "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+      "posted": "2026-12-17T08:53:26.064+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "node.js",
+          "typescript",
+          "postgresql",
+          "kafka",
+          "docker"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "real-time",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, node.js, typescript, postgresql",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "3+ years stated (stretch)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "lever:hevodata:77fcac7b-da15-44a5-809f-48e78100e3e6",
+      "grade": "C",
+      "score": 48,
+      "source": "lever (seed list)",
+      "company": "Hevodata",
+      "domain": "hevodata.com",
+      "title": "Platform Engineer IV",
+      "url": "https://jobs.lever.co/hevodata/77fcac7b-da15-44a5-809f-48e78100e3e6",
+      "posted": "2026-12-17T13:10:00.450Z",
+      "location": "Bangalore, India",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "distributed systems",
+          "typescript",
+          "redis",
+          "kafka",
+          "docker"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "ci/cd",
+          "infra",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, distributed systems, typescript, redis",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "6+ years stated",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

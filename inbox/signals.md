@@ -11,6 +11,10 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown** — B | Fri, 18 Dec 2026 | YourStory: https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback | why: sector: ai; funding: raising
+- [ ] **Sugar.fit** — C | Fri, 18 Dec 2026 | Inc42: https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/ | why: funding: raises; 📍 bengaluru
+- [ ] **Healthcare startup Sugar.fit** — C | Fri, 18 Dec 2026 | YourStory: https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments | why: funding: raises
+
 - [ ] **Nothing Joins Smartphone Price Hike Wave,** — C | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%e2%82%b92000/ | why: funding: raises
 
 - [ ] **Men’s Fashion Startup Drip Club** — C | Thu, 17 Dec 2026 | Inc42: https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/ | why: stage: early-stage; funding: raises

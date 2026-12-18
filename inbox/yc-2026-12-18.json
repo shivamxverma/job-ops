@@ -1,0 +1,47 @@
+{
+  "pulled": "2026-12-18",
+  "scanned": 789,
+  "survived": 5,
+  "hits": [
+    {
+      "id": 126008,
+      "grade": "C",
+      "score": 61,
+      "company": "QuestDB",
+      "batch": "S20",
+      "title": "Core Database Engineer",
+      "location": "London, England, GB / Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "3+ years",
+      "salaryRange": "$100K - $180K",
+      "equityRange": "0.20%",
+      "skills": [
+        "C++",
+        "Java",
+        "Rust"
+      ],
+      "oneLiner": "Data platform for mission-critical real-time workloads",
+      "createdAt": "18 days",
+      "lastActive": null,
+      "teamSize": null,
+      "stage": "Early",
+      "tags": [
+        "Developer Tools",
+        "Analytics",
+        "Open Source",
+        "Time Series"
+      ],
+      "website": "https://questdb.com/",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/questdb/jobs/Hqx9Wec-core-database-engineer",
+      "companyUrl": "https://www.ycombinator.com/companies/questdb",
+      "why": [
+        "stack: backend developer, developer tools",
+        "story fit: developer tools",
+        "remote",
+        "3+ years stated (stretch)"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-18",
-  "scanned": 359,
-  "survived": 190,
+  "scanned": 716,
+  "survived": 378,
   "hits": [
     {
       "id": "rok:1139062",
@@ -112,6 +112,159 @@
       "why": [
         "stack (weak): platform, agentic, remote",
         "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Software Engineer II (ServiceNow Developer)",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer?utm_source=api",
+      "posted": "2026-12-17T22:35:15.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "ServiceNow-Developer",
+        "Enterprise-Applications-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, platform, automation",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139082",
+      "grade": "D",
+      "score": 30,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "FinStrat Management",
+      "title": "Senior Software Engineer (UI/UX)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+      "posted": "2026-12-17T05:20:06+00:00",
+      "location": "Asia",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "design"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "backend",
+          "platform",
+          "real-time",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rok:1139081",
+      "grade": "D",
+      "score": 30,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "FinStrat Management",
+      "title": "Senior Frontend Engineer (React",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+      "posted": "2026-12-17T05:00:08+00:00",
+      "location": "Latin America",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "backend",
+          "platform",
+          "real-time",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Matrix Global",
+      "title": "Senior Data & AI Engineer",
+      "url": "https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer?utm_source=api",
+      "posted": "2026-12-17T22:27:50.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-And-AI-Engineer",
+        "Data-Engineer",
+        "AI-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "etl",
+          "pipeline",
+          "ai agent",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "5+ years stated",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

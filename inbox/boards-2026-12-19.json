@@ -1,0 +1,252 @@
+{
+  "pulled": "2026-12-19",
+  "scanned": 353,
+  "survived": 182,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/drivetrain/jobs/backend-engineer-9364134758",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Drivetrain",
+      "title": "Backend Engineer",
+      "url": "https://himalayas.app/companies/drivetrain/jobs/backend-engineer-9364134758?utm_source=api",
+      "posted": "2026-12-18T17:32:02.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineering",
+        "Software-Engineer",
+        "Java-Development",
+        "Cloud-Computing",
+        "Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems",
+          "postgresql",
+          "redis"
+        ],
+        "weak": [
+          "aws",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems, postgresql, redis",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
+      "grade": "C",
+      "score": 60,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Wansom AI",
+      "title": "AI Engineer (LLM Applications)",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
+      "posted": "2026-12-18T21:41:01.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-LLM-Engineer",
+        "LLM-Applications-Engineer",
+        "AI-LLM-Software-Engineer",
+        "LLM-Engineer",
+        "AI-LLM-Research-Engineer",
+        "LLM-Applications-Engineering",
+        "AI-Applications-Engineer",
+        "AI-Application-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/oneforma/jobs/application-developer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "OneForma",
+      "title": "Application Developer",
+      "url": "https://himalayas.app/companies/oneforma/jobs/application-developer?utm_source=api",
+      "posted": "2026-12-18T08:26:25.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        ".NET-Development",
+        "Application-Development",
+        "Fullstack-Development",
+        "Software-Engineer",
+        "Web-Development"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full stack",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): full stack, platform",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/unison-group/jobs/senior-java-backend-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Unison Group",
+      "title": "Senior Java Backend Engineer",
+      "url": "https://himalayas.app/companies/unison-group/jobs/senior-java-backend-engineer?utm_source=api",
+      "posted": "2026-12-18T12:30:25.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Java-Backend-Engineer",
+        "Software-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "backend",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/teladoc-health/jobs/staff-full-stack-engineer",
+      "grade": "F",
+      "score": -12,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Teladoc Health",
+      "title": "Staff, Full Stack Engineer",
+      "url": "https://himalayas.app/companies/teladoc-health/jobs/staff-full-stack-engineer?utm_source=api",
+      "posted": "2026-12-18T19:47:27.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Platform-Engineer",
+        "Cloud-Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "nodejs",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: nodejs, kubernetes",
+        "Staff-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/veripark/jobs/principal-software-developer",
+      "grade": "F",
+      "score": -32,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "VeriPark",
+      "title": "Principal Software Developer",
+      "url": "https://himalayas.app/companies/veripark/jobs/principal-software-developer?utm_source=api",
+      "posted": "2026-12-18T14:19:31.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        ".NET-Development",
+        "Software-Engineer",
+        "Web-Development",
+        "Backend-Development",
+        "Financial-software-development",
+        "Software-Developer",
+        "Microsoft-Development"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "backend"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, backend",
+        "Principal-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

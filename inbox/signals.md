@@ -11,6 +11,9 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Supply Chain Startup Prozo** — C | Fri, 18 Dec 2026 | Inc42: https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/ | why: stage: late-stage; funding: raises
+- [ ] **L Catterton leads Rs 330 Cr funding round in logistics co Prozo** — C | Fri, 18 Dec 2026 | YourStory: https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo | why: funding: funding round
+
 - [ ] **OpenAI’s new AI can read your lips? Cityflo’s comeback from near shutdown** — B | Fri, 18 Dec 2026 | YourStory: https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback | why: sector: ai; funding: raising
 - [ ] **Sugar.fit** — C | Fri, 18 Dec 2026 | Inc42: https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/ | why: funding: raises; 📍 bengaluru
 - [ ] **Healthcare startup Sugar.fit** — C | Fri, 18 Dec 2026 | YourStory: https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments | why: funding: raises

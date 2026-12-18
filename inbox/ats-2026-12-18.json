@@ -1,0 +1,77 @@
+{
+  "pulled": "2026-12-18",
+  "scanned": 799,
+  "survived": 73,
+  "hits": [
+    {
+      "id": "ashby:bureau:9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+      "grade": "B",
+      "score": 78,
+      "source": "ashby (seed list)",
+      "company": "Bureau",
+      "domain": "bureau.id",
+      "title": "Security Research Engineer – Android RASP",
+      "url": "https://jobs.ashbyhq.com/bureau/9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
+      "posted": "2026-12-18T06:13:56.674+00:00",
+      "location": "Bangalore",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "llm"
+        ],
+        "weak": [
+          "linux",
+          "ci/cd",
+          "c++",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "ashby:bureau:5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+      "grade": "B",
+      "score": 78,
+      "source": "ashby (seed list)",
+      "company": "Bureau",
+      "domain": "bureau.id",
+      "title": "Security Research Engineer - iOS RASP",
+      "url": "https://jobs.ashbyhq.com/bureau/5e7bc895-c7ff-420a-b8e3-fb128bca2a30",
+      "posted": "2026-12-18T06:23:42.122+00:00",
+      "location": "Bangalore",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "sandbox",
+          "llm"
+        ],
+        "weak": [
+          "ci/cd",
+          "c++",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, sandbox, llm",
+        "story fit: CodeSM/Yuvro/Storix (sandbox)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

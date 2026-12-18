@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-18",
-  "scanned": 716,
-  "survived": 378,
+  "scanned": 1075,
+  "survived": 566,
   "hits": [
     {
       "id": "rok:1139062",
@@ -265,6 +265,163 @@
         "story fit: Hireflow/klimb.io AI metering (llm, rag)",
         "senior-titled",
         "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/smart-working/jobs/senior-data-engineer-remote-full-time-as359",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Smart Working",
+      "title": "Senior Data Engineer (Remote, Full-Time) [AS359]",
+      "url": "https://himalayas.app/companies/smart-working/jobs/senior-data-engineer-remote-full-time-as359?utm_source=api",
+      "posted": "2026-12-18T06:20:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Backend-Data-Engineer",
+        "Software-Engineer",
+        "Python-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 19,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Postscript",
+      "title": "Senior Fullstack Engineer, Customer Context",
+      "url": "https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 06:01:27 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0018/9488/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><p>Postscript is the AI messaging platform trusted by 20,000+ Shopify brands — including Brooklinen, Ruggable, True Classic, and Dr. Squatch.&nbsp;</p> <p>With a mission to make SMS your number one revenue driving channel, we built the best-in-class SMS marketing platform and launched revenue-driving AI features not available on any other platform. And we're just getting started.&nbsp;</p> <p>Backed by Greylock and Y Combinator, fully remote since 2018.</p></div><p>We are looking for a polyglot <strong>Senior Fullstack Engineer</strong> to join the <strong>Customer Context&nbsp; </strong>team. You’ll help build and scale the foundational services, APIs, and pipelines that power the Postscript product. This role blends strong backend engineering skills with a deep appreciation for data intensive systems, performance, and reliability. You’ll collaborate closely with other software engineers, data engineers, and product to help e-commerce marketers maximize their revenue with best-in-class targeting and context-driven AI.</p> <p>This is a high-autonomy role for engineers who are energized by ambiguity, take genuine ownership of their work, and bring a strong point of view on how to build things well, without sacrificing speed or pragmatism. AI isn't a nice-to-have here — it's central to how we work. We expect our engineers to be active practitioners of AI-first development: fluent with the latest agentic coding tools, curious about what's emerging, and constantly pushing the boundary of what's possible with AI in their day-to-day craft. If you're the kind of engineer who's already experimenting with new models and tooling before anyone asks you to, you'll feel at home here.</p> <p>As a senior engineer at Postscript, you’ll no longer be only writing code but orchestrating it.&nbsp;</p> <p><span><strong>This position is fully remote and can be based in the US or Canada.</strong></span></p> <h2><strong>What You'll Do</strong></h2> <ul> <li>Take deep ownership of systems and product areas on your team, and become the go-to technical expert for what you own</li> <li>Independently investigate, design, and execute solutions across distributed systems with a high degree of ambiguity</li> <li>Architect, build, and maintain highly available, scalable REST APIs and backend services for internal and external use</li> <li>Drive system decoupling, modularization, and technical debt reduction.. Improve long-term maintainability without blocking near-term delivery</li> <li>Build agentically as your default: leveraging concurrent autonomous agent workflows, owning the output, and keeping a steady queue of aligned work moving</li> <li>Stay at the forefront of emerging AI tooling and practices, bringing new techniques back to the team and helping raise the floor for how Postscript engineers work</li> <li>Contribute to how we think about integrating AI into our systems and workflows. That means not just using AI tools, but helping shape where and how AI creates leverage across the engineering org</li> <li>Collaborate cross-functionally with product, data, and go-to-market teams by communicating clearly and proactively in an async-first environment</li> <li>Identify and eliminate single points of failure, improving system resilience and knowledge redundancy across your team</li> <li>Improve how engineering gets done: bring better tools, fix workflow friction, build internal utilities when the leverage compounds</li> </ul> <h2><strong>What We're Looking For</strong></h2> <ul> <li>6+ years of experience building large-scale data-intensive backend systems and APIs</li> <li>You are an active, daily user of AI coding tools and are using them to maximize your output — Claude Code, Codex, Cursor, Copilot, or equivalent — and can speak concretely to how they've changed your output and your workflow</li> <li>Some or all of these languages: Python, Go, Rust, React, and TypeScript</li> <li>You follow the AI tooling landscape closely: new model releases, emerging agentic workflows, and evolving best practices aren't things you catch up on eventually.</li> <li>You think critically about AI output and you know where it accelerates you, where it introduces risk, and how to verify what it produces</li> <li>You are able to context switch quickly across concurrent workstreams</li> <li>Experience working on both 0-to-1 initiatives and complex existing systems, and knowing how to balance building new things with improving what's there</li> <li>You have working knowledge of event-driven distributed systems, Kafka, and familiarity with distributed data processing technologies (Flink/Spark/etc)</li> <li>Experience growing systems under production customer load, ideally from early days to the multi-terabyte stage</li> <li>Experience building and designing high-scale systems AWS with a broad variety of database technologies (RDBMS, OLAP, NoSQL, etc.)</li> <li>You know how to intelligently model relational data and design index strategies. You write performant SQL for transactional and analytical workloads</li> <li>Experience with infrastructure as code (eg, Terraform). You are comfortable evaluating and applying your infra changes.</li> <li>Familiarity building and observing applications on AWS &amp; Kubernetes, ideally with Datadog, Signoz, or comparable observability tooling</li> <li>Clear, direct communication. Cross-functional partners and async teams can count on you to surface information proactively</li> <li>Strong instincts for technical tradeoffs informed by both engineering best practices and business priorities</li> </ul> <h2><strong>What You'll Love About Us</strong></h2> <ul> <li>Salary range of USD $175,000–$220,000 base plus significant equity (we do not have geo-based salaries)</li> <li>High growth startup — plenty of room for you to directly impact the company and grow your career</li> <li>Work from home (or wherever in US / Canada)</li> <li>Fun — we're passionate and enjoy what we do</li> <li>Competitive compensation and opportunity for equity</li> <li>Flexible paid time off</li> <li>Health, dental, vision insurance</li> </ul><div class=\"content-conclusion\"><p><em>For information about how we use your personal data, please see our U.S. Job Applicant&nbsp;<a class=\"c-link\" href=\"https://postscript.io/job-applicant-privacy-notice\">Privacy Notice</a></em></p> <p><em>You are welcome here. Postscript is an ever-evolving place of equal employment for talented individuals.</em></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript",
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "full-stack",
+          "backend",
+          "infra",
+          "platform",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "senior-titled",
+        "6+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 14,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Squarespace",
+      "title": "Senior Security Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 06:01:35 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7557/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> New York City; Remote </p> <p><span>Squarespace is looking for a Software Engineer, Product Security to build security controls directly into our AI products as they grow. Our Product Security team ensures that customer-facing surfaces across Squarespace's expanding AI portfolio are protected from the ground up, not patched after the fact. We are a focused, embedded team that works at the intersection of platform engineering and security. You will work closely with AI product, platform engineering, and infrastructure teams. This is an opportunity to shape how security is practiced inside a rapidly scaling set of AI products at a critical point in their development. You will work remotely and report to the Security Engineering Manager.<br></span></p> <h2><span>You'll Get To...</span></h2> <ul> <li>Design and implement security controls for customer-facing AI product surfaces, including products currently in beta</li> <li>Identify and mitigate security risks in systems design before they reach production</li> <li>Build security tooling and processes that integrate into engineering workflows across product teams</li> <li>Review code and architecture for vulnerabilities and partner with engineers to resolve them</li> <li>Define standards for how security is applied across the product development lifecycle</li> </ul> <h2><span><strong>Who We're Looking For</strong></span></h2> <ul> <li>5 or more years of experience building and securing production software systems at scale</li> <li>Proficiency writing secure, maintainable code and identifying security flaws in code reviews across common languages and frameworks</li> <li>Demonstrated ability to evaluate and design systems with security requirements as a first-order constraint, not an afterthought</li> <li>Experience finding and remediating vulnerabilities across web, API, or platform-level surfaces</li> <li>Proven ability to communicate security risk and trade-offs clearly to engineering and product partners</li> <li>Nice to have: Experience securing AI or machine learning systems</li> <li>Nice to have: Familiarity with CI/CD pipeline security and integrating security tooling into deployment workflows</li> </ul> <h2><strong>Benefits &amp; Perks</strong></h2> <ul> <li>A choice between medical plans with an option for 100% covered premiums&nbsp;</li> <li>Fertility and adoption benefits</li> <li>Access to supplemental insurance plans for additional coverage</li> <li>Headspace mindfulness app subscription</li> <li>Global Employee Assistance Program</li> <li>Retirement benefits with employer match</li> <li>Flexible paid time off</li> <li>12 weeks paid parental leave and family care leave</li> <li>Pretax commuter benefit</li> <li>Education reimbursement</li> <li>Employee donation match to community organizations</li> <li>7 Global Employee Resource Groups (ERGs)</li> <li>Dog-friendly workplace</li> <li>Free lunch and snacks</li> <li>Private rooftop</li> <li>Hack week twice per year</li> </ul> <h3><strong><span>Cash Compensation Range: $118,000 - $207,000 USD</span></strong></h3> <p>The base salary for this position will vary based on job-related criteria including relevant skills, experience, and location, among other factors.</p> <p>In addition to the cash compensation above (which includes base salary and, where applicable for eligible roles, may include overtime pay), Squarespace employees are eligible to be granted an option to purchase our common stock. Sales positions generally offer a competitive On Target Earnings (OTE) incentive structure in addition to base salary.</p> <h2><strong>About Squarespace</strong></h2> <p>Squarespace is a design-driven platform helping entrepreneurs build brands and businesses online. We empower millions of customers in more than 200 countries and territories with all the tools they need to create an online presence, build an audience, monetize, and scale their business. Our suite of products range from websites, domains, ecommerce, and marketing tools, as well as tools for scheduling with Acuity and creating and managing social media presence with Bio Sites and Unfold. Our team of more than 1,700 is headquartered in New York City, with offices in Dublin, Ireland, and Aveiro, Portugal. For more information about our company, visit <a href=\"https://www.squarespace.com/about/careers\">https://www.squarespace.com/about/careers</a>.</p> <h2><strong>Our Commitment&nbsp;</strong></h2> <p><span>Today, more than a million people around the globe use Squarespace to share different perspectives and experiences with the world. Not only do we embrace and celebrate the diversity of our customers, but we also work toward the same in our employees. At Squarespace, we are committed to equal employment opportunity regardless of race, color, ethnicity, ancestry, religion, national origin, gender, sex, gender identity or expression, sexual orientation, age, citizenship, marital or parental status, disability, veteran status, or other class protected by applicable law. We are proud to be an equal opportunity workplace.</span></p> <p><span><br>#LI-Remote</span></p><div class=\"content-conclusion\"><p><strong>Thank you in advance for providing the following details about your work history from your resume! This helps us ensure that your candidate information is accurate and consistent during the hiring process.</strong></p> <p>&nbsp;</p> <p><strong>Squarespace will never solicit your personal banking information or ask you to transfer money in connection with a job offer or interview. We also will not reach out to you via phone or SMS without your permission or knowledge.</strong></p> <p>&nbsp;</p> <p><strong>If you plan to use AI in any capacity during your candidate journey, please review our <span><a href=\"https://sqsp.link/Sxow3s\">Candidate AI Policy</a></span>.</strong></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, full-stack, platform",
+        "senior-titled",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Nagarro",
+      "title": "Associate Staff Engineer (Microsoft Power Automate)",
+      "url": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate?utm_source=api",
+      "posted": "2026-12-18T03:42:11.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Power-Platform-Engineer",
+        "Application-Developer",
+        "Integration-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, platform, automation",
+        "Staff-level title",
+        "4+ years stated (stretch)",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

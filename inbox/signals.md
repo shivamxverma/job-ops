@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **From Skillmatics To Country Delight — Indian Startups** — C | Sat, 19 Dec 2026 | Inc42: https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/ | why: funding: raised
+
 - [ ] **Supply Chain Startup Prozo** — C | Fri, 18 Dec 2026 | Inc42: https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/ | why: stage: late-stage; funding: raises
 - [ ] **L Catterton leads Rs 330 Cr funding round in logistics co Prozo** — C | Fri, 18 Dec 2026 | YourStory: https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo | why: funding: funding round
 

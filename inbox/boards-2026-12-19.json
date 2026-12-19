@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-19",
-  "scanned": 353,
-  "survived": 182,
+  "scanned": 706,
+  "survived": 367,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/drivetrain/jobs/backend-engineer-9364134758",
@@ -243,6 +243,286 @@
         "stack (weak): javascript, backend",
         "Principal-level title",
         "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139138",
+      "grade": "F",
+      "score": 60,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "ClickHouse",
+      "title": "Solutions Architect - Sweden",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+      "posted": "2026-12-18T04:00:06+00:00",
+      "location": "Europe",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "customer support"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": []
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "non-eng title: Solutions Architect",
+        "non-engineering seat",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/connexr-solutions/jobs/software-engineer-react-native-developer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "ConnexR Solutions",
+      "title": "Software Engineer - React Native Developer",
+      "url": "https://himalayas.app/companies/connexr-solutions/jobs/software-engineer-react-native-developer?utm_source=api",
+      "posted": "2026-12-18T23:40:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "React-Native-Developer",
+        "Mobile-Application-Developer",
+        "Mobile-Software-Engineer",
+        "Cross-Platform-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer, typescript",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139116",
+      "grade": "C",
+      "score": 45,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "NinjaOne",
+      "title": "Senior Software Engineer AI Enablement",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+      "posted": "2026-12-18T00:00:40+00:00",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "dev",
+        "design",
+        "customer support",
+        "exec",
+        "senior",
+        "ops",
+        "engineer",
+        "digital nomad"
+      ],
+      "matched": {
+        "strong": [
+          "rag"
+        ],
+        "weak": [
+          "platform",
+          "pipeline",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: rag",
+        "story fit: Hireflow/klimb.io AI metering (rag)",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/circana/jobs/senior-devops-engineer",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Circana",
+      "title": "Senior DevOps Engineer",
+      "url": "https://himalayas.app/companies/circana/jobs/senior-devops-engineer?utm_source=api",
+      "posted": "2026-12-19T01:44:30.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "Site-Reliability-Engineer",
+        "Platform-Engineer",
+        "Cloud-Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgres",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: postgres, docker, kubernetes",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139129",
+      "grade": "D",
+      "score": 30,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "GitLab",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+      "posted": "2026-12-18T03:20:06+00:00",
+      "location": "EMEA",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
+      "grade": "F",
+      "score": 25,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Wansom AI",
+      "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
+      "posted": "2026-12-18T21:41:02.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Full-Stack-Developer-(Next.Js-React)",
+        "Full-Stack-Engineer",
+        "Full-Stack-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "full-stack"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgres",
+        "senior-titled",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sprinto/jobs/senior-full-stack-engineer-remote",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Sprinto",
+      "title": "Senior Full-stack Engineer - Remote",
+      "url": "https://himalayas.app/companies/sprinto/jobs/senior-full-stack-engineer-remote?utm_source=api",
+      "posted": "2026-12-18T21:29:19.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Frontend-Engineer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, backend, platform",
+        "senior-titled",
+        "4+ years stated (stretch)",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

@@ -1,0 +1,42 @@
+{
+  "pulled": "2026-12-19",
+  "scanned": 591,
+  "survived": 5,
+  "hits": [
+    {
+      "id": 123284,
+      "grade": "F",
+      "score": 7,
+      "company": "Codingal",
+      "batch": "W21",
+      "title": "SEO Engineer",
+      "location": "Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "3+ years",
+      "salaryRange": "₹1M - ₹1.5M INR",
+      "equityRange": "",
+      "skills": [],
+      "oneLiner": "Leading online after-school for kids & teens to learn AI & coding",
+      "createdAt": "about 1 month",
+      "lastActive": null,
+      "teamSize": 100,
+      "stage": "Early",
+      "tags": [
+        "Education",
+        "eLearning",
+        "Edtech"
+      ],
+      "website": "https://www.codingal.com/?utm_source=yc",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/codingal/jobs/ahrk2Ao-seo-engineer",
+      "companyUrl": "https://www.ycombinator.com/companies/codingal",
+      "why": [
+        "100-person team",
+        "story fit (AI vocab only): ai",
+        "India-based",
+        "3+ years stated (stretch)"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

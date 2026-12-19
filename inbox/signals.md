@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **SaaS firm Savitar** — B | Sat, 19 Dec 2026 | YourStory: https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform | why: sector: saas, ai; funding: raises
+
 - [ ] **From Skillmatics To Country Delight — Indian Startups** — C | Sat, 19 Dec 2026 | Inc42: https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/ | why: funding: raised
 
 - [ ] **Supply Chain Startup Prozo** — C | Fri, 18 Dec 2026 | Inc42: https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/ | why: stage: late-stage; funding: raises

@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-19",
-  "scanned": 706,
-  "survived": 367,
+  "scanned": 1058,
+  "survived": 552,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/drivetrain/jobs/backend-engineer-9364134758",
@@ -526,6 +526,200 @@
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511",
+      "grade": "C",
+      "score": 55,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Backend Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/backend-engineer-958846511?utm_source=api",
+      "posted": "2026-12-19T05:20:30.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Backend-Engineering",
+        "Backend-Infrastructure-Engineer",
+        "Backend-Systems-Engineer",
+        "Backend-Services-Engineer",
+        "Product-Backend-Engineer",
+        "Backend-Platform-Engineer",
+        "Backend-Design-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "fastapi",
+          "postgresql",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "mongodb",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, fastapi, postgresql, docker",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Aqilea",
+      "title": "AI Driven Creative Engineer",
+      "url": "https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api",
+      "posted": "2026-12-19T02:50:53.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Generative-AI-Engineer",
+        "Creative-Technologist",
+        "Machine-Learning-Engineer",
+        "AI-Workflow-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation, pipeline",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/bitwarden-senior-software-engineer-self-host-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 24,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Bitwarden",
+      "title": "Senior Software Engineer, Self-Host Orchestration",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-software-engineer-self-host-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 17:01:11 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6903/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote, U.S. <br /><strong>URL:</strong> <a href=\"https://bitwarden.com\">https://bitwarden.com</a> </p> <p>&nbsp;</p> <p>Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets management, and passwordless and passkey innovations, Bitwarden makes it easy for users to extend robust security practices across all online activities. Founded in 2016 with headquarters in Santa Barbara, California, Bitwarden is supported by a passionate global community of security experts and enthusiasts.&nbsp;</p> <p>As a Software Engineer on the Self-host Orchestration team at Bitwarden, you will directly contribute to projects that our customers use to deploy Bitwarden into their infrastructure. You’ll be a part of the team that builds and maintains the packaging, testing, and deployment for <a href=\"https://bitwarden.com/help/self-host-bitwarden/\">our self-host product</a>, including <a href=\"https://bitwarden.com/help/self-host-with-helm/\">our Helm chart project</a>. This role also offers the opportunity to interact directly with our open source community through pull request and triaging community issues.&nbsp;This is an all remote team and we are looking for a US based engineer. We don not offer sponsorship at this time</p> <p>&nbsp;</p> <p><strong>RESPONSIBILITIES</strong></p> <ul> <li> <p>Be the expert and authority on our Self-host Helm charts and our wider self-host architecture including: backend infrastructure, APIs, database, web app, and how the mobile apps, browser extensions, desktop apps, interact with self-host</p> </li> <li> <p>Build and maintain our Self-host Helm charts and self-host infrastructure, delivery pipeline, automation, SDLC and development practices.</p> </li> <li> <p>Collaborate with the rest of the team on system design for our owned tools and codebase.</p> </li> <li> <p>Collaborate closely with our Implementation Engineering and Customer Success teams to understand client needs and implement technical solutions to address them</p> </li> <li> <p>Build and maintain tools that deploy &amp; test our self-host stacks on diverse infrastructure setups</p> </li> <li> <p>Participate in hands-on development of Bitwarden products</p> </li> <li> <p>Use, maintain, and augment or AI skills and infrastructure as part of our AI-driven product delivery lifecycle.</p> </li> <li> <p>Participate in code reviews, learning and spreading technical knowledge</p> </li> <li> <p>Contribute bug fixes for issues submitted by the user community</p> </li> </ul> <p><strong>WHAT YOU BRING TO BITWARDEN</strong></p> <ul> <li> <p>High proficiency with containerization and container orchestrators, such as Kubernetes with experience with at least one cloud hosted Kubernetes service (EKS, AKS, GKE)</p> </li> <li> <p>Proficiency creating and maintaining Helm charts</p> </li> <li> <p>Experience with Argo CD, Fluxcd, or alternative GitOps delivery tools</p> </li> <li> <p>Proficiency with at least one cloud platform, Azure preferred&nbsp;</p> </li> <li> <p>Proficiency with Git and dependency management&nbsp;</p> </li> <li> <p>Experience writing code in at least one programming language, .NET or Python preferred</p> </li> <li> <p>Proficiency with Linux server administration including Nginx and Bash and/or PowerShell scripting</p> </li> <li> <p>Excellent communication skills, collaborative mindset, and a zeal for learning — your first phase will be learning everything you can from other team members and documentation</p> </li> </ul> <p><strong>NICE-TO-HAVES</strong></p> <ul> <li> <p>User of Bitwarden</p> </li> <li> <p>Startup experience</p> </li> <li> <p>Open source experience</p> </li> <li> <p>Remote work experience within an Agile sprint-based project management workflow&nbsp;</p> </li> <li> <p>Experience with CI/CD tooling such as GitHub Actions</p> </li> <li> <p>Experience self-hosting; extra points for experience self-hosting Bitwarden and/or self-hosting on Windows</p> </li> <li> <p>Experience with Ansible, Terraform, Packer, etc.</p> </li> <li> <p>Experience with Kubernetes security</p> </li> </ul> <p>&nbsp;</p> <p><strong>WHAT TO EXPECT IN THE INTERVIEW PROCESS</strong></p> <p>Selected candidates will be invited to schedule a 30-minute screening call and then progress through the following stages:&nbsp;</p> <ul> <li> <p>Interview with Hiring Manager</p> </li> <li> <p>A take-home test where you can show off your skills</p> </li> <li> <p>Interview with the Team</p> </li> <li> <p>Additional Interviews as required</p> </li> </ul> <p>&nbsp;</p> <p><strong>A FEW REASONS TO WORK WITH US</strong></p> <ul> <li> <p>Our user community loves us and we love them. Come to work each day with a sense of purpose as we bring a more secure internet experience to everyone from our friends and family to the world’s largest organizations.</p> </li> <li> <p>Become an expert. You’ll get immersed in the prominent technology markets of security and open source software.</p> </li> <li> <p>We are dedicated to building an incredible team. Work remotely with motivated and innovative team members and take part in productive and fun meetups.</p> </li> <li> <p>Learn and grow. Take on new challenges with the support of your team.</p> </li> </ul> <p>&nbsp;</p> <p>We recognize and understand that people come with a wealth of experience and talent beyond just the technical requirements of a job. If you don’t meet 100% of the qualifications for the position, you should still consider applying. Diversity of experience and skills combined with passion is a key to innovation and excellence; therefore, we encourage people from all backgrounds to apply. Please let us know if you require accommodations during the interview process.</p> <p>&nbsp;</p> <p><em>In the United States, the starting base compensation range for this role is $140,000 - $150,000. Actual compensation may vary based on level, relevant experience, and skill set as assessed in the interview process, as well as market data by location. See our careers page for a list of benefits. Please note that compensation outside the U.S. will differ based on the market.</em></p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/bitwarden-senior-software-engineer-self-host-orchestration?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/bitwarden-senior-software-engineer-self-host-orchestration?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "nginx",
+          "linux",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "senior-titled",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/senior-engineer-enterprise-engineering-governance",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Senior Engineer - Enterprise Engineering Governance",
+      "url": "https://himalayas.app/companies/tjx/jobs/senior-engineer-enterprise-engineering-governance?utm_source=api",
+      "posted": "2026-12-19T03:25:35.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Engineer",
+        "Governance-Software-Engineer",
+        "DevOps-Engineer",
+        "Enterprise-Architect",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/modern-health-staff-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 7,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Modern Health",
+      "title": "Staff Analytics Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/modern-health-staff-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 17:01:09 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6902/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - US </p> <div><p><strong><span>Modern Health&nbsp;</span></strong></p> <p><a href=\"https://www.modernhealth.com/\">Modern Health</a> is a mental health benefits platform for employers. We are the first global mental health solution to offer employees access to one-on-one, group, and self-serve digital resources for their emotional, professional, social, financial, and physical well-being needs—all within a single platform. Whether someone wants to proactively manage stress or treat depression, Modern Health guides people to the right care at the right time. We empower companies to help <em>all</em> their employees be the best version of themselves, and believe in meeting people wherever they are in their mental health journey.</p> <p>Modern Health is backed by investors like Kleiner Perkins, Founders Fund, John Doerr, Y Combinator, and Battery Ventures and raised more than $170 million in less than two years, making Modern Health the fastest entirely female-founded company in the U.S. to reach Unicorn status.</p> <p>More about our culture and what you can expect when you join the team:</p> <ul> <li><strong>“It Takes a Village” culture</strong>. Modern Health has a unique and unabashed culture centered around high empathy and high accountability - with a drive to win. We are energized by bringing together the best talent in the industry to achieve audacious goals focused on making mental health a strength and priority for all.</li> <li><strong>We have an obsession to win. </strong>We are highly ambitious and passionate about the work that we do.&nbsp; We take pride in delivering excellence and our personal best and we continuously innovate to uniquely solve our customers’ needs.&nbsp;</li> <li><strong>We are accountable and can rely on each other.</strong> We are a team and hold ourselves and each other accountable. We believe in transparent communication and continuous feedback to foster a culture of trust, reliability, and growth.&nbsp;</li> <li><strong>We demonstrate empathy.</strong> We have a supportive and diverse culture where we bolster and uplift each other as we pursue our lofty goals. We encourage selflessness and a willingness to support others, fostering a collaborative and respectful environment.&nbsp;</li> <li><strong>We exhibit a bias towards action.</strong> This is a fast-paced environment. We jump into problems and initiate solutions. We empower our people to make decisions and experiment, iterate, and repeat until we get it right.&nbsp;</li> </ul> <p>Modern Health is a fully remote workforce and a hyper-growth company that is often recognized for its excellence, winning awards such as <a href=\"https://www.prnewswire.com/news-releases/modern-health-named-to-fast-companys-annual-list-of-the-worlds-most-innovative-companies-for-2023-301761291.html\">World’s Most Innovative Companies</a> of 2023 by Fast Company, <a href=\"https://thebusinessreport.com/the-top-25-companies-of-san-francisco-for-2023/\">Top 25 Companies of San Francisco 2023</a>, and <a href=\"https://www.prnewswire.com/news-releases/archetype-and-welcoa-announce-winners-of-the-2023-well-being-trailblazer-awards-301880865.html\">2023 Well-Being Trailblazer Award</a>. To protect our culture and help our team stay connected, we require overlapping hours for everyone. While many roles may function from anywhere in the world—see individual job listing for more—US based team members who live outside the Pacific time zone are expected to work at least six hours between 8 am and 5 pm Pacific time each workday.</p> <p>We are looking for driven, creative, and passionate individuals to join in our mission. An inclusive and diverse culture are key components of mental well-being in the workplace, and that starts with how we build our own team. If you're excited about a role, we'd love to hear from you!</p></div><h3>Role summary</h3> <p>Modern Health is hiring a Staff Analytics Engineer to help shape our modeled data layer and partner with Product and Engineering on how our products are measured. You'll lead projects across our dbt project, backend service migrations, and product event instrumentation in Mixpanel, and raise the bar on data modeling for the whole team. You'll be a full member of a small analytics team that shares modeling, ad-hoc requests, on-call, and reporting. You'll report to the Manager, Data Analytics, and work closely with Data Engineering, Product, and Engineering.</p> <h3>What you'll do</h3> <ul> <li>Build and review dbt models with the team — design, tests, documentation, deprecation of legacy tables, and the Looker Explores built on them — and help set the modeling conventions the team works to.</li> <li>Lead the Analytics side of backend service migrations: review schemas and requests for comment (RFCs, Engineering's design docs) with Engineering before they ship, define what must land in Snowflake, plan the modeling with the team, and keep internal and client-facing reporting continuous through cutover.</li> <li>Lead product event instrumentation work in Mixpanel: maintain the event lexicon, write tracking requirements for new surfaces, quality-check shipped events, and build the dbt models that bring Mixpanel and Iterable data into governed Looker reporting.</li> <li>Partner with product and engineering teams: attend syncs, shape measurement and tracking design before build, and deliver launch reporting on governed marts rather than one-off dashboards.</li> <li>Make the modeled layer readable by people and AI tools alike: certified metric definitions in our semantic layer, complete dbt documentation, and the generated documentation and context layer that agents and Glean read from.</li> <li>Drive the staging layer, data quality tests, and continuous integration (CI) enforcement in the dbt repo, partnering with Data Engineering where the work crosses into ingestion and platform.</li> <li>Build and formalize AI-assisted development workflows for the team, and use them as the default way of working.</li> <li>Share the team's ad-hoc intake and on-call rotation, and take analysis and reporting requests outside modeling when the team needs it.</li> <li>Mentor the team on data modeling and SQL.</li> </ul> <h3>What you'll bring (Requirements):</h3> <ul> <li>8+ years in analytics engineering, product analytics, or data engineering roles with substantial hands-on modeling experience.</li> <li>Expert SQL and production dbt: incremental models, tests, documentation, CI, and performance at Snowflake-scale event volume.</li> <li>Hands-on experience designing product event instrumentation (Mixpanel, Amplitude, Segment, or equivalent).</li> <li>Experience modeling data through a backend service or schema migration while keeping downstream reporting continuous.</li> <li>Semantic-layer modeling (Snowflake Semantic Views, LookML, dbt Semantic Layer, or similar).</li> <li>Demonstrated product and stakeholder sense: able to sit in a product sync, shape how a feature is measured before it is built, and explain tradeoffs to product managers and engineers.</li> <li>Comfortable picking up an unfamiliar business area — billing, eligibility, client reporting — and delivering without close direction.</li> <li>Git-based workflow, code review, and comfort reading application code to understand source data.</li> <li>Experience mentoring analysts or engineers.</li> <li>Immigration sponsorship is not available for this position. Applicants must be able to maintain work authorization for the duration of employment without employer sponsorship or employer-provided training plans or attestations (including, for example, the Form I-983 required for STEM OPT).&nbsp;</li> </ul> <p><strong>Nice to have:</strong> prior ownership of an event lexicon or taxonomy and quality checks of shipped events; Fivetran or similar ingestion tooling; Prefect or Airflow; Iterable or other marketing-automation data; experimentation design and analysis; healthcare and protected health information (PHI) handling; prior work building with AI coding assistants.</p> <p>&nbsp;</p><div><div><div><hr> <p><span><strong>Equal Pay for Equal Work Act Information</strong></span></p> <p><span>Please refer to the ranges below to find the starting annual pay range for individuals applying to work remotely from the following locations for this role.</span></p> <ul> <li><span>Zone 1: San Francisco Bay Area and New York City Metro</span></li> <li><span>Zone 2: All other California locations and Seattle, WA</span></li> <li><span>Zone 3: All other New York locations, All other Washington locations, Washington DC, Austin,</span><br><span>TX, CT, IL, MA, NH, NJ, OR, RI, VT</span></li> <li><span>Zone 4: All other Texas locations, AL, AK, AZ, AR, CO, DE, FL, GA, HI, ID, IN, IA, KS, KY, LA, ME, MD, MI, MN, MS, MO, MT, NE, NV, NM, NC, ND, OH, OK, PA, SC, SD, TN, UT, VA, WV, WI, WY</span></li> </ul> <p><span>Compensation for the role will depend on a number of factors, including a candidate's qualifications, skills, competencies, and experience and may fall outside of the range shown. Ranges are not necessarily indicative of the associated starting pay range in other locations. Full-time employees are also eligible for Modern Health's equity program and incredible benefits package. See <a href=\"https://www.modernhealth.com/careers\">our Careers page</a> for more information.</span></p> <p><span>Depending on the scope of the role, some ranges are indicative of On Target Earnings (OTE) and includes both base pay and commission at 100% achievement of established targets.</span></p></div><div>Zone 1 Base Pay</div><div><span>$160,700</span><span>—</span><span>$189,000 USD</span></div></div><div><div>Zone 2 Base Pay</div><div><span>$160,650</span><span>—</span><span>$189,000 USD</span></div></div><div><div>Zone 3 Base Pay</div><div><span>$144,630</span><span>—</span><span>$170,100 USD</span></div></div><div><div>Zone 4 Base Pay</div><div><span>$136,595</span><span>—</span><span>$160,650 USD</span></div></div></div><div><p><span><em>Below, we are asking you to complete identity information for the Equal Employment Opportunity Commission (EEOC). While we are required by law to ask these questions in the format provided by the EEOC, at Modern Health we know that gender is not binary, and we recognize that these categories do not reflect our employees' full range of identities.</em></span></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/modern-health-staff-analytics-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/modern-health-staff-analytics-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "remote worldwide"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "backend",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, backend, platform",
+        "Staff-level title",
+        "reachable: remote worldwide"
       ]
     }
   ]

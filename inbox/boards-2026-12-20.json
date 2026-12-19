@@ -1,0 +1,263 @@
+{
+  "pulled": "2026-12-20",
+  "scanned": 351,
+  "survived": 182,
+  "hits": [
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "B",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Ritual",
+      "title": "Ecosystem Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 18:31:41 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role</h4> <p>As an Ecosystem Engineer at Ritual, you will be at the forefront of emerging AI and blockchain technologies, building compelling proof-of-concepts that showcase Ritual's capabilities. You'll identify and leverage cutting-edge frameworks and tools—particularly in autonomous agents, AI infrastructure, and cross-chain interactions—to demonstrate what's possible with Ritual's platform. Your work will directly inspire and enable developers to build the next generation of AI-native blockchain applications.</p> <ul> <li>Drive and own ecosystem growth experiments to optimize developer onboarding and product adoption</li> <li>Track and deeply understand emerging technologies at the intersection of AI and blockchain, particularly in areas like autonomous agents, AI orchestration, and decentralized compute</li> <li>Build exciting proof-of-concepts that demonstrate Ritual's capabilities using the latest frameworks and tools</li> <li>Rapidly prototype and validate new integration patterns as novel AI + blockchain technologies emerge</li> <li>Create reference implementations that showcase how developers can leverage Ritual's infrastructure</li> <li>Drive technical partnerships by building demos that highlight unique integration possibilities</li> <li>Develop sample applications and tutorials that make it easy for partners to get started</li> <li>Maintain a deep understanding of the developer ecosystem's needs and emerging use cases</li> <li>Create technical content and resources to educate developers about Ritual's capabilities</li> </ul> <h4>About you</h4> <ul> <li>Strong engineering foundation with expertise in TypeScript and/or Python</li> <li>Demonstrated ability to rapidly prototype and validate new technologies</li> <li>Deep understanding of the AI + blockchain ecosystem and emerging frameworks</li> <li>Experience building with autonomous agent frameworks and AI orchestration tools</li> <li>Hands-on experience with Solidity and EVM smart contract development</li> <li>Proficiency with web3 development tools and libraries (Ethers, Viem, Foundry, etc.)</li> <li>Strong product intuition and ability to identify compelling use cases</li> <li>Experience building and shipping user-facing products with demonstrable impact</li> <li>Excellent written and verbal communication skills</li> <li>Ability to work autonomously while collaborating effectively across teams</li> <li>Passion for staying current with bleeding-edge technology trends</li> <li>Ability to act quickly under high pressure scenarios and context switch at a high frequency</li> <li>A high level of end-to-end ownership and self-direction, with excellent communication skills</li> <li>Hungry, high-energy and ability to work within and meet deadlines in a fast-paced environment</li> </ul> <h4>Nice to have</h4> <ul> <li>Background in developer relations or developer advocacy</li> <li>Track record of contributing to or maintaining open-source projects</li> <li>Experience with infrastructure-as-code (Terraform, CloudFormation)</li> <li>Understanding of distributed systems and blockchain architecture</li> <li>Previous experience at a web3 company</li> <li>Experience with data analysis and experimentation frameworks</li> <li>History of successful technical content creation</li> </ul> <h4>Why join us&nbsp;</h4> <ul> <li>Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure&nbsp;</li> <li>Highly competitive compensation package, including annual discretionary bonus &amp; optimized tax structure compared to the vast majority of web3 startups</li> <li>Top 1% of benefits across the web3 startup space</li> <li>100% of premiums covered on highest quality healthcare&nbsp;</li> <li>Aggressive company 401k match</li> <li>Fully remote and/or hybrid, up to you!</li> <li>Participate in virtual and in-person events</li> <li>Much much more!</li> </ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "rok:1139236",
+      "grade": "C",
+      "score": 53,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Motorola Solutions",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "posted": "2026-12-18T13:40:09+00:00",
+      "location": "Latin America",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "full stack",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "reachable: India-based",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "D",
+      "score": 39,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "SiteCare",
+      "title": "WordPress Developer",
+      "url": "https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 17:02:22 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6917/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States <br /><strong>URL:</strong> <a href=\"https://sitecare.com\">https://sitecare.com</a> </p> <p><strong>ROLE OVERVIEW</strong></p>&nbsp;<p>We’re looking for an experienced&nbsp;WordPress Developer&nbsp;to support ongoing development, optimization, and troubleshooting across a portfolio of complex WordPress websites.</p><p>This is a&nbsp;contract-based role, working closely with our internal team as an integrated contributor. You’ll be involved in day-to-day delivery, collaborating across functions, and helping us maintain a high standard of execution.</p>&nbsp;<p><strong>WHAT YOU’LL BE DOING</strong></p>•&nbsp;Execute scoped development tasks across multiple WordPress sites<br>•&nbsp;Build and extend custom themes, plugins, and blocks<br>•&nbsp;Troubleshoot complex issues across performance, integrations, and functionality<br>•&nbsp;Optimize sites for Core Web Vitals and overall performance<br>•&nbsp;Translate Figma designs into production-ready WordPress implementations<br>•&nbsp;Collaborate closely with account managers and other developers<br>&nbsp;<p><strong>WHAT YOU’LL NEED TO SUCCEED</strong></p><p>Core Requirements</p>•&nbsp;Strong experience with WordPress (custom themes, plugins, block editor)<br>•&nbsp;Proficiency in PHP, JavaScript (React and/or jQuery), HTML, and Sass<br>•&nbsp;Experience with WooCommerce and complex plugin ecosystems<br>•&nbsp;Strong debugging and problem-solving ability<br>•&nbsp;Experience working with Git-based workflows<p></p><p>Communication (Required)</p>•&nbsp;Excellent written and spoken English<br>•&nbsp;Ability to communicate clearly and professionally in a remote, async-first environment<br>•&nbsp;Comfortable participating in client-facing or internal discussions when needed<p></p><p>Technical Experience</p>•&nbsp;Performance optimization (Core Web Vitals)<br>•&nbsp;Familiarity with tools like Cloudflare, Nginx, MariaDB/MySQL, Redis<br>•&nbsp;Experience with build tools (NPM, Gulp, Webpack)<br>•&nbsp;Ability to work from Figma designs to production<p></p><p>Working Style</p>•&nbsp;Reliable, deadline-oriented execution<br>•&nbsp;Comfortable working across multiple tasks and priorities<br>•&nbsp;Able to collaborate as part of a distributed team<br>&nbsp;<p><strong>WHAT YOUR DAY LOOKS LIKE</strong></p>•&nbsp;Working through 1–4 tasks per day depending on complexity<br>•&nbsp;Collaborating with team members across Slack, ClickUp, and Zoom<br>•&nbsp;Contributing to ongoing client work across a range of industries and use cases<br>•&nbsp;Solving technical challenges with a focus on quality and maintainability<br>&nbsp;<p><strong>TOOLS &amp; TECHNOLOGY</strong></p>•&nbsp;JavaScript (React, jQuery), PHP, Sass<br>•&nbsp;WordPress (Gutenberg, ACF, Elementor, WooCommerce)<br>•&nbsp;NPM, Gulp, Webpack<br>•&nbsp;Git (Gitflow workflows)<br>•&nbsp;Cloudflare, MariaDB/MySQL, Nginx/Apache, Redis<br>&nbsp;<p><strong>ENGAGEMENT &amp; COMPENSATION</strong></p>•&nbsp;Contract-based engagement with consistent, ongoing work<br>•&nbsp;Competitive hourly or project-based compensation<br>•&nbsp;$2,000 equipment stipend at start, with periodic refresh opportunities<br>•&nbsp;Flexible working schedule with expected overlap for collaboration<br>•&nbsp;Paid time off supported within the engagement model<br>&nbsp;<p><strong>WHO THIS ROLE IS FOR</strong></p>•&nbsp;Experienced WordPress developers who enjoy hands-on execution<br>•&nbsp;Developers comfortable working as part of a structured, high-performing team<br>•&nbsp;Individuals who value autonomy while contributing to a shared standard<br>&nbsp;<p>If you take pride in your work, communicate clearly, and enjoy solving real-world problems in WordPress, we’d like to hear from you.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "redis"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "cloudflare",
+          "nginx",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: redis",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Tebra",
+      "title": "Staff Software Engineer, AI Engineering",
+      "url": "https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "posted": "Sat, 21 Nov 2026 06:02:13 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7555/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States - Remote </p> <div class=\"content-intro\"><p>Tebra only initiates contact with candidates via email from an official Tebra email address (@<a class=\"c-link\" href=\"http://tebra.com/\">tebra.com</a>, @<a class=\"c-link\" href=\"http://patientpop.com/\">patientpop.com</a>, or @<a class=\"c-link\" href=\"http://kareo.com/\">kareo.com</a>) or through our applicant tracking system, Greenhouse.&nbsp;We will only ask you to provide sensitive personal information through our official application portal — not via social media or text message. We do not conduct interviews via instant messaging.</p></div><h1>About the Role</h1> <p>The Revenue Cycle Management (RCM) team is seeking a Staff Software Engineer to lead the design, development, and adoption of AI-native capabilities across our billing and revenue cycle platform.</p> <p>This role combines deep software engineering expertise with hands-on experience building production AI systems. You will help transform how healthcare organizations manage billing, payments, claims, and operational workflows by applying Large Language Models (LLMs), intelligent automation, retrieval systems, and agentic AI architectures to solve real-world business problems.</p> <p>As a senior individual contributor, you will operate at the intersection of platform architecture, AI systems engineering, and business transformation. You will influence technical strategy across teams, design reusable AI capabilities, and establish engineering standards for building reliable, secure, and scalable AI-powered systems.</p> <p>Your impact will come through technical leadership, architectural ownership, hands-on implementation, and your ability to translate complex business challenges into intelligent software solutions that deliver measurable outcomes.</p> <h1>Your Area of Focus</h1> <ul> <li>Identify and implement practical opportunities to <strong>embed AI into backend services</strong> and business workflows where it can <strong>improve efficiency, accuracy, or decision support</strong>.</li> <li>Design and <strong>build production-ready AI-enabled services</strong> that combine application logic, APIs, and AI models to support real customer and operational use cases.</li> <li><strong>Integrate LLMs, ML models, and external AI services</strong> into existing systems using strong engineering patterns for reliability, observability, and maintainability.</li> <li>Build workflows that use AI in a bounded, auditable way, with <strong>clear fallback behavior, evaluation, and human review</strong> where appropriate.</li> <li>Partner with product, design, data, and operational teams to <strong>turn workflow pain points</strong> into scalable software <strong>solutions with measurable impact</strong>.</li> <li>Lead Software Development: Design, develop, test, and deploy scalable and maintainable software applications using Spring Boot, Java, React, and cloud technologies.</li> <li>Architect and Design: Collaborate with product managers, designers, and cross-functional teams to architect robust and scalable solutions that meet business requirements. Provide input into the technical direction of the team and product.</li> <li>Cloud Technology Expertise: Leverage experience with cloud platforms (AWS, Azure, Google Cloud, etc.) to design cloud-native applications. Ensure that applications are optimized for scalability, reliability, and cost-efficiency in a cloud environment.</li> <li>Code Reviews &amp; Mentorship: Conduct thorough code reviews, ensuring that the team adheres to best practices for clean, maintainable, and efficient code. Mentor junior and mid-level engineers, fostering a culture of continuous learning and improvement.</li> <li>Collaboration and Communication: Work closely with product and design teams to define requirements, deliver timely solutions, and provide technical expertise throughout the product lifecycle.</li> <li>Performance and Optimization: Monitor and optimize the performance of applications. Identify bottlenecks and implement performance improvements across both frontend (React) and backend (Java/Spring Boot) layers.</li> <li>Agile Development: Participate in Agile development processes, including sprint planning, daily standups, retrospectives, and backlog grooming. Contribute to defining and prioritizing work within the team.</li> <li>Stay Current: Continuously research and apply emerging technologies and industry best practices to improve the development process and product quality.</li> </ul> <h1>Your Professional Qualifications</h1> <ul> <li>Experience &amp; Seniority: 8+ years of professional software engineering experience building scalable distributed systems, with a track record of driving technical direction and architecture decisions without formal authority.</li> <li>Core Technical Stack: Absolute mastery of Java, Spring Boot, and Python for developing secure, high-throughput, cloud-native backend systems (AWS, Azure, or GCP).</li> <li>Production AI Experience: 2–3+ years of hands-on experience designing, shipping, and maintaining production AI-enabled or AI-native applications (combining LLMs, core application logic, and business workflows).</li> <li>AI Orchestration &amp; Architecture: Practical experience with orchestration frameworks (e.g., LangChain, LangGraph, LlamaIndex, CrewAI) and a deep understanding of RAG, tool calling, prompt engineering, context/state management, and human-in-the-loop patterns.</li> <li>Systems Infrastructure &amp; Data: Strong background in distributed systems, event-driven architectures, asynchronous processing, and messaging platforms (e.g., Kafka).</li> <li>Production Safeguards &amp; MLOps: Proven experience implementing enterprise AI guardrails, including real-time observability, latency/cost monitoring, automated evaluation pipelines, and robust fallback mechanisms.</li> <li>Collaboration: Impact-driven mindset with excellent cross-functional communication skills to bridge Engineering, Product, Design, and Operations.</li> <li>Advanced Agentic AI: Experience building autonomous, multi-step agentic systems utilizing multi-tier memory networks and recursive reasoning preferred.</li> <li>Domain Expertise: Prior background in Healthcare IT, Revenue Cycle Management (RCM), billing, claims processing, fintech, or similarly regulated, high-compliance transaction environments preferred.</li> <li>Deep Data Retrieval: Hands-on experience with vector databases, semantic search architectures, and enterprise knowledge graph construction preferred.</li> <li>Advanced ML Tooling: Exposure to PyTorch, Hugging Face Transformers, custom embedding models, fine-tuning methodologies, or model serving optimization.</li> <li>Leadership Pedigree: Past experience serving as a Founding Engineer, Principal Architect, or early-stage platform lead driving organization-wide AI/ML adoption frameworks preferred.</li> </ul> <p><strong><em>(For Recruiter use only)</em></strong><strong> #LI-SS1 #LI-Remote</strong></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>We are dedicated to attracting and retaining top talent with competitive and fair compensation. For this position, this range reflects our Zone 1 (National Average) pay band. Your specific compensation is thoughtfully determined by your experience, qualifications, the specific requirements of the role, and your Geo Zone. Our geo-zone system ensures your pay is competitive for your location, recognizing varying costs of labor across regions.</p> <p>Our four geo zones are designed to reflect this:<br>Zone 1: National Average<br>Zone 2: Moderately Higher Cost Regions<br>Zone 3: High-Cost Regions<br>Zone 4: Lower-Cost Regions</p> <p>Beyond base compensation, Tebra offers eligible employees the opportunity for variable pay and a robust benefits package, reflecting our commitment to your overall well-being. In compliance with California pay transparency laws, the specific compensation range applicable to your Geo Zone will be shared during your initial talent screen.</p></div><div class=\"title\">Zone 1 (National Average)</div><div class=\"pay-range\"><span>$216,000</span><span class=\"divider\">—</span><span>$224,250 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p> <h1>About Tebra</h1> <p>Tebra is the only all-in-one EHR+ platform built exclusively for independent healthcare practices. Designed to replace the clunky, fragmented tools built for corporate systems, Tebra connects EHR software, billing, automation, telehealth solution, and marketing — so providers can spend less time on admin and more time with patients. More than 42,000 private practices trust Tebra to streamline operations, increase revenue, and reduce burnout — helping clinicians leave work on time and rediscover their purpose. Learn more at&nbsp;<a href=\"http://www.tebra.com/\">www.tebra.com</a>.</p> <h1>Our Values</h1> <h2>Start with the Customer&nbsp;</h2> <p>We get to know our customers - and their patients - and look at the world through their lens.</p> <h2>Keep It Simple</h2> <p>Healthcare is too complex. We aim to simplify it for everyone.</p> <h2>Stay Entrepreneurial&nbsp;</h2> <p>We reject the status quo and solve problems with creativity, perseverance, and a bias to action.</p> <h2>Better Together</h2> <p>We are diverse, humble, and collaborative. We put the team first and win together.</p> <h2>Celebrate Success</h2> <p>Life is short and joy is underrated. We take time to have fun and celebrate success.</p> <h1>Perks &amp; Benefits&nbsp;</h1> <p>United States: In addition to our healthcare benefits, we also offer amazing perks! Need work from home basics? We offer a discount through Dell! We also offer a number of resources to help you keep your mind and body healthy. Check out Gympass for a great workout, or TelusEmployee Assistance Program to find mental health resources, along with other resources for everyday occurrences.</p> <p>Costa Rica: To assist with all of life’s needs, Tebra also offers a wellness and childcare subsidy and a University/Education discount! We also offer a number of resources to help you keep your mind and body healthy. Check out Gympass for access to health and fitness apps, or Telus Employee Assistance Program to find mental health resources, along with other resources for everyday occurrences.</p> <h1>Compliance &amp; Privacy Disclosures</h1> <p><em><span>NOTE: Tebra is an equal opportunity employer. All applicants will be considered for employment without attention to age, race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.</span></em></p> <p><em><span>California residents who apply or are recruited for a job with us: please carefully review our California-specific Privacy Notice under the California Consumer Protection Act here: <a href=\"https://www.tebra.com/privacy-policy/california-supplemental-notice/\">https://www.tebra.com/privacy-policy/california-supplemental-notice/</a></span></em></p> <p><em><span>If you would like to report a fraudulent Tebra job posting, please contact us at&nbsp;<a class=\"c-link\" href=\"mailto:talentacquisition@tebra.com\">talentacquisition@tebra.com</a>&nbsp;and consider reporting your experience to the FBI's Internet Crime Complaint Center or the Better Business Bureau to help keep others safe online, too.</span></em></p> <p></p> <p><em>As part of our commitment to a fair and efficient hiring process, Tebra utilizes Greenhouse Notetaker, Greenhouse's native interview intelligence tool, for our phone and video screenings. This technology records and transcribes interviews to help us ensure consistency, reduce bias, and make more informed hiring decisions. By applying for this position, you acknowledge that your interview may be recorded.</em></p> <p></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs\">https://weworkremotely.com/remote-jobs/tebra-staff-software-engineer-ai-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kafka",
+          "llm",
+          "rag",
+          "founding engineer"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "real-time",
+          "automation",
+          "pipeline",
+          "agentic",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kafka, llm, rag",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "Staff-level title",
+        "2+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/pearson/jobs/senior-quality-assurance-engineer-5075179395",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Pearson",
+      "title": "Senior Quality Assurance Engineer",
+      "url": "https://himalayas.app/companies/pearson/jobs/senior-quality-assurance-engineer-5075179395?utm_source=api",
+      "posted": "2026-12-19T12:51:53.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Quality-Assurance-Engineer",
+        "Quality-Engineer",
+        "Software-Test-Engineer",
+        "Automation-Testing"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/moneygram/jobs/sr-software-engineer-qa-automation",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "MoneyGram",
+      "title": "Sr Software Engineer - QA Automation",
+      "url": "https://himalayas.app/companies/moneygram/jobs/sr-software-engineer-qa-automation?utm_source=api",
+      "posted": "2026-12-19T14:41:34.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "QA-Automation-Engineer",
+        "Automation-Testing",
+        "Quality-Engineering",
+        "Salesforce-QA-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -31,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Siemens",
+      "title": "Global Deal Enablement Architect",
+      "url": "https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 20 Nov 2026 17:01:41 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6915/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United Kingdom <br /><strong>URL:</strong> <a href=\"http://www.siemens.com\">http://www.siemens.com</a> </p> <div> <div> <div> <div> <div><div><p>Siemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in our daily lives are being conceived and manufactured using our Product Lifecycle Management (PLM) software.</p><span></span></div><div><p></p><p><br></p><p><strong>Position Overview:</strong></p><p>Siemens is a global technology powerhouse focusing on the areas of intelligent infrastructure, automation, and digitalization. Within Global Sales Excellence (GSE) HQ, our mission is to empower our sales and commercial teams with world-class operational frameworks, deal enablement structures, and streamlined processes. We champion operational excellence, ensuring that complex commercial strategies translate into clear, scalable, and frictionless execution for our teams and customers.</p><p></p><p><br></p><p>We are currently seeking a Deal Enablement Architect for the commercial and operational frameworks that enable products, business models and cross-business opportunities to be sold consistently, efficiently and at scale. The GSE HQ Deal Enablement Architect owns the design and evolution of the business-facing elements of the Global Deal Enablement Operating Model.</p><p><br></p><p>The role connects Product, Strategy, Pricing, Finance, Sales and operational stakeholders to translate commercial strategy into clear and practical guidance for the field. Its purpose is to ensure that Deal Guidelines, new products, new business models and cross-business propositions are designed for execution, with clear parameters, watch-outs and escalation pathways. The role challenges complexity at source and ensures lessons from execution are continuously fed back into better guidance and commercial design.</p><p></p><p><br></p><p><strong>Key Responsibilities:</strong></p><p></p><p>1. Deal Guidelines Architecture</p><ul><li>Own providing Finance Enablement and Governance perspectives into the global architecture and lifecycle of Deal Guidelines.</li><li>Define the framework, structure and governance for global Deal Guidelines.</li><li>Translate commercial, financial, contractual and operational requirements into simple, actionable seller guidance.</li><li>Drive continuous simplification and rationalization of guidelines.</li><li>Define mechanisms to measure adoption, effectiveness and usability.</li><li>Analyze recurring questions, exceptions and escalations to identify remediation opportunities.</li><li>Convert repeatable expert judgement into clear rules and guidance.</li><li>Ensure changes in strategy, products or business models are reflected in Deal Guidelines.</li><li>Drive the principle that standard business should not require expert interpretation</li></ul><p></p><p>2. Product Introduction Alignment</p><ul><li>Establish Deal Enablement readiness as an integral component of product introduction.</li><li>Work across Product Segments, Strategy, Pricing, Finance and Operations to define:</li><li>How the product should be sold</li><li>Standard commercial parameters</li><li>Pricing and packaging considerations</li><li>Contracting and quoting implications</li><li>Permitted and non-standard scenarios</li><li>Known watch-outs</li><li>Required guidance</li><li>Exception and escalation routes</li><li>Challenge upstream product or commercial design where unnecessary complexity will create downstream seller friction or manual intervention.</li></ul><p></p><p>3. New Business Model Readiness</p><ul><li>Own Deal Enablement readiness for new and evolving commercial models.</li><li>Assess the impact of new business models on deal execution.</li><li>Identify gaps across commercial policy, pricing, processes, contracting, finance and operations.</li><li>Develop practical guidelines for new commercial structures.</li><li>Define boundaries between standard, guided and exception business.</li><li>Support initial transactions and capture lessons from early adoption.</li><li>Convert early-stage learning into repeatable guidance.</li><li>Avoid temporary workarounds becoming permanent complexity.</li></ul><p></p><p>4. Cross-Business Collaboration</p><ul><li>Develop scalable Deal Enablement concepts for opportunities spanning multiple businesses, portfolios or organizational structures, for example OneTech / OpsSW-type collaboration.</li><li>Define clear execution principles for cross-business opportunities.</li><li>Clarify commercial interfaces, responsibilities and decision points.</li><li>Identify conflicting policies or operating assumptions.</li><li>Develop reusable cross-business frameworks rather than deal-specific workarounds.</li><li>Simplify how sellers navigate organizational boundaries.</li><li>Partner with relevant business organizations to identify common models that can be standardized.</li><li>Organizational complexity should not become seller or customer complexity.</li></ul><p></p><p><br></p><p><strong>Key Deliverables:</strong></p><p>Global Deal Guideline framework</p><ul><li>Deal Guideline lifecycle and governance</li><li>Guideline adoption and effectiveness framework</li><li>Guideline simplification/remediation backlog</li><li>Product Introduction Deal Readiness framework</li><li>New Business Model readiness framework</li><li>Cross-business Deal Enablement frameworks</li><li>Commercial parameter / watch-out frameworks</li><li>Standard vs exception decision principles</li></ul><p></p><p><br></p><p><strong>Required Qualifications:</strong></p><ul><li>Bachelor’s degree in Business Administration, Finance, Operations, Engineering, or a related field (MBA or advanced degree preferred).</li><li>8+ years of progressive experience in commercial operations, deal desk leadership, sales operations, pricing strategy, commercial/contract management, or product go-to-market within a complex B2B enterprise software or technology environment.</li><li>Proven track record of designing, scaling, and governing global deal guidelines, quoting frameworks, and commercial operating models.</li><li>Exceptional ability to bridge product, strategy, pricing, finance, legal, and sales stakeholders to translate complex corporate requirements into simple, actionable field guidance.</li><li>Direct experience driving operational readiness for complex technology offerings, including SaaS, subscriptions, usage-based models, and multi-product/cross-business bundled solutions.</li><li>Strong knowledge of IFRS 15 software revenue accounting and revenue recognition requirements for software, SaaS, and related service offerings.</li><li>Demonstrated methodology for identifying and eliminating upstream operational complexity, reducing manual exceptions, and ensuring standard business requires no expert interpretation.</li><li>Experience defining frameworks to measure guideline adoption, analyzing recurring escalation patterns, and using feedback loops to continuously improve commercial design.</li><li>Highly structured thinker capable of breaking down ambiguous commercial challenges into clear parameters, watch-outs, and escalation pathways.</li><li>Outstanding ability to influence senior cross-functional leaders and drive consensus across diverse organizational silos.</li><li>Experience navigating matrixed, multinational enterprise structures and coordinating cross-business initiatives across international boundaries.</li><li>Experience working with enterprise platforms and digital technologies, including Salesforce, SAP, and AI-powered bots/agents, with the ability to leverage these tools to improve business processes, data insights, and operational efficiency.</li></ul><p></p></div><div></div><div><br></div><div><div><strong>Compensation &amp; Benefits:</strong></div><div>The salary range for this position is 109,100-185,600 GBP annually, and this role is eligible to earn incentive compensation. The actual compensation offered is based on the successful candidate's job-related skills, experience, and relevant education/training. Siemens offers health and wellness benefits to employees; you can access the benefits available in your country via the link: https://jobs.sw.siemens.com/benefits/</div></div><div><br></div><div><br></div><div><strong>Why us?&nbsp;</strong></div><div>Working at Siemens Software means flexibility - Choosing between working at home and the office at other times is the norm here. We offer great benefits and rewards, as you'd expect from a world leader in industrial software.&nbsp;</div><div><br></div><div>A collection of over 377,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we welcome applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit, and business need. Bring your curiosity and creativity and help us shape tomorrow!&nbsp;</div><div><br></div><div><br></div><div>Siemens Software. Transform the Everyday</div><div><br></div><div></div><div></div></div><div> </div> </div> </div> </div> </div> <div> <div> <div> <div> Job ID </div> <div> 529952 </div> </div> <div> <div> Posted since </div> <div> 18-Nov-2026 </div> </div> <div> <div> Organization </div> <div> Digital Industries </div> </div> <div> <div> Field of work </div> <div> Finance </div> </div> <div> <div> Company </div> <div> Siemens Industry Software Limited </div> </div> <div> <div> Experience level </div> <div> Experienced Professional </div> </div> <div> <div> Job type </div> <div> Full-time </div> </div> <div> <div> Work mode </div> <div> Remote only </div> </div> <div> <div> Employment type </div> <div> Permanent </div> </div> <div> <div> Any Siemens location in </div> <div> <ul> <li> United Kingdom </li> </ul> </div> </div> </div> </div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/siemens-global-deal-enablement-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, automation",
+        "Architect-level title",
+        "8+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    }
+  ]
+}

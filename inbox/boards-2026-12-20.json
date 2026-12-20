@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-20",
-  "scanned": 351,
-  "survived": 182,
+  "scanned": 705,
+  "survived": 365,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -257,6 +257,524 @@
         "Architect-level title",
         "8+ years stated",
         "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "Gen AI Engineer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer?utm_source=api",
+      "posted": "2026-12-19T23:43:58.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Generative-AI-Engineer",
+        "GenAI-Software-Engineer",
+        "Gen-AI-Architect",
+        "Cloud-GenAI-Engineer",
+        "Azure-GenAI-Engineer",
+        "GenAI-Engineering",
+        "Engineering-GenAI",
+        "AI-GenAI-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres",
+          "llm",
+          "playwright"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgres, llm, playwright",
+        "story fit: Hireflow/klimb.io AI metering (llm, playwright)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer",
+      "grade": "B",
+      "score": 73,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "Fresher AI Developer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api",
+      "posted": "2026-12-19T23:43:56.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Developer",
+        "AI-Engineer",
+        "Machine-Learning-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres",
+          "llm",
+          "playwright"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "automation",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgres, llm, playwright",
+        "story fit: Hireflow/klimb.io AI metering (llm, playwright)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior",
+      "grade": "B",
+      "score": 68,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+      "title": "Product Security Engineer - Junior+",
+      "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+      "posted": "2026-12-19T19:39:25.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Product-Security-Engineer",
+        "Application-Security-Engineer",
+        "Security-Engineer",
+        "Mobile-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "junior/new-grad seat",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "Node.js Developer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
+      "posted": "2026-12-19T23:43:58.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "NodeJS-Developer",
+        "Node-Developer",
+        "Node.Js-Engineer",
+        "Node.Js-Development",
+        "Node.Js-Full-Stack-Developer",
+        "Express.Js-Developer",
+        "Backend-Engineer",
+        "API-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "nodejs",
+          "express.js",
+          "typescript",
+          "postgres",
+          "redis",
+          "docker"
+        ],
+        "weak": [
+          "node",
+          "linux",
+          "full-stack",
+          "backend",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, nodejs, express.js, typescript",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "React Full Stack Developer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer?utm_source=api",
+      "posted": "2026-12-19T23:43:57.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Developer-React-Node.Js",
+        "Full-Stack-Developer-(JavaScript-React-Node.Js)",
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer-React-Node.Js",
+        "Developer",
+        "Full-Stack-Engineer",
+        "React-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "postgres",
+          "redis"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "javascript",
+          "cloudflare",
+          "full-stack",
+          "full stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, postgres, redis",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "Fresher Back End Developer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api",
+      "posted": "2026-12-19T23:43:57.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Backend-Web-Developer",
+        "Entry-Level-Backend-Software-Engineer",
+        "Junior-Backend-Software-Engineer",
+        "Backend-Development"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres",
+          "redis",
+          "docker"
+        ],
+        "weak": [
+          "node",
+          "linux",
+          "backend",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgres, redis, docker",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/fresher-software-developer",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "Fresher Software Developer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/fresher-software-developer?utm_source=api",
+      "posted": "2026-12-19T23:43:56.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Software-Development",
+        "Entry-Level-Software-Development-Jobs",
+        "Software-Engineer",
+        "Software-Trainee",
+        "Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "postgres"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "javascript",
+          "full stack",
+          "backend",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: typescript, postgres",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rezifi/jobs/frontend-web-developer",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rezifi",
+      "title": "Frontend Web Developer",
+      "url": "https://himalayas.app/companies/rezifi/jobs/frontend-web-developer?utm_source=api",
+      "posted": "2026-12-19T23:43:57.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Web-Development",
+        "Web-Frontend-Engineer",
+        "Frontend-Web-Software-Engineer",
+        "Frontend-React-Developer",
+        "Frontend-Development",
+        "React-Frontend-Developer",
+        "UI-Frontend-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/senior-ii-systems-support-engineer-lead-7164400715",
+      "grade": "F",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Senior II Systems Support Engineer Lead",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-ii-systems-support-engineer-lead-7164400715?utm_source=api",
+      "posted": "2026-12-19T19:45:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Systems-Support-Engineer",
+        "IT-Support-Engineer",
+        "Application-Support-Engineer",
+        "Oracle-Engineer",
+        "Systems-Support-Lead"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/senior-systems-support-engineer",
+      "grade": "F",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Senior Systems Support Engineer",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-systems-support-engineer?utm_source=api",
+      "posted": "2026-12-19T19:44:47.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Systems-Support-Engineer",
+        "IT-Support-Engineer",
+        "Oracle-Systems-Support-Engineer",
+        "Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
+      "grade": "C",
+      "score": 47,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SAI Group Ltd",
+      "title": "AI Engineer (Computer Vision)",
+      "url": "https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision?utm_source=api",
+      "posted": "2026-12-20T00:43:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineer",
+        "Computer-Vision-Engineer",
+        "Machine-Learning-Engineer",
+        "Deep-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): python, platform",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sproutsai-inc/jobs/senior-backend-developer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "SproutsAI, Inc.",
+      "title": "Senior Backend Developer",
+      "url": "https://himalayas.app/companies/sproutsai-inc/jobs/senior-backend-developer?utm_source=api",
+      "posted": "2026-12-20T01:50:55.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "NodeJS-Developer",
+        "API-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer",
+          "node.js",
+          "nodejs",
+          "typescript",
+          "postgresql"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "mongodb",
+          "aws",
+          "ci/cd",
+          "backend",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer, node.js, nodejs, typescript",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
       ]
     }
   ]

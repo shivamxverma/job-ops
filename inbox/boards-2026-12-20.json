@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-20",
-  "scanned": 705,
-  "survived": 365,
+  "scanned": 1058,
+  "survived": 550,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -772,6 +772,235 @@
         "stack: backend developer, node.js, nodejs, typescript",
         "senior-titled",
         "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "B",
+      "score": 67,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Smartsheet",
+      "title": "Software Engineer II - Full Stack (Remote Eligible)",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Sat, 21 Nov 2026 06:02:26 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/0501/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> -REMOTE, USA- </p> <div class=\"content-intro\"><p>For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.</p></div><p>As a Software Engineer II at Smartsheet, you will help build the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor junior engineers as you grow in your own career. This role is a strong fit for someone with a couple of years of hands-on development experience who is ready to take on more ownership, sharpen their skills in cloud infrastructure, and help shape how the team uses AI tools to work smarter and faster<strong>.</strong></p> <p><strong>You Will:</strong></p> <ul> <li>Build scalable back-end services for the next generation of applications at Smartsheet (Kotlin, Java)</li> <li>Solve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes)</li> <li>Take part in code reviews and architectural discussions as you work with other software engineers and product managers</li> <li>Mentor junior engineers on code quality and other industry best practices</li> <li>Forge a strong partnership with product management and other key areas of the business</li> <li>Actively use AI tools to improve personal and team efficiency across coding, testing, design, and troubleshooting, exploring AI integration opportunities within team processes and features, and coaching others on effective AI use</li> </ul> <p><strong>You Have:</strong></p> <ul> <li>2+ years software development experience building highly scalable, highly available applications</li> <li>2+ years of programming experience with full stack technologies such Java, Kotlin or TypeScript</li> <li>2+ years of experience with cloud technologies (AWS, Azure, etc.)</li> <li>Experience developing, documenting, and supporting REST APIs</li> <li>6+ months professional experience leveraging AI to improve personal productivity in service of building complex SaaS feature sets</li> <li>A degree in Computer Science, Engineering, or a related field or equivalent practical experience</li> <li>Legally eligible to work in the U.S. on an ongoing basis</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Current US Perks &amp; Benefits:</strong></p> <ul> <li>Employer subsidized medical/vision and dental coverage for full-time employees</li> <li>401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)</li> <li>Monthly stipend to support your work and productivity</li> <li>Flexible Time Away Program, plus Sick Time Off</li> <li>US employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans</li> <li>US employees receive 12 paid holidays per year</li> <li>Up to 24 weeks of Parental Leave</li> <li>Personal paid Volunteer Day to support our community</li> <li>Opportunities for professional growth and development including access to Udemy online courses</li> <li>Company Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account</li> <li>Teleworking options from any registered location in the U.S. (role specific)</li> </ul> <p><em>Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.</em></p></div><div class=\"title\">US Base Salary Pay Range</div><div class=\"pay-range\"><span>$125,000</span><span class=\"divider\">—</span><span>$175,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p> <p><strong>Get to Know Us:</strong></p> <p>At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.</p> <p><strong>Equal Opportunity Employer:</strong></p> <p>Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.&nbsp;</p> <p>If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.</p> <p>&nbsp;</p> <p>&nbsp;</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "full-stack",
+          "full stack",
+          "platform",
+          "ai agent",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "2+ years stated",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "B",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Ritual",
+      "title": "Growth Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Sat, 21 Nov 2026 06:02:45 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role</h4> <p>As a Growth Engineer at Ritual, you will spearhead integration of Ritual’s cutting-edge AI infrastructure with partner applications and protocols, expanding the network's reach and impact. Your efforts will allow technology partners in the web3 space and beyond to take advantage of Ritual’s AI infrastructure stack, in creating novel, first-of-their-kind applications.</p> <ul> <li>Support the full-scale partner integration lifecycle: including initial scoping, product integration and development, deployment, and maintenance</li> <li>Provide technical support to partners, develop reusable best practices and standards, and work with partners to identify and build new products and usage patterns tailored to their use cases</li> <li>Extend and maintain comprehensive documentation for our integration APIs and SDKs</li> <li>Interface with various technologies, including AI/ML, distributed systems, and blockchain, to deliver robust integration solutions</li> <li>Evaluate and adopt new tooling and technologies to improve any of the functionalities detailed above</li> </ul> <h4>About you</h4> <p>This role is for you if you have:</p> <ul> <li>Expertise in blockchain engineering, particularly in forward-deployed environments; familiarity with common web3 development libraries and tooling (think, Ethers, Viem, Foundry, etc.) is a strong signal</li> <li>Well-rounded understanding of the web3 landscape; experience interacting with protocols across the stack including in DeFi, different L1/L2 environments, bridges, and more is preferred</li> <li>Strong engineering foundation; fluency in at least one of Python or TypeScript and hands-on experience working with Solidity and EVM smart contract environments as well as Unix familiarity</li> <li>Desire to dive in at the lowest level; experience to know when not to</li> <li>Strong communication and collaboration abilities; emphasis on written communication</li> </ul> <h5>Extras&nbsp;</h5> <ul> <li>Experience deploying scalable, secure, high-performance infrastructure and applications on AWS/GCP, especially using infrastructure-as-code tools like Terraform</li> <li>Past experience in contributing to or maintaining open-source projects</li> </ul> <h4>Why join us&nbsp;</h4> <ul> <li>Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure&nbsp;</li> <li>Highly competitive compensation package, including annual discretionary bonus &amp; optimized tax structure compared to the vast majority of web3 startups</li> <li>Top 1% of benefits across the web3 startup space</li> <li>100% of premiums covered on highest quality healthcare&nbsp;</li> <li>Aggressive company 401k match</li> <li>Fully remote and/or hybrid, up to you!</li> <li>Participate in virtual and in-person events</li> <li>Much much more!</li> </ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/ritual-growth-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "B",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Ritual",
+      "title": "Frontend Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Sat, 21 Nov 2026 06:02:45 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role</h4> <p>As a Frontend Engineer at Ritual, you'll build sophisticated interfaces that enable developers to interact with our AI and blockchain infrastructure, as well as rapidly build prototypes built on top of Ritual Chain. You'll create intuitive dashboards and monitoring tools that make complex distributed systems accessible and manageable, from tracking cross-chain transactions to monitoring AI compute nodes, and much more.</p> <ul> <li>Design and implement transaction monitoring interfaces that visualize the complete lifecycle across Ritual's infrastructure, including broker status, node operations, and cross-chain interactions</li> <li>Build and maintain dashboard interfaces for things like node deployment, monitoring, and management across cloud providers</li> <li>Develop web applications that enable users to provision and manage customized node infrastructure through intuitive interfaces</li> <li>Create responsive dashboards for real-time monitoring of distributed compute resources and container management</li> <li>Design and implement DeFi-style interfaces for protocol interactions, similar to DEX and vault management experiences</li> <li>Work closely with product, design, and backend teams to create seamless user experiences</li> <li>Participate in code reviews and provide constructive feedback to team members</li> <li>Writing efficient, high-quality code that maintains our high standards for user experience</li> </ul> <h4>About you</h4> <ul> <li>Robust fundamental understanding of HTML/CSS, TypeScript, and React</li> <li>Strong experience productionizing user interfaces for decentralized applications that interact directly with various EVM-based blockchains</li> <li>Strong experience with popular Web3 wallet integration libraries (wagmi, ethers, etc.) and blockchain interaction patterns</li> <li>Proven full-stack experience, with the ability to diagnose and resolve end-to-end issues independently from frontend to backend, including familiarity with API design and server-side architectures</li> <li>Proficiency with Linux and command-line environments for development and debugging</li> <li>Experience building responsive monitoring dashboards and data visualization interfaces</li> <li>Expertise in state management patterns and real-time data handling</li> <li>Strong understanding of cross-chain transaction flows and blockchain infrastructure</li> <li>Experience with modern frontend build tools and deployment pipelines</li> <li>Ability to act quickly under high pressure scenarios and context switch at a high frequency</li> <li>A high level of end-to-end ownership and self-direction, with excellent communication skills</li> <li>Hungry, high-energy and ability to work within and meet deadlines in a fast-paced environment</li> </ul> <h4>Nice to have</h4> <ul> <li>Proven track record developing multi-platform applications (web, desktop, mobile)</li> <li>Experience building interfaces for distributed systems or node management</li> <li>Background with AI/ML infrastructure monitoring and management</li> <li>Familiarity with container orchestration and cloud provider interfaces</li> <li>Experience with Electron or similar desktop application frameworks</li> <li>Knowledge of GraphQL and real-time data subscriptions</li> <li>Contributions to open-source projects in the web3 space</li> </ul> <h4>Why join us</h4> <ul> <li>Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure</li> <li>Highly competitive compensation package, including annual discretionary bonus &amp; optimized tax structure compared to the vast majority of web3 startups</li> <li>Top 1% of benefits across the web3 startup space</li> <li>100% of premiums covered on highest quality healthcare</li> <li>Aggressive company 401k match</li> <li>Fully remote and/or hybrid, up to you!</li> <li>Participate in virtual and in-person events</li> <li>Much much more!</li> </ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "linux",
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "rok:1139277",
+      "grade": "D",
+      "score": 35,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "CDW",
+      "title": "Onboarding Engineer - MEXICO",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "posted": "2026-12-19T10:20:08+00:00",
+      "location": "North America",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "devops"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, automation",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "rmv:2091138",
+      "grade": "D",
+      "score": 33,
+      "source": "remotive.com",
+      "kind": "remote",
+      "company": "Lemon.io",
+      "title": "Senior React Full-stack Developer",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "posted": "2026-12-18T17:17:18",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include APAC/Western Asia (Middle East)"
+      },
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript"
+        ],
+        "weak": [
+          "next.js",
+          "react",
+          "node",
+          "python",
+          "aws",
+          "c++",
+          "full-stack",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include APAC/Western Asia (Middle East)",
+        "posted 2d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/motive/jobs/salesforce-developer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Motive",
+      "title": "Salesforce Developer",
+      "url": "https://himalayas.app/companies/motive/jobs/salesforce-developer?utm_source=api",
+      "posted": "2026-12-20T06:01:17.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Salesforce-Developer",
+        "Salesforce-Engineer",
+        "Enterprise-Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "ci/cd",
+          "platform",
+          "automation",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, ci/cd, platform",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

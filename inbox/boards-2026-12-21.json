@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-21",
-  "scanned": 707,
-  "survived": 361,
+  "scanned": 1061,
+  "survived": 543,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -419,6 +419,220 @@
         "Staff-level title",
         "10+ years stated",
         "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india",
+      "grade": "B",
+      "score": 78,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "HypeOn AI",
+      "title": "AI Engineer Intern (India)",
+      "url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
+      "posted": "2026-12-21T08:05:33.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Engineering",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Intern",
+        "AI-Development",
+        "AI-and-Prompt-Engineering-Intern",
+        "AI-Infrastructure",
+        "AI-Data-Science",
+        "AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "fastapi",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "platform",
+          "scraping",
+          "pipeline",
+          "ai agent",
+          "remote",
+          "graduate"
+        ]
+      },
+      "why": [
+        "stack: typescript, fastapi, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/junior-devops-engineer",
+      "grade": "B",
+      "score": 66,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Junior DevOps Engineer",
+      "url": "https://himalayas.app/companies/miratech/jobs/junior-devops-engineer?utm_source=api",
+      "posted": "2026-12-21T06:42:55.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "Platform-Engineer",
+        "Site-Reliability-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "redis",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, redis, kubernetes",
+        "junior/new-grad seat",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Ritual",
+      "title": "Smart Contract Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Sun, 22 Nov 2026 18:32:04 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role</h4> <p>We are looking for an experienced smart contract engineer to join our team to help build and maintain our open-source smart contract libraries and frameworks. Working closely with product, engineering, and research, you will play a critical role in architecting and implementing the core protocol, useful libraries and tooling, and adjacent prototypes.</p> <p>We are a lean and agile organization. The ideal candidate thrives in autonomous environments, has a mastery of smart-contract engineering, and enjoys building new products from scratch.</p> <ul> <li>Building and maintaining core smart contract frameworks and libraries</li> <li>Managing smart-contract release lifecycles; from architecting to audit to post-release</li> <li>Spearheading research into novel smart contract functionality beyond the EVM</li> <li>Collaborating with a cross-functional team of engineers, designers, researchers, product managers, and operations teammates to create best-in-class products</li> </ul> <h4>About you</h4> <ul> <li>General mastery of software engineering principles</li> <li>Strong proficiency in Solidity and at least one other non-smart-contract language</li> <li>Deep understanding of the EVM and differences across L1/L2/L3 environments</li> <li>Familiarity with network node architectures (geth, reth, op-stack, orbit, etc.)</li> <li>Experience participating in past smart contract code audits (maintainer or auditor)</li> <li>Desire to dive in at the lowest level; experience to know when not to</li> <li>Strong communication and collaboration abilities; emphasis on written communication</li> </ul> <h5>Extras</h5> <ul> <li>Experience with alternative, non-EVM-based execution environments</li> <li>Past experience in contributing to or maintaining open-source projects</li> </ul> <h4>Why join us&nbsp;</h4> <ul> <li>Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure&nbsp;</li> <li>Highly competitive compensation package, including annual discretionary bonus &amp; optimized tax structure compared to the vast majority of web3 startups</li> <li>Top 1% of benefits across the web3 startup space</li> <li>100% of premiums covered on highest quality healthcare&nbsp;</li> <li>Aggressive company 401k match</li> <li>Fully remote and/or hybrid, up to you!</li> <li>Participate in virtual and in-person events</li> <li>Much much more!</li> </ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/ritual-smart-contract-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "node",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): node, full-stack, remote",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "grade": "F",
+      "score": 17,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Smartsheet",
+      "title": "Sr. Software Engineer I (Remote Eligible)",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "posted": "Sun, 22 Nov 2026 18:32:04 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/0501/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> -REMOTE, USA- </p> <div class=\"content-intro\"><p>For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.</p></div><p>Are you looking to solve challenging engineering problems impacting Enterprise customers with 10,000+ employees? How about building a platform that contributes to mission-critical projects such as launching a rover to Mars, reducing carbon footprint by launching energy-efficient warehouses, launching critical life-saving medicines in International markets, or planning a brick-and-mortar store deployment?</p> <p>The Smartsheet Portfolio Management Pillar is looking for curious and passionate Frontend and Fullstack Software Engineers. You will help us build enterprise-grade applications within the Portfolio Collaborative Work Management space, an area that grew 4x year-over-year. Our applications manages three areas that serve our customers: A feature-rich config management tool that allows power users the ability to create their business processes; A fast and reliable orchestration engine that runs millions of distributed transactions per day; A global management service that alters the attributes of Project assets and ensures the state of the Portfolio is running and updates are managed at-scale.</p> <p>Our Engineering team members are passionate about working on multiple projects using several technologies. We are a self-operating service team and use a diverse set of Frontend (JavaScript, TypeScript, React), Backend (Ruby/Java), and Cloud-native services(AWS).</p> <p>In 2005, Smartsheet was founded on the idea that teams and millions of people worldwide deserve a better way to deliver their very best work. Today, we deliver a leading cloud-based platform for work execution, empowering organizations to plan, capture, track, automate, and report on work at scale, resulting in more efficient processes and better business outcomes.</p> <p>You will report to our Sr. Manager, Engineering, and may work remotely from anywhere in the US where Smartsheet is a registered employer.</p> <p><strong>You Will:</strong></p> <ul> <li>Design, implement, and deliver production complete solutions.</li> <li>Promote best practices in Software development and Software methodologies.</li> <li>Automate repetitive tasks to increase productivity and efficiency.</li> <li>Contribute concise documentation.</li> <li>Promote Agility as much as Reliability and Scalability.</li> </ul> <p><strong>You Have:</strong></p> <ul> <li>5+ years of engineering experience in a team environment.</li> <li>3+ years of experience in service-oriented architecture, deployment systems, and cloud infrastructure.</li> <li>Proficient in at least one high-level programming language, such as Ruby, Java, Go, Python, and TypeScript.</li> <li>Experience with modern client JS libraries, like React, and Redux.</li> <li>Experience in application migration patterns and tradeoff scenarios.</li> <li>You have a knowledge of OOP and REST design principles.</li> <li>Clear and objective writing and in-person communication.</li> <li>Curiosity to learn new technologies and systems.</li> <li>A degree in Computer Science, Engineering, or a related field or equivalent practical experience.</li> <li>Legally eligible to work in the U.S. on an ongoing basis.</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Current US Perks &amp; Benefits:</strong></p> <ul> <li>Employer subsidized medical/vision and dental coverage for full-time employees</li> <li>401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)</li> <li>Monthly stipend to support your work and productivity</li> <li>Flexible Time Away Program, plus Sick Time Off</li> <li>US employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans</li> <li>US employees receive 12 paid holidays per year</li> <li>Up to 24 weeks of Parental Leave</li> <li>Personal paid Volunteer Day to support our community</li> <li>Opportunities for professional growth and development including access to Udemy online courses</li> <li>Company Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account</li> <li>Teleworking options from any registered location in the U.S. (role specific)</li> </ul> <p><em>Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.</em></p></div><div class=\"title\">US Base Salary Pay Range</div><div class=\"pay-range\"><span>$145,000</span><span class=\"divider\">—</span><span>$210,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p> <p><strong>Get to Know Us:</strong></p> <p>At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.</p> <p><strong>Equal Opportunity Employer:</strong></p> <p>Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.&nbsp;</p> <p>If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.</p> <p>&nbsp;</p> <p>&nbsp;</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs\">https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "javascript",
+          "aws",
+          "backend",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504",
+      "grade": "F",
+      "score": 10,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Clera",
+      "title": "Senior Backend Engineer, Real-time Data",
+      "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data-4937303504?utm_source=api",
+      "posted": "2026-12-21T03:39:23.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-Engineering",
+        "Backend-Engineer-(Java-Kotlin)",
+        "Backend-Data-Engineer",
+        "Backend-Engineer-Database-Systems",
+        "Backend-Engineer",
+        "Java-Backend-Engineer",
+        "Backend-Development",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "real-time",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "8+ years stated",
+        "location not stated (ask before investing)",
         "board tags it Senior",
         "posted 0d ago"
       ]

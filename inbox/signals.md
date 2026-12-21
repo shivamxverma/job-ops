@@ -11,6 +11,11 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Lymph Labs** — B | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/ | why: sector: ai, platform; funding: raises
+- [ ] **BharatPe** — C | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/ | why: funding: secures
+- [ ] **House Of Brands Kharesiya** — C | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/ | why: funding: raises
+- [ ] **Yu Foods** — D | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/ | why: funding: raises
+
 - [ ] **SaaS firm Savitar** — B | Sat, 19 Dec 2026 | YourStory: https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform | why: sector: saas, ai; funding: raises
 
 - [ ] **From Skillmatics To Country Delight — Indian Startups** — C | Sat, 19 Dec 2026 | Inc42: https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/ | why: funding: raised

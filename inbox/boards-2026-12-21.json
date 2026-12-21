@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-21",
-  "scanned": 354,
-  "survived": 179,
+  "scanned": 707,
+  "survived": 361,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-ruby-ai-engineering-ai-catalog?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -180,6 +180,244 @@
         "stack (weak): platform, automation",
         "senior-titled",
         "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139294",
+      "grade": "F",
+      "score": 15,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "GitLab",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "posted": "2026-12-20T00:00:08+00:00",
+      "location": "North America",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "Staff-level title",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/porch-group/jobs/senior-security-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Porch Group",
+      "title": "Senior Security Engineer",
+      "url": "https://himalayas.app/companies/porch-group/jobs/senior-security-engineer?utm_source=api",
+      "posted": "2026-12-20T21:16:00.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Security-Engineer",
+        "Application-Security-Engineer",
+        "Cloud-Security-Engineer",
+        "Product-Security-Engineer",
+        "DevSecOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, platform, pipeline",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/teladoc-health/jobs/senior-product-security-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Teladoc Health",
+      "title": "Senior Product Security Engineer",
+      "url": "https://himalayas.app/companies/teladoc-health/jobs/senior-product-security-engineer?utm_source=api",
+      "posted": "2026-12-20T23:55:39.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Product-Security-Engineer",
+        "Application-Security-Engineer",
+        "Security-Engineer",
+        "Security-Testing-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/teladoc-health/jobs/staff-software-engineer-security",
+      "grade": "F",
+      "score": 3,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Teladoc Health",
+      "title": "Staff Software Engineer, Security",
+      "url": "https://himalayas.app/companies/teladoc-health/jobs/staff-software-engineer-security?utm_source=api",
+      "posted": "2026-12-20T18:16:55.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Security-Engineer",
+        "AI-Security-Engineer",
+        "Application-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "Staff-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/senior-data-engineer",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Senior Data Engineer",
+      "url": "https://himalayas.app/companies/miratech/jobs/senior-data-engineer?utm_source=api",
+      "posted": "2026-12-20T22:00:05.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Platform-Engineer",
+        "Analytics-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation",
+          "etl",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): python, ci/cd, platform",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/staff-engineer-integration-platforms",
+      "grade": "F",
+      "score": -32,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Staff Engineer  – Integration Platforms",
+      "url": "https://himalayas.app/companies/tjx/jobs/staff-engineer-integration-platforms?utm_source=api",
+      "posted": "2026-12-21T00:19:09.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Platform-Engineer",
+        "Integration-Engineer",
+        "Cloud-Integration-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, automation",
+        "Staff-level title",
+        "10+ years stated",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

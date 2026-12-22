@@ -11,6 +11,13 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Solar financing platform Metafin** — B | Tue, 22 Dec 2026 | YourStory: https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock | why: sector: platform; funding: raises
+- [ ] **Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing** — C | Tue, 22 Dec 2026 | Inc42: https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/ | why: funding: raised
+- [ ] **[Update] Exclusive: Traya** — C | Tue, 22 Dec 2026 | Inc42: https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/ | why: stage: late-stage; funding: raises
+- [ ] **Acko** — C | Tue, 22 Dec 2026 | Inc42: https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/ | why: stage: late-stage; funding: raised
+- [ ] **Hair health startup Traya** — C | Tue, 22 Dec 2026 | YourStory: https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest | why: funding: raises
+- [ ] **Bergner India** — D | Tue, 22 Dec 2026 | YourStory: https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners | why: funding: raises
+
 - [ ] **Lymph Labs** — B | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/ | why: sector: ai, platform; funding: raises
 - [ ] **BharatPe** — C | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/ | why: funding: secures
 - [ ] **House Of Brands Kharesiya** — C | Mon, 21 Dec 2026 | Inc42: https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/ | why: funding: raises

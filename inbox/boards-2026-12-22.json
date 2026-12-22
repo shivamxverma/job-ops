@@ -1,0 +1,168 @@
+{
+  "pulled": "2026-12-22",
+  "scanned": 353,
+  "survived": 182,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/amazon-connect-developer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Amazon Connect Developer",
+      "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-developer?utm_source=api",
+      "posted": "2026-12-21T23:09:46.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Amazon-Connect-Developer",
+        "Contact-Center-Developer",
+        "Cloud-Engineer",
+        "Integration-Developer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "s3",
+          "ci/cd",
+          "backend",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: node.js",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Google Dialogflow Engineer",
+      "url": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api",
+      "posted": "2026-12-21T14:44:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Dialogflow-Engineer",
+        "Chatbot-Engineer",
+        "AI-Engineer",
+        "Backend-Engineer",
+        "Conversational-AI-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "ci/cd",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Alloy",
+      "title": "Senior Solutions Architect - Transaction Monitoring",
+      "url": "https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Mon, 23 Nov 2026 06:01:28 +0000",
+      "location": "<p> <strong>Headquarters:</strong> Remote </p> <h2>Alloy is where you belong!</h2> <p><span>Alloy is the AI-powered identity and fraud prevention platform that accelerates onboarding, stops fraud, and scales compliance across the customer lifecycle so financial organizations can grow without limits. More than 900 of the world's leading financial institutions and fintechs trust Alloy for smarter risk management that drives growth.<br><br>Through our values: Be Bold, Go Fast, Collaborate, and Celebrate Our Differences, we are creating a workplace where you can grow, thrive, and belong. See how we’ve been continuously recognized and named one of <a href=\"https://www.inc.com/profile/alloy_ny\">Inc. Magazine’s Best Workplaces</a>, <a href=\"https://www.forbes.com/companies/alloy/?list=americas-best-startup-employers&amp;sh=55c076453c61\">Forbes America’s Best Startup Employers</a>, <a href=\"https://www.americanbanker.com/list/best-places-to-work-in-fintech-2022\">Best Fintech to Work for by American Banker</a>, year after year.<br><br>Check out our investors and read more about us <a href=\"https://www.alloy.com/about\">here</a>.</span></p> <h2>About the team&nbsp;</h2> <p>Solutions Architects play a major role in Alloy’s Technical Solutions organization and are paramount to deal success. The Solutions Architect is responsible for delivering the technical win for client accounts. You will handle the technical post-sales relationship, present product fit, propose technical architectures, demonstrate the product, anticipate concerns, and offer creative technical solutions to Alloy clients.</p> <p>Alloy operates in a hybrid-work environment. We look to foster collaboration and community by having our employees onsite three days a week.</p> <h2>What you'll be doing</h2> <p>As a Senior Solutions Architect, you'll:</p> <ul> <li>Act as the technical lead on Transaction Monitoring client implementations, working closely with the Alloy Implementation Managers</li> <li>Conduct technical and architectural overviews of client needs to propose Alloy Transaction Monitoring product solutions</li> <li>Independently manage the transaction monitoring rule-building process to meet client needs and recommending additional rules or modifications as needed</li> <li>Work closely with Engineering to handle data ingestion for Transaction Monitoring implementations</li> <li>Help to integrate Alloy's API into an app in code</li> <li>Independently run and handle end to end testing to meet client needs</li> <li>Act as a mentor and consultant to other Solutions Architects on the team in relation to Transaction Monitoring implementations</li> <li>Support the development of regular client reporting, technical documentation and FAQs, and rule optimization suggestions</li> <li>Be a part of a client production readiness and supporting production launches (these occasionally occur outside of 9a-5p hours)</li> <li>Serve as liaison between Product &amp; Engineering and Technical Solutions</li> <li>Serve as a client advocate in driving the development of Alloy’s products and services internally</li> </ul> <h2>Who we're looking for</h2> <p>You are both highly technical and a skilled relationship builder. You are comfortable in front of a variety of audiences, from explaining Alloy’s best practices to a bank’s compliance team, or mapping an API flow on a whiteboard with their product teams. Alloy’s post-sales process is highly consultative and requires our team to be flexible, creative, and empathetic.</p> <ul> <li>4+ years experience implementing and supporting complex technical products with a strong desire to work in a post-sales, client-facing role.</li> <li>Experience working with transaction monitoring/AML rules-based systems, payments processors, and/or banking platforms</li> <li>Hands-on, passionate and creative problem solver with the ability to lead clients to success</li> <li>Excellent communicator and presenter able to gain diverse audience confidence and buy-in</li> <li>Ability to build a deep understanding of a client's needs and guide them to a technical solution</li> <li>Proven success in problem-solving with and for enterprises with a variety of requirements and technical ability levels</li> <li>Experience working with REST APIs</li> <li>Experience of data manipulation and ETL processes</li> <li>Preferred:&nbsp; <ul> <li>Interest in learning and implementing Alloy’s other product offerings</li> <li>Previous software development experience in one or more of the following areas: Python, SQL</li> </ul> </li> </ul> <p>Alloy is committed to fair and equitable compensation practices. Below is the anticipated starting base compensation range for this role; however, pay may vary depending on job-related knowledge, in-demand skills, relevant experience, and/or geography. In addition to a competitive base salary, this position is also eligible for equity awards in the form of stock options (ISOs) as well as a competitive total benefits package. Your recruiter will be happy to walk you through the details and what compensation could look like for you specifically!</p> <p><em>This position has a salary range of $145,000 - $175,000.</em></p> <h2>Benefits and Perks&nbsp;</h2> <p>We invest in your health, your financial future, and your growth. Here's what you can expect:</p> <ul> <li>Medical, dental, and vision coverage from the first of the month after you join, including $0 employee-only premium options, plus FSA options and an Alloy-funded HSA with our high-deductible plan</li> <li>Healia: if your spouse or partner has health insurance through their employer, Alloy may cover up to 100% of your family's costs on their plan</li> <li>Alloy-paid One Medical membership, Spring Health therapy and coaching, Superpower advanced lab testing, and ClassPass credits</li> <li>Stock options for every full-time employee</li> <li>401(k) with a 100% match up to 4% of pay, vested immediately, plus a mega backdoor Roth option</li> <li>Free, unlimited 1:1 financial planning through Addition Wealth</li> <li>Unlimited PTO plus company holidays</li> <li>16 weeks of fully paid parental leave for eligible birthing, non-birthing, adoptive, and foster parents</li> <li>Annual learning and development stipend, plus a home office stipend to set up your workspace</li> <li>Hybrid work environment: most team members work from our HQ in Union Square, Manhattan, Tuesday through Thursday, with in-office expectations that vary by role. Catered lunches from a variety of local restaurants and frequent employee-organized cultural events bring energy to the office. On Mondays and Fridays, many employees work remotely, while some take advantage of the quieter office.</li> </ul> <h2>How to Apply</h2> <p>Apply right here. You've found the application!</p> <p>Alloy is proud to be an equal-opportunity workplace and employer. We’re committed to equal opportunity regardless of race, color, ancestry, religion, gender, gender identity, parental or pregnancy status, national origin, sexual orientation, age, citizenship, marital status, disability, or veteran status. We are committed to an inclusive interview experience and provide reasonable accommodations to applicants with visible and invisible disabilities. We encourage applicants to share needed accommodations with their recruiter.</p> <p>All Alloy jobs are listed on our careers page. Any communication during the recruitment process, including interview requests or job offers, will come directly from a recruiting team member with an <a href=\"http://alloy.com/\">alloy.com</a> email address. We do not use outside applications or automated text messaging in our recruiting process. We will not ask for any sensitive financial or identification information during the recruiting process. If you’re ever unsure, please contact us directly via our website before sharing personal information.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/alloy-senior-solutions-architect-transaction-monitoring?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "full-stack",
+          "platform",
+          "etl",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, full-stack, platform",
+        "non-eng title: Solutions Architect",
+        "non-engineering seat",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "grade": "F",
+      "score": -6,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Elation Health",
+      "title": "Staff Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "posted": "Mon, 23 Nov 2026 18:30:56 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7551/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> US or Canada - Remote </p> <p>Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we’ve been focused on building an intuitive, reliable experience that empowers physicians to deliver better care to patients.</p> <p>Elation is looking for a full-stack engineer with a deep understanding of web programming, design, and technical obstacles to join our application team focused on building and maintaining AI driven product experiences. As a member of the team you’ll be deeply involved in the system design, development, and maintenance of these products.</p> <p><em>If you’re excited about building AI-powered tools that help doctors and patients, we want to hear from you — even if you don’t check every box below!</em></p> <h2><strong>What You’ll Do in Your First 60 Days</strong></h2> <ul> <li>Ship your first AI-powered feature improvement to production</li> <li>Partner with Product and UX to scope and design at least one new capability</li> <li>Get familiar with our stack (Python, MySQL, React, AWS) and AI integration patterns</li> <li>Participate in code reviews and share knowledge with the team</li> </ul> <h2><strong>What Success at 6–12 Months Looks Like</strong></h2> <ul> <li>You’re owning significant features end-to-end, from design through deployment</li> <li>You’re helping shape technical direction for AI-native product experiences</li> <li>You’re mentoring other engineers and collaborating to improve team practices</li> <li>You’ve built strong partnerships with support and infrastructure to help triage bugs and quickly resolve production issues</li> <li>The AI features you’ve built are measurably improving physician and patient outcomes</li> </ul> <h2><strong>How We Work</strong></h2> <p>A typical team at Elation includes 3–5 engineers, an engineering manager, a product manager, a UX designer, and QA working together on a specific product area. Engineers have autonomy over technical implementation decisions while partnering with Product on feature scope and priorities. You’ll own features end-to-end — from architecture and design through deployment and production support.</p> <h1><strong>What We’re Looking For</strong></h1> <h2><strong>Essential</strong></h2> <ul> <li>5+ years of professional software development experience</li> <li>Experience building APIs using modern backend technologies</li> <li>Ability to communicate complex technical problems clearly to both technical and non-technical partners</li> <li>Track record of delivering high-quality software projects</li> <li>Enthusiasm and interest in building systems using AI and large language models</li> </ul> <h2><strong>Valued but Not Required</strong></h2> <ul> <li>Experience building systems with AI/LLMs (OpenAI, Anthropic, etc.)</li> <li>Experience with server-side technology including Python and MySQL</li> <li>Experience with a modern JavaScript framework (React, Angular, etc.)</li> <li>Experience deploying systems on AWS or other cloud providers</li> <li>DevOps/observability experience or strong interest in learning</li> <li>Knowledge of US healthcare industry and health tech</li> </ul> <h2><strong>Everyone Is Welcome&nbsp;</strong></h2> <p>We’re committed to building a diverse and inclusive engineering team. Please don’t see everything in this post as a ‘must have’ — if you’re excited about this role but don’t check every box, we still want to hear from you.</p> <p>We especially encourage applications from women, people of color, the LGBTQ+ community, people with disabilities, neurodivergent people, parents, carers and people from lower socio-economic backgrounds. If you have any requirements or accommodations that would help you interview or work comfortably, please let us know.</p> <p>Our engineering team is fully remote and brings diverse backgrounds and experiences. This role is open to candidates in the US, Canada, and New Zealand.<br><br><strong>Salary: </strong><strong>$170,000 - $200,000k/yr USD OR $185,000 - $215,000k/yr CAD</strong></p> <hr> <p>Elation welcomes individuals from all backgrounds and walks of life. Elation is proud to be an Equal Opportunity Employer and is dedicated to creating and maintaining a diverse and inclusive work environment.</p> <p>We are committed to equal opportunity for all employees and applicants, and value individuals with diverse perspectives including, but not limited to: race, color, religion, sex, sexual orientation, socioeconomic status, age, gender identity or gender expression, national origin, disability or veteran status.</p> <p>Elation also complies with all applicable national, state and local laws governing nondiscrimination in employment as well as work authorization and employment eligibility verification requirements of the Immigration and Nationality Act and IRCA. We firmly believe a strong culture that supports a diverse and inclusive workforce allows us to achieve Elation’s mission of helping independent primary care thrive.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs\">https://weworkremotely.com/remote-jobs/elation-health-staff-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "javascript",
+          "aws",
+          "full-stack",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "Staff-level title",
+        "5+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    }
+  ]
+}

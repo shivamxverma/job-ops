@@ -1,0 +1,191 @@
+{
+  "pulled": "2026-12-23",
+  "scanned": 355,
+  "survived": 180,
+  "hits": [
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "B",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Twilio",
+      "title": "DevOps Engineer (Observability)",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Tue, 24 Nov 2026 18:32:02 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0015/3158/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - Ireland </p> <div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span>.</span></p> <p><strong>Hiring and how we work</strong></p> <p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p> <p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span>.</span><strong> </strong></p></div><p><strong>See yourself at Twilio&nbsp;</strong></p> <p>Join the team as our next Software Engineer on Twilio’s platform engineering observability team.</p> <p><strong>About the job</strong></p> <p>This position is needed to help our platform engineering observability team. Twilio is undergoing a large-scale observability transformation—and you can help shape the foundation. Observability is a strategic pillar and a key enabler for faster incident response, deeper customer-centric insights, and more cost-effective platform operations.</p> <p>As a Software Engineer on the Platform Observability team, you’ll play a critical role in re-architecting how telemetry flows and is utilized through Twilio—making it structured, accessible, affordable, and actionable. Over the next 3 years, Twilio is rebuilding nearly every component of our observability platform, from data collection to real-time analytics. You will drive core initiatives that shift Twilio from fragmented tooling and wasteful data sprawl to a unified, OpenTelemetry-first observability stack built for scale.</p> <p>You’ll lead technically and strategically—designing platform components, influencing org-wide architectural decisions, mentoring engineers, and engaging directly with teams across Platform Engineering and R&amp;D</p> <p><strong>Responsibilities</strong></p> <p>In this role, you’ll:</p> <ul> <li>Lead the end-to-end architecture and delivery of key observability platform components, with a focus on reliability, scalability, and usability.</li> <li>Drive consistency and quality across all observability signals—logs, metrics, traces, and continuous profiling—building intuitive workflows for engineers.</li> <li>Serve as a technical advisor and mentor across the platform org, guiding design decisions and aligning cross-team efforts with long-term architectural goals.</li> <li>Go deep in one or more problem areas (e.g., high-cardinality telemetry, distributed tracing correlation, compute cost insights), while ensuring the platform scales horizontally.</li> <li>Collaborate with product teams, SREs, and developer experience groups to deeply understand telemetry needs and integrate observability into core engineering workflows.</li> <li>Design and build developer-friendly tooling and APIs to support incident response, performance analysis, and platform debugging at scale.</li> <li>Leverage (and optionally contribute to) open-source standards like OpenTelemetry to ensure interoperability and extensibility.</li> <li>Champion a pragmatic approach to observability—balancing performance, cost, and user value across diverse engineering teams.</li> </ul> <p><strong>Qualifications&nbsp;</strong></p> <p>Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!</p> <p><strong>*Required:</strong></p> <ul> <li>Proven expertise in building and scaling observability systems (e.g., logging platforms, metrics pipelines, tracing infrastructure, or profiling tools).</li> <li>Lead technical execution for major components of Twilio’s observability overhaul, including our shift to centralized S3-based data lakes, OpenTelemetry instrumentation, and ClickHouse-backed query engines.</li> <li>Proficiency in at least one modern programming language (e.g., Go, Python, Java).</li> <li>Familiarity with high-cardinality data challenges and telemetry correlation techniques.</li> <li>Experience designing high-scale telemetry systems (e.g., Prometheus, ClickHouse, OpenTelemetry, Kafka, or equivalent).</li> <li>Solid understanding of distributed systems and the challenges of observability in complex, microservice-based environments.</li> <li>Experience with AWS, Kubernetes, and infrastructure-as-code tools.</li> <li>Provide architectural guidance and thought leadership across teams, helping to establish clear telemetry standards, efficient usage patterns, and scalable platform abstractions.</li> <li>Ability to make forward-looking technical decisions and lead others through ambiguity and chan</li> </ul> <p><strong>Desired:</strong></p> <ul> <li>Familiarity with ClickHouse, Grafana Mimir, Athena, or equivalent systems for log and metrics querying.</li> <li>Contributions to open-source observability tools or communities.</li> <li>Experience building cost visibility or FinOps tooling for cloud compute and telemetry pipelines.</li> </ul> <p><strong>Location</strong></p> <p>This role will be remote from Ireland.&nbsp;</p> <p><strong>Travel&nbsp;</strong></p> <p>We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.</p> <p><strong>What We Offer</strong></p> <p>Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.</p><div class=\"content-conclusion\"><p><span>.</span><strong> </strong></p> <p><strong>Twilio thinks big. Do you?</strong></p> <p>We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call <a href=\"https://www.twilio.com/company/values\">Twilio Magic</a>. Additionally, we empower employees to build <a href=\"https://twilio.org/support-and-resources/impact-fund\">positive change in their communities</a> by supporting their volunteering and donation efforts.</p> <p>So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, <a href=\"https://www.twilio.com/company/jobs#open-positions\">please consider other open positions.</a><br><span>.</span><strong> </strong></p> <p><strong>Stay alert to recruitment fraud</strong></p> <p>We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @<a href=\"http://twilio.com\">twilio.com</a> email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.<br><span>.</span><strong> </strong></p> <p><strong>Twilio is proud to be an equal opportunity employer.</strong> We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "full-stack",
+          "platform",
+          "real-time",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/motive-com/jobs/research-development-engineer-qa",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Motive",
+      "title": "Research & Development Engineer - QA",
+      "url": "https://himalayas.app/companies/motive-com/jobs/research-development-engineer-qa?utm_source=api",
+      "posted": "2026-12-22T16:40:41.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Quality-Assurance-Engineer",
+        "Research-And-Development-Engineer",
+        "Automation-Testing",
+        "Software-Quality-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Ritual",
+      "title": "Software Engineer Intern",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Tue, 24 Nov 2026 18:32:09 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role&nbsp;&nbsp;</h4> <ul> <li>Prototype rapidly, iterate and execute quickly based on technical guidance&nbsp;</li> <li>Work at the frontier of modern cryptographic schemes and open-source AI</li> <li>Release your work into the open-source world and build alongside the Ritual community</li> </ul> <h4>About you</h4> <ul> <li>Intellectually curious around intersections of interdisciplinary fields ranging from game theory to cryptography to machine learning</li> <li>Quick iteration and development cycles on writing and/or proof-of-concept</li> </ul> <h5>Extras</h5> <ul> <li>Experience in cryptography,&nbsp; machine learning software projects, ideally in open-source land</li> </ul> <h4>Why join us&nbsp;</h4> <ul> <li>Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure hardened by cryptographic schemes</li> <li>We work completely in open-source and ship weekly</li> <li>Maximize your knowledge gradient around fields that typically would not intersect</li> </ul> <p>We’re open to exceptional people of all backgrounds for research (e.g. high school, undergraduate and postgraduate degree).</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/ritual-software-engineer-intern?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, remote",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/senior-data-engineer-5026685538",
+      "grade": "F",
+      "score": -17,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Senior Data Engineer",
+      "url": "https://himalayas.app/companies/miratech/jobs/senior-data-engineer-5026685538?utm_source=api",
+      "posted": "2026-12-22T18:30:13.000Z",
+      "location": "India, United Kingdom",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Analytics-Engineer",
+        "ETL-Engineer",
+        "Big-Data-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation",
+          "etl",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): python, ci/cd, platform",
+        "senior-titled",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597",
+      "grade": "F",
+      "score": -32,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "dell",
+      "title": "Principal Engineer, Service Delivery",
+      "url": "https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597?utm_source=api",
+      "posted": "2026-12-22T16:42:41.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Service-Delivery-Engineer",
+        "HPC-Engineer",
+        "GPU-Systems-Engineer",
+        "AI-Infrastructure-Engineer",
+        "Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "node",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): node, platform",
+        "Principal-level title",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

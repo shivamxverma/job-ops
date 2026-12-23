@@ -11,6 +11,9 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Bounce** — C | Wed, 23 Dec 2026 | Inc42: https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/ | why: funding: raises; also: YourStory
+- [ ] **India tech funding holds steady at $11.9B as deal activity contracts: Tracxn** — C | Wed, 23 Dec 2026 | YourStory: https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts | why: funding: funding round
+
 - [ ] **Ice Cream Brand HOCCO** — D | Wed, 23 Dec 2026 | Inc42: https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/ | why: funding: bags; also: YourStory
 
 - [ ] **Solar financing platform Metafin** — B | Tue, 22 Dec 2026 | YourStory: https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock | why: sector: platform; funding: raises

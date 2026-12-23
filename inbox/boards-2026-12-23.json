@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-23",
-  "scanned": 710,
-  "survived": 359,
+  "scanned": 1067,
+  "survived": 541,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -423,6 +423,160 @@
       "why": [
         "stack (weak): ci/cd, platform, automation",
         "Staff-level title",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "GP Strategies Corporation",
+      "title": "IT Security Engineer",
+      "url": "https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer?utm_source=api",
+      "posted": "2026-12-23T07:40:07.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "IT-Security-Engineer",
+        "Cybersecurity-Engineer",
+        "Security-Operations-Engineer",
+        "GRC-Analyst"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "linux",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, linux, platform",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-bangalore-remote",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Broadcom",
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "url": "https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-bangalore-remote?utm_source=api",
+      "posted": "2026-12-23T08:03:50.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Solutions-Engineering-Manager",
+        "Senior-Director-Of-Solutions-Engineering",
+        "Sales-Engineering-Manager",
+        "Technical-Sales-Manager"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, automation",
+        "non-eng title: Solutions Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/truviq-systems/jobs/servicenow-spm-developer",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Truviq Systems",
+      "title": "ServiceNow SPM Developer",
+      "url": "https://himalayas.app/companies/truviq-systems/jobs/servicenow-spm-developer?utm_source=api",
+      "posted": "2026-12-23T07:49:43.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "ServiceNow-Developer",
+        "ServiceNow-Engineer",
+        "Platform-Developer",
+        "PPM-Consultant"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, platform, remote",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Fortive",
+      "title": "Senior AI / ML Engineer",
+      "url": "https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer?utm_source=api",
+      "posted": "2026-12-23T04:55:13.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-ML-Engineer",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "MLOps-Engineer",
+        "Data-Scientist"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "senior-titled",
+        "7+ years stated",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

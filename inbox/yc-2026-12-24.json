@@ -1,0 +1,50 @@
+{
+  "pulled": "2026-12-24",
+  "scanned": 521,
+  "survived": 11,
+  "hits": [
+    {
+      "id": 132703,
+      "grade": "B",
+      "score": 62,
+      "company": "Helios Intelligence",
+      "batch": "F26",
+      "title": "Founding Machine Learning Scientist",
+      "location": "Boston, MA, US / Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "Any (new grads ok)",
+      "salaryRange": "$180K - $300K",
+      "equityRange": "0.30% - 1.50%",
+      "skills": [
+        "Deep Learning",
+        "Machine Learning",
+        "Python"
+      ],
+      "oneLiner": "At-home molecular body test: 1,000+ biomarkers from a drop of blood",
+      "createdAt": "about 4 hours",
+      "lastActive": null,
+      "teamSize": 5,
+      "stage": "Early",
+      "tags": [
+        "Health Tech",
+        "Consumer",
+        "Diagnostics",
+        "Health & Wellness",
+        "AI"
+      ],
+      "website": "https://www.myhelios.com/",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/helios-intelligence/jobs/0FheOSf-founding-machine-learning-scientist",
+      "companyUrl": "https://www.ycombinator.com/companies/helios-intelligence",
+      "why": [
+        "5-person team",
+        "founding-eng seat",
+        "story fit (AI vocab only): ai",
+        "remote",
+        "0-1 years ok",
+        "posted about 4 hours ago"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

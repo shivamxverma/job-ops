@@ -1,0 +1,78 @@
+{
+  "pulled": "2026-12-24",
+  "scanned": 355,
+  "survived": 179,
+  "hits": [
+    {
+      "id": "rok:1139413",
+      "grade": "F",
+      "score": 60,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "ClickHouse",
+      "title": "Solutions Architect - Israel",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413",
+      "posted": "2026-12-22T15:40:21+00:00",
+      "location": "EMEA",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "customer support"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": []
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "non-eng title: Solutions Architect",
+        "non-engineering seat",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Forbes",
+      "title": "MLOps Engineer – L3",
+      "url": "https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3?utm_source=api",
+      "posted": "2026-12-23T16:35:34.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "MLOps-Engineer",
+        "Machine-Learning-Engineer",
+        "Data-Engineer",
+        "ML-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "real-time",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, real-time",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

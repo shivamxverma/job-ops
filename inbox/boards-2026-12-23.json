@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-23",
-  "scanned": 355,
-  "survived": 180,
+  "scanned": 710,
+  "survived": 359,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/twilio-devops-engineer-observability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -182,6 +182,247 @@
         "stack (weak): node, platform",
         "Principal-level title",
         "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "B",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Ritual",
+      "title": "Validator Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 25 Nov 2026 06:01:32 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role</h4> <p>As a Validator Engineer, you will own the uptime, performance, and reliability of Ritual’s validators. You’ll be responsible for managing upgrades, snapshots, and sync performance, while also serving as the primary technical point of contact for validator operators — owning deployment tooling, documentation, and support to ensure seamless participation across testnet and mainnet.</p> <ul> <li>Build and automate bare-metal &amp; cloud deployments for our validators using our existing full-fledged simulation framework</li> <li>Orchestrate client upgrades, parameter changes, and hard-forks with zero downtime across staging and mainnet</li> <li>Profile and patch critical paths for optimal performance of the execution and consensus clients</li> <li>Produce run-books, maintain clear documentation, and actively support validator operators via Discord to keep staking participation healthy</li> </ul> <h4>About you</h4> <ul> <li>4+ years operating high-availability distributed systems, including direct experience running PoS validators on EVM-based chains</li> <li>Proficient in Go and Rust, with the ability to read, debug, and extend both Execution Layer (EL) and Consensus Layer (CL) client code</li> <li>Strong grasp of protocol-level concepts such as fork-choice, evidence handling, slashing conditions, and state sync</li> <li>Expertise in Kubernetes/Helm, Terraform, and CI/CD workflows — automating everything from container builds to canary deployments</li> <li>Advanced Linux user with deep networking knowledge and a strong focus on system hardening and security</li> <li>Passionate about observability — logs, metrics, and traces are at the core of every operational decision</li> </ul> <h4>Nice to have</h4> <ul> <li>Direct experience supporting external validator operators — including writing documentation, maintaining snapshots, and answering integration questions during testnet or mainnet launches</li> <li>Upstream contributions to both execution and consensus clients</li> <li>Experience orchestrating GPU workloads or other compute-intensive pipelines</li> <li>Familiarity with deploying, maintaining, and tuning open-source AI models</li> <li>Experience interfacing with infrastructure partners, custodians, and auditors in high-uptime environment</li> </ul> <h4>Why join us&nbsp;</h4> <ul> <li>Join a passionate group of engineers, researchers, and operators on a mission to build the next generation of AI infrastructure&nbsp;</li> <li>Highly competitive compensation package, including annual discretionary bonus &amp; optimized tax structure compared to the vast majority of web3 startups</li> <li>Top 1% of benefits across the web3 startup space</li> <li>100% of premiums covered on highest quality healthcare&nbsp;</li> <li>Aggressive company 401k match</li> <li>Fully remote and/or hybrid, up to you!</li> <li>Participate in virtual and in-person events</li> <li>Much much more!</li> </ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/ritual-validator-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kubernetes"
+        ],
+        "weak": [
+          "linux",
+          "ci/cd",
+          "full-stack",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/refold-ai/jobs/senior-backend-engineer-620474908",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Refold AI",
+      "title": "Senior Backend Engineer",
+      "url": "https://himalayas.app/companies/refold-ai/jobs/senior-backend-engineer-620474908?utm_source=api",
+      "posted": "2026-12-23T01:17:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineering",
+        "Backend-Development",
+        "Java-Backend-Engineer",
+        "Backend-Engineer",
+        "Backend-Engineer-(Java-Kotlin)",
+        "Ruby-Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "node.js",
+          "kafka",
+          "kubernetes",
+          "message queue"
+        ],
+        "weak": [
+          "node",
+          "mongodb",
+          "ci/cd",
+          "backend",
+          "platform",
+          "real-time",
+          "etl",
+          "pipeline",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, node.js, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (kafka, message queue)",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/junior-amazon-connect-developer",
+      "grade": "C",
+      "score": 46,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Junior Amazon Connect Developer",
+      "url": "https://himalayas.app/companies/miratech/jobs/junior-amazon-connect-developer?utm_source=api",
+      "posted": "2026-12-22T21:37:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Contact-Center-Engineer",
+        "Cloud-Engineer",
+        "Software-Engineer",
+        "AWS-Solutions-Architect",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "aws",
+          "s3",
+          "ci/cd",
+          "backend",
+          "platform",
+          "automation",
+          "remote",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: node.js",
+        "junior/new-grad seat",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/akamai-technologies/jobs/cloud-support-engineer-night-shift",
+      "grade": "F",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Akamai Technologies",
+      "title": "Cloud Support Engineer (Night Shift)",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/cloud-support-engineer-night-shift?utm_source=api",
+      "posted": "2026-12-23T01:36:51.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Cloud-Support-Engineer",
+        "Technical-Support-Engineer",
+        "Network-Support-Engineer",
+        "Support-Engineer",
+        "Systems-Support-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "javascript",
+          "linux",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): python, javascript, linux",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "D",
+      "score": 39,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "BeyondTrust",
+      "title": "Software Development Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 25 Nov 2026 06:01:16 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6891/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote United Kingdom </p> <p>BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.</p> <p>Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.</p> <p>The Role</p> <p>You'll work on the Endpoint Privilege Management software that protects organisations from identity-based attacks. Our stack is Java and Spring Boot on the backend with Angular and TypeScript on the front end, deployed to cloud infrastructure at enterprise scale.</p> <p>We are an AI-first engineering organisation. AI tooling is a core part of how we design, build and ship, and every engineer is provisioned with Claude Code and Copilot from day one.</p> <p>Teams here form around problems rather than fixed components, so you'll get exposure across the product rather than ownership of one narrow area.</p> <p>What You’ll Do</p> <ul> <li>Design, build and ship features of our EPM software from architecture through to delivery</li> <li>Use AI-assisted tooling as a standard part of how you design, code, test and debug</li> <li>Work with distributed cross-functional teams to ship major releases</li> <li>Diagnose and resolve complex issues, including those reported by customers</li> </ul> <p>What You’ll Bring</p> <ul> <li>Strong Java backend development, ideally with Spring Boot</li> <li>Front-end experience with Angular and TypeScript</li> <li>Experience shipping production software in an Agile environment</li> <li>Working knowledge of Git, build tooling and testing frameworks such as JUnit</li> <li>Fluent with AI coding assistants such as Copilot or Claude as part of your daily workflow</li> </ul> <p>Nice To Have</p> <ul> <li>Cloud experience with Azure or AWS</li> <li>Relational or NoSQL database experience</li> <li>Curiosity about applying AI/ML within the product itself, not only to how you write code</li> <li>Experience working across distributed teams and time zones</li> </ul> <p>If you meet most of these but not all, we'd still like to hear from you.<br></p> <p>What We Offer</p> <ul> <li>Competitive salary and pension with up to a 10% annual bonus</li> <li>25 days’ holiday which increases with length of service</li> <li>Competitive pension scheme</li> <li>Three weeks' additional leave at seven years' service</li> <li>Fully remote within the UK, plus up to 4 weeks per year under our Working Abroad policy (subject to approval)</li> <li>Bupa Private Healthcare for you and family</li> <li>Medicash Benefit (including opticians and dental cover)</li> <li>Life insurance at 4x salary and income protection</li> <li>Paid parental leave and enhanced maternity leave</li> <li>Employee Assistance Programme</li> <li>Opportunity to co-invest and become a BeyondTrust shareholder</li> <li>Investment in AI skills, with Claude Code and Copilot centres of excellence</li> <li>Pluralsight and LinkedIn Learning licenses</li> </ul> <p>Better Together</p> <p>Diversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.</p> <p>We take care of our employees so they can take care of our customers. Customers who&nbsp;come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.</p> <p>About Us</p> <p>BeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.</p> <p>BeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.</p> <p>Learn more at <a href=\"http://www.beyondtrust.com/\">www.beyondtrust.com</a>.&nbsp;</p> <p>#LI-EP1</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "aws",
+          "full-stack",
+          "backend",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/tjx/jobs/staff-engineer-enterprise-performance-testing",
+      "grade": "F",
+      "score": -2,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "TJX",
+      "title": "Staff Engineer - Enterprise Performance Testing",
+      "url": "https://himalayas.app/companies/tjx/jobs/staff-engineer-enterprise-performance-testing?utm_source=api",
+      "posted": "2026-12-22T19:51:32.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Performance-Engineer",
+        "Performance-Test-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, automation",
+        "Staff-level title",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

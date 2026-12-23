@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Ice Cream Brand HOCCO** — D | Wed, 23 Dec 2026 | Inc42: https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/ | why: funding: bags; also: YourStory
+
 - [ ] **Solar financing platform Metafin** — B | Tue, 22 Dec 2026 | YourStory: https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock | why: sector: platform; funding: raises
 - [ ] **Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing** — C | Tue, 22 Dec 2026 | Inc42: https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/ | why: funding: raised
 - [ ] **[Update] Exclusive: Traya** — C | Tue, 22 Dec 2026 | Inc42: https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/ | why: stage: late-stage; funding: raises

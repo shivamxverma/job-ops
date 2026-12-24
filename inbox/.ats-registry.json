@@ -197,10 +197,10 @@
   "tartanhq.com": {
     "name": "Tartanhq",
     "source": "seed list",
-    "ats": null,
+    "ats": "keka",
     "slug": null,
-    "reachable": false,
-    "checked": "2026-12-24T06:25:11.121Z"
+    "unread": true,
+    "checked": "2026-12-24T18:58:21.370Z"
   },
   "krutrim.com": {
     "name": "Krutrim",
@@ -208,7 +208,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:07.101Z"
+    "checked": "2026-12-24T18:58:19.327Z"
   },
   "pixis.ai": {
     "name": "Pixis",
@@ -320,7 +320,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:07.291Z"
+    "checked": "2026-12-24T18:58:22.785Z"
   },
   "chargebee.com": {
     "name": "Chargebee",
@@ -390,10 +390,10 @@
   "webengage.com": {
     "name": "Webengage",
     "source": "seed list",
-    "ats": null,
+    "ats": "keka",
     "slug": null,
-    "reachable": false,
-    "checked": "2026-12-24T06:25:06.714Z"
+    "unread": true,
+    "checked": "2026-12-24T18:58:20.308Z"
   },
   "vwo.com": {
     "name": "Vwo",
@@ -457,7 +457,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:16.317Z"
+    "checked": "2026-12-24T18:58:19.679Z"
   },
   "leadsquared.com": {
     "name": "Leadsquared",
@@ -658,7 +658,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:16.299Z"
+    "checked": "2026-12-24T18:58:19.493Z"
   },
   "coinswitch.co": {
     "name": "Coinswitch",
@@ -682,7 +682,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:18.215Z"
+    "checked": "2026-12-24T18:58:20.677Z"
   },
   "policybazaar.com": {
     "name": "Policybazaar",
@@ -698,7 +698,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:07.171Z"
+    "checked": "2026-12-24T18:58:19.392Z"
   },
   "kreditbee.in": {
     "name": "Kreditbee",
@@ -738,8 +738,8 @@
     "source": "seed list",
     "ats": null,
     "slug": null,
-    "reachable": false,
-    "checked": "2026-12-24T06:25:08.665Z"
+    "reachable": true,
+    "checked": "2026-12-24T18:58:20.160Z"
   },
   "dhan.co": {
     "name": "Dhan",
@@ -772,7 +772,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:11.533Z"
+    "checked": "2026-12-24T18:58:23.001Z"
   },
   "zomato.com": {
     "name": "Zomato",
@@ -788,7 +788,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:07.794Z"
+    "checked": "2026-12-24T18:58:20.161Z"
   },
   "urbancompany.com": {
     "name": "Urbancompany",
@@ -804,7 +804,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:08.150Z"
+    "checked": "2026-12-24T18:58:20.427Z"
   },
   "lenskart.com": {
     "name": "Lenskart",
@@ -844,7 +844,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:08.118Z"
+    "checked": "2026-12-24T18:58:20.411Z"
   },
   "shiprocket.in": {
     "name": "Shiprocket",
@@ -860,7 +860,7 @@
     "ats": null,
     "slug": null,
     "reachable": true,
-    "checked": "2026-11-23T07:53:52.453Z"
+    "checked": "2026-12-24T18:58:22.796Z"
   },
   "blackbuck.com": {
     "name": "Blackbuck",
@@ -900,7 +900,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:08.579Z"
+    "checked": "2026-12-24T18:58:20.510Z"
   },
   "sharechat.com": {
     "name": "Sharechat",
@@ -988,7 +988,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:08.549Z"
+    "checked": "2026-12-24T18:58:21.001Z"
   },
   "eightfold.ai": {
     "name": "Eightfold",
@@ -1028,7 +1028,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:43.710Z"
+    "checked": "2026-12-24T18:58:54.380Z"
   },
   "golorry.com": {
     "name": "GoLorry",
@@ -1036,7 +1036,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:13.473Z"
+    "checked": "2026-12-24T18:58:23.649Z"
   },
   "sanrights.org": {
     "name": "Sanitation and Health Rights in India (SHRI)",
@@ -1092,7 +1092,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:15.054Z"
+    "checked": "2026-12-24T18:58:25.476Z"
   },
   "ziffyhomes.com": {
     "name": "ZiffyHomes",
@@ -1140,7 +1140,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:13.818Z"
+    "checked": "2026-12-24T18:58:24.007Z"
   },
   "exlyapp.com": {
     "name": "Exly",
@@ -1188,7 +1188,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:25.004Z"
+    "checked": "2026-12-24T18:58:24.392Z"
   },
   "getbinks.com": {
     "name": "Binks",
@@ -1348,7 +1348,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:20.609Z"
+    "checked": "2026-12-24T18:58:24.837Z"
   },
   "cradlefinance.com": {
     "name": "Cradle",
@@ -1356,7 +1356,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:17.054Z"
+    "checked": "2026-12-24T18:58:24.279Z"
   },
   "statiq.in": {
     "name": "Statiq.",
@@ -1531,8 +1531,8 @@
     "source": "YC Winter 2021",
     "ats": null,
     "slug": null,
-    "reachable": false,
-    "checked": "2026-12-24T06:25:19.465Z"
+    "reachable": true,
+    "checked": "2026-12-24T18:58:27.494Z"
   },
   "betterhalf.ai": {
     "name": "Betterhalf",
@@ -1773,7 +1773,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:21.564Z"
+    "checked": "2026-12-24T18:58:24.602Z"
   },
   "fieldproxy.ai": {
     "name": "Fieldproxy",
@@ -1837,7 +1837,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:29.145Z"
+    "checked": "2026-12-24T18:58:24.597Z"
   },
   "kaagaz.app": {
     "name": "Kaagaz",
@@ -1853,7 +1853,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:30.342Z"
+    "checked": "2026-12-24T18:58:24.921Z"
   },
   "savein.money": {
     "name": "SaveIN",
@@ -1861,7 +1861,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:20.032Z"
+    "checked": "2026-12-24T18:58:24.945Z"
   },
   "materialdepot.in": {
     "name": "Material Depot",
@@ -1877,7 +1877,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:21.968Z"
+    "checked": "2026-12-24T18:58:26.833Z"
   },
   "gosats.io": {
     "name": "GoSats",
@@ -2247,7 +2247,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:08.893Z"
+    "checked": "2026-12-24T18:58:20.671Z"
   },
   "pando.ai": {
     "name": "Pando",
@@ -2319,7 +2319,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:09.200Z"
+    "checked": "2026-12-24T18:58:20.915Z"
   },
   "fareye.com": {
     "name": "Fareye",
@@ -2478,8 +2478,8 @@
     "source": "seed list",
     "ats": null,
     "slug": null,
-    "reachable": false,
-    "checked": "2026-12-24T06:25:09.715Z"
+    "reachable": true,
+    "checked": "2026-12-24T18:58:22.090Z"
   },
   "codingninjas.com": {
     "name": "Codingninjas",
@@ -2492,10 +2492,10 @@
   "quizizz.com": {
     "name": "Quizizz",
     "source": "seed list",
-    "ats": null,
-    "slug": null,
-    "reachable": false,
-    "checked": "2026-12-24T06:25:08.874Z"
+    "ats": "lever",
+    "slug": "Wayground",
+    "open": 9,
+    "checked": "2026-12-24T18:58:24.522Z"
   },
   "keka.com": {
     "name": "Keka",
@@ -2672,7 +2672,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:16.780Z"
+    "checked": "2026-12-24T18:58:21.139Z"
   },
   "budibase.com": {
     "name": "Budibase",
@@ -2736,7 +2736,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:12.009Z"
+    "checked": "2026-12-24T18:58:23.887Z"
   },
   "sectigo.com": {
     "name": "Sectigo",
@@ -2760,7 +2760,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:10.673Z"
+    "checked": "2026-12-24T18:58:21.911Z"
   },
   "ringapp.in": {
     "name": "Ringapp",
@@ -2768,7 +2768,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:11.310Z"
+    "checked": "2026-12-24T18:58:22.234Z"
   },
   "appknox.com": {
     "name": "Appknox",
@@ -2792,7 +2792,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:11.696Z"
+    "checked": "2026-12-24T18:58:22.654Z"
   },
   "recurly.com": {
     "name": "Recurly",
@@ -2816,7 +2816,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:11.137Z"
+    "checked": "2026-12-24T18:58:21.638Z"
   },
   "levo.ai": {
     "name": "Levo",
@@ -2864,7 +2864,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:12.127Z"
+    "checked": "2026-12-24T18:58:22.950Z"
   },
   "mobikwik.com": {
     "name": "Mobikwik",
@@ -2888,7 +2888,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:13.011Z"
+    "checked": "2026-12-24T18:58:23.726Z"
   },
   "upstox.com": {
     "name": "Upstox",
@@ -2912,7 +2912,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:11.773Z"
+    "checked": "2026-12-24T18:58:22.687Z"
   },
   "angelone.in": {
     "name": "Angelone",
@@ -2928,7 +2928,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:12.530Z"
+    "checked": "2026-12-24T18:58:22.982Z"
   },
   "stashfin.com": {
     "name": "Stashfin",
@@ -2936,7 +2936,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:12.240Z"
+    "checked": "2026-12-24T18:58:22.997Z"
   },
   "scripbox.com": {
     "name": "Scripbox",
@@ -2976,7 +2976,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:43.469Z"
+    "checked": "2026-12-24T18:58:54.359Z"
   },
   "bureau.id": {
     "name": "Bureau",
@@ -3033,7 +3033,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:13.193Z"
+    "checked": "2026-12-24T18:58:23.541Z"
   },
   "airmeet.com": {
     "name": "Airmeet",
@@ -3097,7 +3097,7 @@
     "ats": null,
     "slug": null,
     "reachable": false,
-    "checked": "2026-12-24T06:25:21.630Z"
+    "checked": "2026-12-24T18:58:26.062Z"
   },
   "ecomp.so": {
     "name": "Efficient Computation Inc.",

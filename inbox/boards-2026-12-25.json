@@ -1,0 +1,292 @@
+{
+  "pulled": "2026-12-25",
+  "scanned": 355,
+  "survived": 181,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Momentus Technologies Group",
+      "title": "AI Applications Engineer",
+      "url": "https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer?utm_source=api",
+      "posted": "2026-12-24T14:14:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Applications-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: typescript, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/webengage/jobs/senior-devops-engineer",
+      "grade": "C",
+      "score": 52,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "WebEngage",
+      "title": "Senior DevOps Engineer",
+      "url": "https://himalayas.app/companies/webengage/jobs/senior-devops-engineer?utm_source=api",
+      "posted": "2026-12-24T12:37:20.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "Cloud-Infrastructure-Engineer",
+        "Platform-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "nginx",
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "senior-titled",
+        "0-1 years ok",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/infracloud/jobs/sre-security-engineer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "InfraCloud",
+      "title": "SRE - Security Engineer",
+      "url": "https://himalayas.app/companies/infracloud/jobs/sre-security-engineer?utm_source=api",
+      "posted": "2026-12-24T12:37:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Security-Engineer",
+        "Site-Reliability-Engineer",
+        "DevSecOps-Engineer",
+        "Platform-Security-Engineer",
+        "Cloud-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes",
+          "k8s"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: kubernetes, k8s",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "grade": "D",
+      "score": 42,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Wrike",
+      "title": "Staff Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "posted": "Wed, 25 Nov 2026 06:03:11 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0018/8585/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Poland - Remote </p> <div class=\"content-intro\"><div>Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work.</div> <div>&nbsp;</div> <div>Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you.</div> <div>&nbsp;</div> <div><strong>Our vision:&nbsp; </strong>A world where everyone is free to focus on their most purposeful work, together.&nbsp;</div> <div>&nbsp;</div></div><h3><strong>About the Role:&nbsp;</strong>&nbsp;</h3> <p>You'll help build the very AI-powered platform you use every day, with real autonomy over the features you ship. Wrike’s Backend Reliability (BRE) team is the backbone of our backend infrastructure and the guardian of our uptime. Our mission is to achieve and sustain 99.99% availability while building the tools, components, and safety nets that the entire engineering organization relies on. As a Senior / Staff Backend Engineer on this team, you won’t just close tickets - you’ll architect core reliability solutions that shape how Wrike scales, performs, and recovers from failure.</p> <h3><strong>Your Impact:&nbsp;</strong>&nbsp;</h3> <ul> <li>Design, build, and maintain critical reliability components such as HTTP rate limiters, internal DB schema migration tools, circuit breakers, and distributed Redis-based caching.&nbsp;&nbsp;</li> <li>Troubleshoot complex production issues, optimize PostgreSQL usage, and ensure our distributed systems remain performant and stable under high load.&nbsp;&nbsp;</li> <li>Lead preliminary investigations during severe production incidents: identify likely root causes, assess impact, and propose mitigation options. The long-term fixes are then implemented by the owning team, based on your findings.&nbsp;&nbsp;</li> <li>Create scalable, reusable tools and frameworks that help other engineering teams build more resilient services.&nbsp;&nbsp;</li> <li>Leverage AI-powered tools and coding agents to accelerate development, analyze architectures, and automate repetitive or error-prone tasks.&nbsp;&nbsp;</li> <li>Influence reliability best practices across engineering by sharing knowledge, reviewing designs, and setting high technical standards.</li> </ul> <h3><strong>Your Qualifications:&nbsp;</strong>&nbsp;</h3> <ul> <li>Strong expertise with Java/JVM, building scalable, high-performance backend systems; open to leveraging other languages when appropriate.&nbsp;&nbsp;</li> <li>Solid understanding of distributed systems concepts, including high availability, CAP theorem, and fault tolerance.&nbsp;&nbsp;</li> <li>Deep experience with relational databases (PostgreSQL) and key–value / non-relational storages (Redis).&nbsp;&nbsp;</li> <li>Practical experience with containerization and cloud-native environments, including Docker and Kubernetes.&nbsp;&nbsp;</li> <li>Hands-on experience with message brokers such as RabbitMQ or Kafka.&nbsp;&nbsp;</li> <li>Ability to work independently with minimal supervision, using critical thinking to question assumptions and validate your own decisions.&nbsp;&nbsp;</li> <li>Strong written and spoken English skills suitable for collaborating in an international engineering environment.</li> </ul> <h3><strong>Standout Qualities:&nbsp;&nbsp;</strong></h3> <ul> <li>Background in infrastructure engineering or Site Reliability Engineering (SRE), including infrastructure-as-code practices.&nbsp;&nbsp;</li> <li>Experience leading technical initiatives, driving cross-team projects, and mentoring other engineers while remaining an individual contributor.&nbsp;&nbsp;</li> <li>Familiarity with observability and monitoring stacks (e.g., Graylog, Zabbix, Grafana) and/or data analytics tools such as BigQuery.&nbsp;&nbsp;</li> <li>A strong interest in how complex systems fail and a track record of designing them to recover gracefully.</li> </ul> <h3><strong>Team Dynamics:&nbsp;</strong>&nbsp;</h3> <p>You will join the Backend Reliability (BRE) team, a small, highly specialized, senior group focused solely on Wrike’s reliability. The team operates as an internal “reliability task force,” partnering closely with product and platform engineering teams across the company. You’ll collaborate with other senior engineers who value autonomy, deep technical discussions, and rigorous engineering practices. The culture is ownership-driven: you are trusted to manage your time, make architectural decisions, and drive initiatives to completion.</p> <h3><strong>Our Work Style:&nbsp;&nbsp;</strong></h3> <p>The BRE team works on core backend and infrastructure services that support millions of users. We operate in a collaborative environment that values clear communication, thoughtful design, and fast feedback loops.&nbsp;&nbsp;</p> <ul> <li>Tech focus areas include: Java/JVM-based services, PostgreSQL, Redis, Docker, Kubernetes, RabbitMQ/Kafka, and observability/monitoring tools.&nbsp;&nbsp;</li> <li>We encourage the use of modern AI-based tooling and coding agents as part of daily development and troubleshooting workflows.&nbsp;&nbsp;</li> <li>Work is organized with an emphasis on impact and reliability goals rather than ticket volume, giving you room for deep work and long-term improvements.&nbsp;&nbsp;</li> <li>Hybrid work mode (Prague, Czech Republic / Nicosia, Cyprus), with flexibility to balance focused individual work and collaborative sessions.</li> </ul> <h3><strong>What’s next?</strong></h3> <ul> <li><span>Interview with a Recruiter</span></li> <li><span>Technical interview</span></li> <li><span>System Design Interview</span></li> <li><span>Cultural interview&nbsp;<br></span></li> </ul> <p class=\"p1\">Your recruitment buddy will be <a href=\"https://www.linkedin.com/in/aleksandar-chernev-479785214/\"><span class=\"s1\">Aleksandar Chernev</span></a>, Senior Technical Recruiter.</p> <p class=\"p1\">#LI-AC1<span class=\"Apple-converted-space\">&nbsp;</span></p> <p>&nbsp;</p><div class=\"content-conclusion\"><h3><strong>Who Is Wrike and Our Culture</strong></h3> <div>We’re a team of innovators and creators who solve the complex work problems of today and tomorrow.</div> <div>&nbsp;</div> <div> <div><strong>Hybrid work mode</strong></div> <div><br> <div> <div>Wrike is our people, not a place. With 1,000+ employees collaborating across nearly every time zone, we support talent through 10 global hubs — Australia, Costa Rica, Cyprus, Czechia, Estonia, France, India, Ireland, Japan, and the United States — offering flexible ways of working that include remote work, hybrid environments, and co-working spaces across many locations.</div> <div>&nbsp;</div> <div>While flexibility looks different across teams and regions, employees located near certain hubs — particularly in Prague (CZ), Nicosia (CY), Bangalore (IN), and Rennes (FR) — are generally expected to collaborate in person around 2–3 days per week, balancing the flexibility of distributed work with opportunities for in-person collaboration and connection.</div> </div> </div> </div> <h4><strong>Our persona&nbsp;</strong></h4> <div><strong>&nbsp; Smart:</strong> We love what we do, and we’re great at it because this is our domain. Our combined knowledge in this space is unmatched.</div> <div><strong>&nbsp; Dedicated: </strong>We get up every day focused on helping our customers win. We’re committed to helping our teammates win, too!</div> <div><strong>&nbsp; Approachable:</strong> We're friendly, easy to get along with, considerate, and helpful.&nbsp;</div> <h4><strong>Our culture and Values&nbsp;</strong></h4> <p><strong> Customer-Focused</strong></p> <p><strong>We care about our customers. </strong>We understand the customer journey, experience, and value derived from Wrike. Decision-making and action-taking are done with the customer in mind.</p> <p><strong> Collaborative</strong></p> <p><strong>We work as one and win together, </strong>each bringing unique strengths that contribute to diversity of thought for better outcomes. Leveraging our own work management platform, we foster an environment of creative collaboration and shared achievement.</p> <p><strong> Creative</strong></p> <p><strong>We strive to succeed through continuous innovation. </strong>It’s our pursuit of novel concepts that helped us create a market category. We continue to cultivate a workplace that fosters creative thinking as a means of transcending conventional boundaries and empowers us to break new ground to deliver extraordinary work management solutions.&nbsp;</p> <p><strong> Committed</strong></p> <p><strong>We believe in ownership at all levels of the organization, </strong>by owning workflows from start to finish. Each member of our team is an integral part of this commitment, establishing work as a platform for personal growth and transformation, as well as collective success and growth.</p> <div>&nbsp;</div> <div> <div>Check out our&nbsp;<a href=\"https://www.linkedin.com/company/wrike/life/3fd588bf-73e8-47be-9b0a-1933d404ea88/\">LinkedIn Life Page</a>, <a href=\"https://www.wrike.com/wrike-company-culture/\">Company culture page</a>, <a href=\"https://www.instagram.com/wriketeam\">Instagram</a>, <a href=\"https://www.wrike.com/wrike-engineering/\">Wrike Engineering Team</a>,&nbsp;<a href=\"https://medium.com/wriketechclub\">Medium</a>, <a href=\"https://www.meetup.com/WrikeTechClub/?_cookie-check=wtgfN9ARYGPSGd3e\">Meetup.com</a>, <a href=\"https://www.youtube.com/c/wriketechclub\">Youtube</a> for a feel for what life is like at Wrike.&nbsp;</div> </div> <p><a href=\"https://www.glassdoor.com/Overview/Working-at-Wrike-EI_IE420969.11,16.htm\"><img src=\"https://www.glassdoor.com/pc-app/static/img/partnerCenter/badges/eng_CHECK_US_273x90.png\" alt=\"Check us out on Glassdoor.\"></a></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs\">https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems",
+          "postgresql",
+          "redis",
+          "kafka",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems, postgresql, redis",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "Staff-level title",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Mercor",
+      "title": "Audio Engineer - Fully Remote - AI Trainer",
+      "url": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer?utm_source=api",
+      "posted": "2026-12-24T16:29:27.000Z",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Audio-Engineer",
+        "Music-Producer",
+        "Mixing-Engineer",
+        "AI-Training"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): platform, remote",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Capgemini Technology Services",
+      "title": "FBS - Data Engineer - SQL and Snowflake",
+      "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake?utm_source=api",
+      "posted": "2026-12-24T09:36:52.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Analytics-Engineer",
+        "ETL-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "platform",
+          "etl",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, platform, etl",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 12,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Sumo Logic",
+      "title": "Principal Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 25 Nov 2026 18:00:10 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7054/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States <br /><strong>URL:</strong> <a href=\"http://www.sumologic.com\">http://www.sumologic.com</a> </p> <h2>Principal Systems Architect</h2> <p>Sumo Logic is a cloud-native SaaS data analytics platform that solves complex observability and security problems. Customers choose our product because it allows them to easily monitor, optimize, and secure their applications, systems, and infrastructures.</p> <p>Sumo Logic is seeking a Principal Systems Architect to lead the design and evolution of world class platform architectures that support the company’s security and observability SaaS solutions. This role is responsible for driving technical strategy as an org-wide expert whose influence cuts across the organization. They will ensure solutions are secure, resilient, scalable, cost effective while guiding a course of action based on broad organizational goals.</p> <p>Reporting directly to the Chief Product and Technology Officer (CPTO), the architect will partner closely with engineering, platform, infrastructure, security, and product teams to align architectural vision and execution. As a strategic battle-tested leader, they will direct and coordinate multiple simultaneous initiatives to deliver consistent engineering standards across Sumo Logic. The ideal candidate brings deep backend systems expertise and the ability to drive critical decisions that impact the organization and the industry at a Principal level. This role serves as the US architectural lead, partnering with architectural leadership counterparts in India.</p> <h3>Responsibilities</h3> <ul> <li>Provide technical leadership and guidance on complex technical initiatives across multiple engineering organizations.</li> <li>Partnering with the Technical Leadership Committee, establish effective architectural review processes that ensure high quality designs that cover functional and non-functional requirements.</li> <li>Champion the adoption of modern, AI-augmented development methodologies and elevate organizational engineering maturity through strategic automation, intelligent tooling, and high-scale operational workflows.</li> <li>Evaluate and guide technology selection decisions, including build vs. buy, vendor adoption, and open-source usage, to ensure alignment with platform strategy, cost efficiency, and long-term maintainability.</li> <li>Define and enforce consistent standards for tooling, frameworks, and development practices across engineering teams, ensuring alignment and interoperability in cross-functional initiatives.</li> <li>Partner with engineering leadership to identify and address architectural gaps, technical debt, and long-term platform risks.</li> <li>Provide technical leadership required to establish long term architectural vision, and partner with technical leaders, product team, and engineering leadership to roadmap and realize continual evolution and improvements, convergence, simplification, optimization and.</li> <li>Influence roadmap prioritization by aligning technical investments with business growth, customer needs, and platform sustainability.</li> <li>Mentor and coach engineers and technical leads in system architecture, distributed systems thinking, and engineering best practices.</li> </ul> <h3>Required Qualifications and Skills</h3> <ul> <li>15+ years experience in Engineering, Architecture or related fields.</li> <li>Proven expertise navigating globally distributed, remote-first environments, with a demonstrated ability to drive technical alignment and foster seamless collaboration across engineering teams in diverse time zones.</li> <li>Demonstrated, repeatable ability to build, deliver, and evolve large scale data intensive cloud native architectures with widespread usage by customers.</li> <li>Excellent communication and collaboration skills with the ability to work effectively across technical and non-technical stakeholders in multiple geographies and time zones.</li> <li>Extensive experience designing and operating large-scale, multi-tenant backend or distributed systems within a SaaS environment.</li> <li>Strong expertise in cloud native backend architecture, APIs, microservices, and event-driven systems.</li> <li>Experience building highly available, resilient, and performant systems running in public cloud environments such as AWS, Azure, or GCP.</li> <li>Strong knowledge of data architecture, messaging systems, caching strategies, and storage technologies.</li> <li>Deep experience with designing and operating complex data pipelines with Apache Kafka or similar technologies.</li> <li>Experience with data storage, indexing, and retrieval technologies.</li> <li>Deep understanding of containerized workloads and advanced Kubernetes ecosystem concepts.</li> <li>Expertise in GitOps and modern software CI/CD and software delivery practices that verify functional, non-functional, and performance requirements while balancing development productivity and velocity.</li> <li>Ability to lead complex technical initiatives and influence architecture decisions across multiple engineering teams.</li> <li>Experience mentoring engineers and driving engineering excellence within high-performing teams.</li> <li>Background in security, monitoring, observability, or data-intensive platforms is strongly preferred.</li> <li>Passion for solving complex technical challenges in fast-paced, high-scale environments.</li> <li>Deep Knowledge and experience with SRE and principles and best practices required for global SaaS operations including reliability, security, scalability, and efficiency.1</li> </ul> <h3>Preferred Experience</h3> <ul> <li>Production experience with large scale architectures in AWS leveraging compute, storage, and networking resources and related features.</li> <li>Experience in JVM, Java, Scala, Go, Python, and TypeScript.</li> <li>Background in security, monitoring, observability, or data-intensive platforms.</li> </ul> <h3>About</h3> <p><span>Sumo Logic, Inc. helps make the digital world secure, fast, and reliable by unifying critical security and operational data through its Intelligent Operations Platform. Built to address the increasing complexity of modern cybersecurity and cloud operations challenges, we empower digital teams to move from reaction to readiness—combining agentic AI-powered SIEM and log analytics into a single platform to detect, investigate, and resolve modern challenges. Customers around the world rely on Sumo Logic for trusted insights to protect against security threats, ensure reliability, and gain powerful insights into their digital environments. For more information, visit</span><a href=\"http://www.sumologic.com/\"><span> www.sumologic.com.</span></a></p> <p><a href=\"https://www.sumologic.com/privacy-statement/\"><span>Sumo Logic Privacy Policy</span></a><span>. Employees will be responsible for complying with applicable federal privacy laws and regulations, as well as organizational policies related to data protection.</span></p> <p><span>The expected annual base salary range for this position is $213,000 - $250,000. Compensation varies based on a variety of factors which include (but aren’t limited to) role level, skills and competencies, qualifications, knowledge, location, and experience. In addition to base pay, certain roles are eligible to participate in our bonus or commission plans and equity awards. We also offer a comprehensive benefits package, including medical, dental, and vision insurance, a 401(k) retirement plan, and paid time off.</span></p> <p><span>This position will remain open until filled; there is no application deadline. To be considered, please submit your application.</span><span>&nbsp;</span></p> <p><span>Must be authorized to work in the United States at the time of hire and for the duration of employment. At this time, we are not able to offer new non-immigrant visa sponsorship or OPT hiring for this position.</span></p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sumo-logic-principal-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript",
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "Principal-level title",
+        "15+ years stated",
+        "reachable: India-based"
+      ]
+    }
+  ]
+}

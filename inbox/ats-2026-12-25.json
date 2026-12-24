@@ -1,0 +1,37 @@
+{
+  "pulled": "2026-12-25",
+  "scanned": 780,
+  "survived": 70,
+  "hits": [
+    {
+      "id": "ashby:spotdraft:1258aea7-4948-4ff6-a973-cc1646371f92",
+      "grade": "F",
+      "score": 13,
+      "source": "ashby (seed list)",
+      "company": "Spotdraft",
+      "domain": "spotdraft.com",
+      "title": "Senior Legal Engineer",
+      "url": "https://jobs.ashbyhq.com/spotdraft/1258aea7-4948-4ff6-a973-cc1646371f92",
+      "posted": "2026-12-24T11:21:25.628+00:00",
+      "location": "SpotDraft HQ, Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack (weak): python, platform",
+        "senior-titled",
+        "4+ years stated (stretch)",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,10 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore** — B | Thu, 24 Dec 2026 | YourStory: https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore | why: sector: ai; funding: fresh funding
+- [ ] **Zouk** — C | Thu, 24 Dec 2026 | Inc42: https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/ | why: stage: late-stage; funding: raises
+- [ ] **Precision Engineering Startup Five Lasercut** — D | Thu, 24 Dec 2026 | Inc42: https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/ | why: funding: raised
+
 - [ ] **Atomberg Innovation** — C | Thu, 24 Dec 2026 | YourStory: https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round | why: funding: raises
 
 - [ ] **Bounce** — C | Wed, 23 Dec 2026 | Inc42: https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/ | why: funding: raises; also: YourStory

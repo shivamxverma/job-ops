@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Atomberg Innovation** — C | Thu, 24 Dec 2026 | YourStory: https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round | why: funding: raises
+
 - [ ] **Bounce** — C | Wed, 23 Dec 2026 | Inc42: https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/ | why: funding: raises; also: YourStory
 - [ ] **India tech funding holds steady at $11.9B as deal activity contracts: Tracxn** — C | Wed, 23 Dec 2026 | YourStory: https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts | why: funding: funding round
 

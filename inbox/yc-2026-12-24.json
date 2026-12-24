@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-24",
-  "scanned": 521,
-  "survived": 11,
+  "scanned": 1104,
+  "survived": 21,
   "hits": [
     {
       "id": 132703,
@@ -43,6 +43,45 @@
         "remote",
         "0-1 years ok",
         "posted about 4 hours ago"
+      ],
+      "source": "yc-grid"
+    },
+    {
+      "id": 132742,
+      "grade": "F",
+      "score": 18,
+      "company": "OneText",
+      "batch": "W23",
+      "title": "Senior AI Engineer",
+      "location": "San Francisco, CA, US / Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "3+ years",
+      "salaryRange": "$150K - $180K",
+      "equityRange": "",
+      "skills": [],
+      "oneLiner": "Frictionless payments via SMS",
+      "createdAt": "about 5 hours",
+      "lastActive": "about 2 hours",
+      "teamSize": 6,
+      "stage": "Early",
+      "tags": [
+        "Fintech",
+        "Payments",
+        "Consumer",
+        "B2B",
+        "E-commerce"
+      ],
+      "website": "https://onetext.com",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/onetext/jobs/xr0OnQ1-senior-ai-engineer",
+      "companyUrl": "https://www.ycombinator.com/companies/onetext",
+      "why": [
+        "6-person team",
+        "story fit (AI vocab only): ai",
+        "remote",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "posted about 5 hours ago"
       ],
       "source": "yc-grid"
     }

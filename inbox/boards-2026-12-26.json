@@ -1,0 +1,886 @@
+{
+  "pulled": "2026-12-26",
+  "scanned": 352,
+  "survived": 190,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
+      "grade": "B",
+      "score": 70,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T02:46:36.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Network-Software-Engineer",
+        "Software-Engineer",
+        "Developer",
+        "Distributed-Systems-Developer",
+        "AI-Automation-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer",
+          "developer tools"
+        ],
+        "weak": [
+          "full-stack",
+          "backend",
+          "platform",
+          "automation",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer, developer tools",
+        "story fit: CodeSM/Yuvro/Storix (developer tools)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139508",
+      "grade": "B",
+      "score": 63,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Solvative",
+      "title": "AI/ML Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+      "posted": "2026-12-24T08:20:20+00:00",
+      "location": "Asia",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [
+        "programming"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "3+ years stated (stretch)",
+        "reachable: India-based",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vertex-inc/jobs/ai-security-engineer-information-security",
+      "grade": "C",
+      "score": 53,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Vertex Inc.",
+      "title": "AI Security Engineer Information Security",
+      "url": "https://himalayas.app/companies/vertex-inc/jobs/ai-security-engineer-information-security?utm_source=api",
+      "posted": "2026-12-25T03:13:24.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "AI-Security-Engineer",
+        "Security-Engineer",
+        "Application-Security-Engineer",
+        "Product-Security-Engineer",
+        "Cloud-Security-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "platform",
+          "automation",
+          "pipeline",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/momentum-financial-services-group/jobs/site-reliability-engineer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Momentum Financial Services Group",
+      "title": "Site Reliability Engineer",
+      "url": "https://himalayas.app/companies/momentum-financial-services-group/jobs/site-reliability-engineer?utm_source=api",
+      "posted": "2026-12-25T06:28:17.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Site-Reliability-Engineer",
+        "DevOps-Engineer",
+        "Platform-Engineer",
+        "Cloud-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
+      "grade": "C",
+      "score": 45,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T03:12:55.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Data-Engineering-Software-Engineer",
+        "AI-Data-Platform-Engineer",
+        "AI-Data-Engineer",
+        "AI-Data-Infrastructure-Engineer",
+        "Software-Engineer",
+        "Data-Platform-Engineer",
+        "Data-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "platform engineer"
+        ],
+        "weak": [
+          "platform",
+          "pipeline",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: platform engineer",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation",
+      "grade": "C",
+      "score": 45,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Machine Learning and Accelerators (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T02:51:32.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "AI-ML-Software-Engineer",
+        "AI-Accelerator-Engineer",
+        "Accelerator-Software-Engineer",
+        "Software-AI-Engineer",
+        "Software-Engineer",
+        "AI-Development-Engineer",
+        "AI-ML-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "infrastructure engineer"
+        ],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: infrastructure engineer",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/vertex-inc/jobs/software-support-engineer-ii",
+      "grade": "F",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Vertex Inc.",
+      "title": "Software Support Engineer II",
+      "url": "https://himalayas.app/companies/vertex-inc/jobs/software-support-engineer-ii?utm_source=api",
+      "posted": "2026-12-25T02:47:38.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Support-Engineer",
+        "Technical-Support-Engineer",
+        "Application-Support-Engineer",
+        "Software-Support-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "founding engineer"
+        ],
+        "weak": []
+      },
+      "why": [
+        "stack: founding engineer",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/reactive-markets/jobs/c-software-engineer-6673130448",
+      "grade": "D",
+      "score": 43,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Reactive Markets",
+      "title": "C++ Software Engineer",
+      "url": "https://himalayas.app/companies/reactive-markets/jobs/c-software-engineer-6673130448?utm_source=api",
+      "posted": "2026-12-25T02:42:14.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Software-Engineer-C++",
+        "Developer",
+        "Software-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "linux",
+          "c++",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, aws, linux",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "D",
+      "score": 42,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Sardine",
+      "title": "QA Automation Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 27 Nov 2026 11:20:51 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7579/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Japan </p> <p><strong>Who we are:</strong></p><p>Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardine’s platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices, 800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward Jones, ZoomInfo, and Checkout.com rely on Sardine to secure and grow trust in their products.</p><p></p><p><strong>Our culture:</strong></p><ul><li><p>We hire talented, self-motivated individuals with extreme ownership and high growth orientation. </p></li><li><p>We value performance and not hours worked. We believe you shouldn't have to miss your family dinner, your kid's school play, friends get-together, or doctor's appointments for the sake of adhering to an arbitrary work schedule.</p></li><li><p>We're a remote-first team spread across time zones, so no office to report to - work from wherever helps you do your best work. Just a couple of things to keep in mind: pay is based on where you're located, and you'll need to keep a home base in the country you're hired in. So while we love the \"coffee shop today, mountains tomorrow\" life, this isn't a passport-optional, work-from-anywhere-on-Earth kind of remote - think flexible <em>within</em> your country, not borderless.</p></li></ul><p></p><p><strong>Location:</strong></p><ul><li><p>Remote - <strong>Japan</strong></p></li></ul><h2>About the role</h2><p>As we expand globally, we’re looking for passionate QA automation engineer. You’ll be part of global QA team, working closely with both global team and client-facing team in APAC region. This role requires business-level English and Japanese skills.</p><p>You will design a clear set of test scenarios, decide what to automate and what to keep manual, and work with stakeholders across Engineering, Product, Professional Services, and our clients, including banks.</p><h2>What you'll be doing</h2><ul><li><p>Own automated coverage for APIs and client-facing dashboard in sandbox and production</p></li><li><p>Be the named QA on APAC bank integrations: structured test scenarios, UAT support, regression tests.</p></li><li><p>Set the automation strategy for the surface you own: what runs in CI, what stays exploratory, and what is better left manual.</p></li><li><p>Work with engineers across the full SDLC and shift left. Join design and planning so quality is in the conversation before code is written.</p></li><li><p>Find, record, and document defects so engineer and customer partners can both act on them.</p></li><li><p>Partner with Professional Services and Post-Sales on structured acceptance testing for bank and enterprise deployments.</p></li><li><p>Own the health of the suites you run in CI so failures are real and actionable.</p></li></ul><h2>What you'll bring</h2><ul><li><p>Strong hands-on automation (API first, in TypeScript or JavaScript), with a clear strategy for what to automate. Our suites run on Cypress; Playwright or similar experience transfers.</p></li><li><p>You can organize test scenarios so someone else can read the map: scope, priority, automation vs. evidence.</p></li><li><p>5+ years in software quality, including owning a product or integration end to end.</p></li><li><p>Great written and verbal communication skills in English and Japanese for both internal and external communication.</p></li><li><p>Strong ownership on everything around quality</p></li><li><p>Hands-on with CI and a habit of keeping suites maintainable.</p></li><li><p>Experience in Software Engineering is a plus</p></li><li><p>Experience in working SaaS company is a plus</p></li></ul><p>Nice to have: experience with banks or regulators in APAC (for example data privacy under APPI in Japan); Cypress or similar for the occasional UI path; reading Go (our services and their unit tests); Qase or another test-management tool; prior file-based or batch testing.</p><p></p><p><strong>Benefits we offer:</strong></p><ul><li><p>Generous compensation in cash and equity</p></li><li><p>Early exercise for all options, including pre-vested</p></li><li><p>Work from anywhere: Remote-first Culture</p></li><li><p>Flexible paid time off and Year-end break</p></li><li><p>Health insurance, dental, and vision coverage for employees and dependents - <em>US and Canada specific</em></p></li><li><p>4% matching in 401k / RRSP - <em>US and Canada specific</em></p></li><li><p>MacBook Pro delivered to your door</p></li><li><p>One-time stipend to set up a home office — desk, chair, screen, etc.</p></li><li><p>Monthly meal stipend</p></li><li><p>Monthly social meet-up stipend</p></li><li><p>Annual health and wellness stipend</p></li><li><p>Annual Learning stipend</p></li></ul><p></p><p>Join a fast-growing company with world-class professionals from around the world. If you are seeking a meaningful career, you found the right place, and we would love to hear from you.</p><p></p><p><em>To learn more about how we process your personal information and your rights in regards to your personal information as an applicant and Sardine employee, please visit our </em><a href=\"https://www.sardine.ai/applicant-and-worker-privacy-notice\"><em>Applicant and Worker Privacy Notice</em></a><em>.</em></p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sardine-qa-automation-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "fully distributed"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript",
+          "sandbox",
+          "playwright"
+        ],
+        "weak": [
+          "javascript",
+          "full-stack",
+          "platform",
+          "automation",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, sandbox, playwright",
+        "story fit: CodeSM/Yuvro/Storix (sandbox)",
+        "5+ years stated",
+        "reachable: fully distributed"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Medical Devices (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T03:17:32.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Medical-Device-Software-Engineer",
+        "Medical-Software-Engineer",
+        "Software-AI-Engineer",
+        "Software-Engineer-Healthcare-Applications",
+        "Healthcare-AI-Engineer",
+        "AI-ML-Software-Engineer",
+        "Software-Engineer",
+        "AI-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ai agent, remote",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Bioinformatics (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T03:10:05.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Software-Developer-Bioinformatics",
+        "Bioinformatics-Engineer",
+        "Bioinformatics-Software-Developer",
+        "Bioinformatics-Developer",
+        "Computational-Genomics-Engineer",
+        "Bioinformatician",
+        "Software-Engineer",
+        "Software-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ai agent, remote",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Navigation and Positioning (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T03:02:47.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Navigation-Software-Engineer",
+        "Software-Engineer-(Robotics)",
+        "Positioning-Systems-Engineer",
+        "Autonomous-Vehicle-Software-Engineer",
+        "Software-Engineer",
+        "Applied-AI-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ai agent, remote",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Quantum Computing (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T03:01:18.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Quantum-Computing-Software-Engineer",
+        "Quantum-Computing-Engineer",
+        "Quantum-Algorithm-Developer",
+        "Quantum-Systems-Engineer",
+        "Quantum-Research-Engineer",
+        "Software-Engineer",
+        "Developer",
+        "AI-Research-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ai agent, remote",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "G2i Inc.",
+      "title": "Software Engineer, Physics (AI Task Creation)",
+      "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation?utm_source=api",
+      "posted": "2026-12-25T02:53:50.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Software-AI-Engineer",
+        "AI-Development-Engineer",
+        "AI-ML-Software-Engineer",
+        "Computational-Physics-Developer",
+        "Software-Engineer",
+        "Developer",
+        "AI-Engineer",
+        "Applied-AI-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ai agent, remote",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mcfadyen-digital/jobs/senior-adobe-commerce-developer-remote",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "McFadyen Digital",
+      "title": "Senior Adobe Commerce Developer - Remote",
+      "url": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-adobe-commerce-developer-remote?utm_source=api",
+      "posted": "2026-12-25T01:22:39.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Adobe-Commerce-Developer",
+        "Magento-Developer",
+        "E-Commerce-Developer",
+        "Backend-Engineer",
+        "PHP-Developer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "backend",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, ci/cd, backend",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Corvex",
+      "title": "Network Automation Engineer, GPU Cloud Infrastructure",
+      "url": "https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure?utm_source=api",
+      "posted": "2026-12-25T16:58:12.000Z",
+      "location": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include British Indian Ocean Territory/India"
+      },
+      "tags": [
+        "Network-Automation-Engineer",
+        "Network-Engineer",
+        "Infrastructure-Software-Engineer",
+        "Network-Software-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "ai agent"
+        ]
+      },
+      "why": [
+        "stack (weak): python, ci/cd, platform",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include British Indian Ocean Territory/India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-gcp-engineer-terraform-technical-coordination-100-remote-india",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Kapres Technology, S.L.",
+      "title": "Senior GCP Engineer – Terraform & Technical Coordination | 100% Remote (India)",
+      "url": "https://himalayas.app/companies/kapres-technology-s-l/jobs/senior-gcp-engineer-terraform-technical-coordination-100-remote-india?utm_source=api",
+      "posted": "2026-12-25T14:35:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "GCP-Engineer",
+        "Cloud-Engineer",
+        "Infrastructure-Engineer",
+        "DevOps-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, pipeline",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 12,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Vultr",
+      "title": "Principal Engineer, Network Security",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 27 Nov 2026 12:00:39 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7157/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - United States </p> <h2>Who We Are</h2><p>Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company.</p><p><strong>Vultr Cares</strong></p><ul><li><p>100% company-paid insurance premiums for employee medical, dental and vision plans.</p></li><li><p>401(k) plan that matches 100% up to 4%, with immediate vesting</p></li><li><p>Professional Development Reimbursement of $2,500 each year</p></li><li><p>11 Holidays + Paid Time Off Accrual + Rollover Plan </p></li><li><p>Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year</p></li><li><p>$500 stipend for remote office setup in first year + $400 each following year</p></li><li><p>Internet reimbursement up to $75 per month</p></li><li><p>Gym membership reimbursement up to $50 per month</p></li><li><p>Company paid Wellable subscription</p></li></ul><p></p><p><strong>Join Vultr</strong></p><p>Vultr is seeking a Principal Engineer, Network Security to build the infrastructure and policy framework that detects and stops abuse on the Vultr network. This is a key role which sits at the intersection between network engineering, security, and distributed systems, working cross-functionally to drive successful outcomes for the business. You will design and lead systems that find intrusion activity, botnet command-and-contro, spam, and proxy farming across our global footprint, using our flow platform and AI/ML-based analytics. You will also strengthen our DDoS defenses by developing sensors, detection analytics, and backbone best practices that work with our scrubbing infrastructure. We are looking for someone who has built network abuse detection at a large service provider or hyperscaler. Your work protects the reputation of Vultr IP space and ASN, and gives enterprise and AI customers proof that their network is protected. This is your opportunity to join our fast growing team and build network security that customers can see and trust.</p><p></p><p><strong>Key Responsibilities</strong></p><ul><li><p>Architect and build a comprehensive network abuse detection platform covering intrusion activity, botnet C2, outbound spam, scanning, proxy farming, and compromised or malicious tenant workloads</p></li><li><p>Develop detections from flow telemetry (NetFlow/IPFIX/sFlow), BGP, DNS, and platform metadata; design for a distributed, large-scale, backbone network with hundreds of egress points </p></li><li><p>Apply AI/ML and statistical methods (anomaly detection, behavioral baselining, graph analysis, classification) to find abuse at scale, with clear handling of false positive and false negative trade-offs</p></li><li><p>Define the abuse and security policy framework: detection thresholds, automated response actions (rate limiting, null routing, Flowspec, port blocking, tenant suspension), escalation paths, and appeal processes</p></li><li><p>Build DDoS sensors and detection analytics that feed our scrubbing infrastructure; improve time-to-detect and time-to-mitigate for volumetric and application-layer attacks</p></li><li><p>Set backbone network security best practices, such as RTBH, BGP Flowspec, uRPF/BCP38 anti-spoofing, RPKI/ROV, control-plane protection, and edge ACL standards</p></li><li><p>Integrate threat intelligence feeds, IP reputation sources, and abuse reports into automated detection and response workflows</p></li><li><p>Protect and restore the reputation of Vultr IP space; work with email providers, CDNs, and blocklist operators to delist legitimate customers quickly and programmatically</p></li><li><p>Reduce manual work for the abuse and support teams through automation, tooling, and clear signals they can act on</p></li><li><p>Identify and build revenue-generating security features, such as customer-facing DDoS and threat visibility, security add-ons, and compliance evidence for enterprise and AI customers</p></li><li><p>Mentor engineers, lead design reviews, and partner with Network Engineering, Operations, Trust &amp; Safety, Legal, and Product</p><p></p></li></ul><p><strong>Qualifications</strong></p><ul><li><p>10+ years in network security or infrastructure engineering, including 5+ years building abuse, threat, or DDoS detection at a large service provider, CDN, or hyperscaler </p></li><li><p>Proven track record of detecting botnet C2, spam, scanning, proxy/residential-proxy abuse, and compromised hosts from flow and metadata at scale</p></li><li><p>Expert in flow telemetry (NetFlow, IPFIX, sFlow) and its limits, including sampling, and in using it for security analytics without relying on full packet capture</p></li><li><p>Deep knowledge of DDoS attack types and mitigation: volumetric, protocol, and application-layer attacks; scrubbing center architecture; RTBH and BGP Flowspec</p></li><li><p>Strong grasp of IP networking and routing security, including BGP, RPKI/ROV, uRPF/BCP38, MPLS, Segment Routing, and Traffic Engineering; SLOs and SLAs; peering and transit</p></li><li><p>Experience applying ML and data science to security problems, such as anomaly detection, clustering, and supervised classification, and running them in production</p></li><li><p>Strong programming skills in Go, Python, Rust, or similar, with experience building high-volume data pipelines (Kafka, ClickHouse, or similar) and real-time detection services</p></li><li><p>Familiarity with threat intelligence, IP reputation and blocklist ecosystems</p></li><li><p>Strong experience working cross-functionally with peers in other teams and functions, driving successful outcomes</p></li><li><p>Excellent written and verbal communication - able to produce crisp briefs for executives and detailed design docs for engineering teams</p></li><li><p>Willingness to take part in escalations for major security incidents</p><p></p></li></ul><p><strong>Compensation</strong></p><p>$150,000-$185,000</p><p><em>Final compensation will vary depending on years of experience, background/skill set, location, and applicable laws.</em></p><h2><strong>Inclusion &amp; Privacy</strong></h2><p>We are an equal opportunity employer and are committed to creating an inclusive environment for all employees. We welcome applications from individuals of all backgrounds and experiences, and we prohibit discrimination based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected status under applicable laws. Vultr will consider qualified applicants with arrest or conviction records in accordance with applicable laws and will not conduct a background check until after an offer of employment has been extended and accepted.</p><p>We also take your privacy seriously. We handle personal information responsibly and follow applicable laws, including U.S. privacy rules and India’s Digital Personal Data Protection Act, 2023. Your data is used only for legitimate business purposes and is protected with proper security measures.</p><p>Where allowed by law, applicants may request details about the data we collect, access or delete their information, withdraw consent for its use, and opt out of nonessential communications. For more details, please see our <a href=\"https://www.vultr.com/legal/privacy/\">Privacy Policy</a>.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-security?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kafka"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "platform",
+          "real-time",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kafka",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "Principal-level title",
+        "5+ years stated",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 12,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Vultr",
+      "title": "Principal Engineer, Network Software (Traffic & Modeling)",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Fri, 27 Nov 2026 11:40:39 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7157/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - United States </p> <h2>Who We Are</h2><p>Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company.</p><p><strong>Vultr Cares</strong></p><ul><li><p>100% company-paid insurance premiums for employee medical, dental and vision plans.</p></li><li><p>401(k) plan that matches 100% up to 4%, with immediate vesting</p></li><li><p>Professional Development Reimbursement of $2,500 each year</p></li><li><p>11 Holidays + Paid Time Off Accrual + Rollover Plan </p></li><li><p>Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year</p></li><li><p>$500 stipend for remote office setup in first year + $400 each following year</p></li><li><p>Internet reimbursement up to $75 per month</p></li><li><p>Gym membership reimbursement up to $50 per month</p></li><li><p>Company paid Wellable subscription</p></li></ul><p></p><p><strong>Join Vultr</strong></p><p>Vultr is seeking a Principal Engineer, Network Software (Network Traffic &amp; Modeling) to architect and build the platforms that tell us, and our customers, what is happening on the Vultr network. You will own the end-to-end architecture of our network modeling/source of truth (SOT) and traffic analytics platforms. You will enable revenue-generating features, such as traffic analytics and differentiated billing, as well as build distributed systems for key platform abilities. You will also build data-driven tooling for backbone, peering, and transit capacity planning and vendor engagement, and model network resilience against defined SLOs as we bring new sites online around the world. The ideal candidate is a senior software engineer who has built flow and telemetry pipelines at service provider scale and understands the network those pipelines describe. This is your opportunity to join our fast growing team and build the data foundation for how Vultr plans, sells, and protects its global network.</p><p></p><p><strong>Key Responsibilities</strong></p><ul><li><p>Own the holistic architecture of Vultr's traffic analytics and network modeling/SOT platforms, from data collection and enrichment through storage, APIs, and customer-facing products</p></li><li><p>Build destination-based billing: classify traffic by destination, path, and cost and deliver accurate, auditable usage data to billing systems</p></li><li><p>Integrate with existing platforms and APIs; build services for data enrichment, reconciliation, and automation on top of them</p></li><li><p>Lead buy vs. build analysis and overall architecture for foundational infrastructure such as flow collection/storage/presentation and network modeling</p></li><li><p>Build capacity planning tooling for backbone, peering, and transit: traffic matrix generation, demand forecasting, what-if and failure simulation, and upgrade timing recommendations</p></li><li><p>Build foundational infrastructure and tooling for measuring network performance and security, including synthetic/real user monitoring (RUM)</p></li><li><p>Develop network resilience models that test topology and capacity against defined SLOs, quantify risk of single points of failure, and guide design for new site builds</p></li><li><p>Produce data-driven analysis that supports carrier, IX, and transit vendor negotiations, such as cost per bit, traffic by ASN and region, and peering opportunities</p></li><li><p>Set engineering standards for your team: code quality, testing, observability, CI/CD, and operational readiness; mentor engineers and lead design reviews</p></li><li><p>Partner with Network Engineering, Platform, Operations, Security, Billing, and Product to turn requirements into reliable, scalable production services</p></li></ul><p></p><p><strong>Qualifications</strong></p><ul><li><p>10+ years of software engineering experience, including 5+ years building network data, observability, or automation platforms at a cloud provider, ISP, CDN, or hyperscaler</p></li><li><p>Expert in flow and telemetry data: NetFlow/IPFIX, sFlow, BMP, SNMP, streaming telemetry (gNMI/OpenConfig), and enrichment with BGP, RPKI, geo-IP, and customer metadata</p></li><li><p>Proven experience designing high-volume data pipelines and stores: Kafka or similar streaming systems, ClickHouse or other columnar/time-series databases, and stream processing frameworks</p></li><li><p>Strong programming skills in Go, Python, Rust, or similar; experience building REST/GraphQL APIs and multi-tenant services with strong data isolation</p></li><li><p>Experience with network SOT and automation tooling, such as NetBox/Nautobot, and integrating SaaS platforms like Kentik into production workflows</p></li><li><p>Deep knowledge of IP networking, including BGP, peering and transit economics, Segment Routing, MPLS, and Traffic Engineering; SLOs and SLAs</p></li><li><p>Experience with capacity planning and network modeling: traffic matrices, demand forecasting, failure simulation</p></li><li><p>Experience building usage metering or billing data pipelines where accuracy and auditability matter</p></li><li><p>Comfort with cloud-native infrastructure: Kubernetes, containers, infrastructure as code, CI/CD, and agentic coding tools</p></li><li><p>Familiarity with modeling data sources and tooling, including BGP-LS and BMP for real-time topology and routing state, graph databases such as Neo4j for modeling topology and dependencies, and network digital twin or simulation platforms</p></li><li><p>Familiarity with GIS development and building tools to enable network planning at layers 1 and up</p></li><li><p>Track record of strong cross-functional leadership, including mentorship and driving results with colleagues in adjacent organizations</p></li><li><p>Excellent written and verbal communication - able to produce crisp briefs for executives and detailed design docs for engineering teams</p><p></p></li></ul><p><strong>Compensation</strong></p><p>$150,000-$185,000</p><p><em>Final compensation will vary depending on years of experience, background/skill set, location, and applicable laws.</em></p><h2><strong>Inclusion &amp; Privacy</strong></h2><p>We are an equal opportunity employer and are committed to creating an inclusive environment for all employees. We welcome applications from individuals of all backgrounds and experiences, and we prohibit discrimination based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected status under applicable laws. Vultr will consider qualified applicants with arrest or conviction records in accordance with applicable laws and will not conduct a background check until after an offer of employment has been extended and accepted.</p><p>We also take your privacy seriously. We handle personal information responsibly and follow applicable laws, including U.S. privacy rules and India’s Digital Personal Data Protection Act, 2023. Your data is used only for legitimate business purposes and is protected with proper security measures.</p><p>Where allowed by law, applicants may request details about the data we collect, access or delete their information, withdraw consent for its use, and opt out of nonessential communications. For more details, please see our <a href=\"https://www.vultr.com/legal/privacy/\">Privacy Policy</a>.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/vultr-principal-engineer-network-software-traffic-modeling?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "kafka",
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "real-time",
+          "automation",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, kafka, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, kafka)",
+        "Principal-level title",
+        "5+ years stated",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/pixibo/jobs/full-stack-engineer-india",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Pixibo",
+      "title": "Full Stack Engineer - India",
+      "url": "https://himalayas.app/companies/pixibo/jobs/full-stack-engineer-india?utm_source=api",
+      "posted": "2026-12-25T08:49:35.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Web-Developer",
+        "Backend-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "javascript",
+          "aws",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/plan-a-technologies/jobs/devops-and-aqa-engineer",
+      "grade": "F",
+      "score": 8,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Plan A Technologies",
+      "title": "DevOps and AQA Engineer",
+      "url": "https://himalayas.app/companies/plan-a-technologies/jobs/devops-and-aqa-engineer?utm_source=api",
+      "posted": "2026-12-25T14:24:35.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "QA-Automation-Engineer",
+        "Automation-Testing",
+        "Cloud-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "6+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel",
+      "grade": "F",
+      "score": -15,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Leads Icon",
+      "title": "Senior Backend Engineer (Laravel) - Bilingual English/Spanish",
+      "url": "https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel?utm_source=api",
+      "posted": "2026-12-24T21:38:09.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Laravel-Developer",
+        "Backend-Engineering",
+        "Backend-Development",
+        "PHP-Engineer",
+        "Backend-Engineer",
+        "Developer",
+        "PHP-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer",
+        "senior-titled",
+        "6+ years stated",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

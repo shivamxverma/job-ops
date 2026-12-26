@@ -1,0 +1,125 @@
+{
+  "pulled": "2026-12-27",
+  "scanned": 358,
+  "survived": 193,
+  "hits": [
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "grade": "B",
+      "score": 76,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Smartsheet",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "posted": "Sat, 28 Nov 2026 06:00:59 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/0501/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> -REMOTE, USA- </p> <div class=\"content-intro\"><p>For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.</p></div><p>Smart Assist is Smartsheet's AI agent for work management, used by enterprise customers to analyze, create, and act on their work. AI Experiences builds the orchestration for Smart Assist and the user-facing implementations that expose Smartsheet's Intelligent Work capabilities to any AI surface, so users can reach the right intelligence at the right time through a coherent, reliable experience.</p> <p>AI Experiences is a pillar within Applied AI, and this is a full-stack team. The work spans these areas: the Smart Assist frontend (UI components, interaction patterns, and rendering for AI experiences across Smartsheet); the Smart Assist backend and orchestrator; UX for Smart Assist tools and agents, from response formatting and onboarding to error states. On the backend, the orchestrator routes each request to the right sub-agent based on user intent, keeps conversation state across multi-turn interactions, handles fallbacks when sub-agents are unavailable, and controls feature-flagged rollout of new capabilities. We partner closely with Agent Engineering on much of this logic.</p> <p><strong>The role.</strong> You will own features and components of Smart Assist from prototype to production, across the front end, the orchestrator and back-end services. You will turn ambiguous product asks into reliable, well-measured behavior customers can trust, and work with product, design, and AI Experience to ship.</p> <h2><span><strong>You Will:</strong></span></h2> <ul> <li>Own a core piece of the Smartsheet AI experience, or a significant part of one (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production.</li> <li>Build full-stack: user-facing components, the services behind them, and the contracts between the two, with typed APIs, clear error states, and tests.</li> <li>Design and ship agent tools, skills, MCP tools, and MCP Apps with contracts the model can use reliably, and decide when an action belongs in a tool, a service, or the model.</li> <li>Shape how agent output appears to users: streaming responses, loading and failure states, and handling of long or partial results, working with design and product.</li> <li>Build and evolve the Smart Assist orchestrator: intent-based routing to sub-agents, multi-turn conversation state, fallback and degradation handling, and feature-flag rollout of new capabilities, partnering closely with Agent Engineering. Populate the context the agent receives, such as user locale, timezone, and workspace state.</li> <li>Define how quality is measured for your area: build golden cases and scorers, set regression gates, and use traces and production signals to decide whether a failure needs a prompt, tool, context, or UI fix.</li> <li>Instrument features with tracing, structured logs, and latency, cost, and error dashboards, and act on what they show.</li> <li>Take part in on-call, security, and cost work for Smart Assist, shared with Agent Engineering. Reproduce production failures and review code for your team.</li> <li>Partner with PMs, designers, Agent Engineering, AI Platform, MCP, and data teams. Learn how customers use what you build and flag gaps in requirements and tests.</li> <li>Use AI coding tools to ship faster without lowering the quality bar.</li> </ul> <h2><span><strong>What we're building next:</strong></span></h2> <p>Our goal for the coming year is to make Smart Assist safe to trust and hard to leave. You will help shape work across four themes:</p> <ul> <li><strong>Be everywhere:</strong> an assistant that understands what you are looking at, such as the rows you have selected, and meets you in the flow of work, including smoother import and file upload.</li> <li><strong>Build the habit:</strong> an assistant that remembers how you like to work, with personal, team, and organization profiles, quick commands, and a growing UI component catalog.</li> <li><strong>Earn the trust:</strong> previews before changes apply, linked sources and explanations for results, AI edits visible in history and activity logs, and a view into the agent's reasoning.</li> <li><strong>Work together:</strong> a directory of agents, @mentions, and the ability to save and share results as pages.</li> </ul> <p>Further out, the vision is a Smart Assist that finds you before you ask: a proactive, insight-first surface that learns how your workspace works, suggests prompts personalized to you, brings in context from tools like Slack, Zoom, and documents, supports multiplayer conversations, and offers help inside the chat itself. You would help define the trust model for that experience from real customer learnings and feedback.</p> <h2><span><strong>You Have:</strong></span></h2> <ul> <li>2–4 years of professional software engineering shipping production systems.</li> <li>Strong in Python and/or TypeScript/React, with good habits in testing, code review, and debugging.</li> <li>Experience building and shipping customer-facing features end to end, including APIs, data modeling, and user-facing behavior.</li> <li>1+ years building LLM-powered features in production: tool or function calling, agent loops, prompt and context design, or multi-step workflows.</li> <li>Working knowledge of how agents fail (bad tool choice, context overflow, hallucinated arguments, runaway cost) and how to design around it.</li> <li>Experience designing eval scorers and golden datasets, and using results to make and defend a decision.</li> <li>Experience with MCP tools and MCP Apps, structured tool calling, or reusable agent skills.</li> <li>Comfort with production observability and with data-heavy environments (Databricks or equivalent).</li> <li>Evidence of using AI coding agents to ship faster without lowering the quality bar.</li> <li>Clear communication of quality, cost, and reliability findings to technical and non-technical audiences.</li> <li>Legally eligible to work in the U.S. on an ongoing basis.</li> </ul> <h2><span><strong>Strong plus:</strong></span></h2> <p>Experience with conversational or chat UI at scale; LLM tracing tools (LangSmith, Phoenix, Braintrust or similar); prompt versioning or CI-integrated evals; dashboard, charting, or data-visualization products; enterprise SaaS permissions and entitlements; prompt-injection mitigation and output validation.</p> <h2><span><strong>What success looks like:</strong></span></h2> <ul> <li><em>First 90 days:</em> ship a feature or improvement to production with eval coverage, and take your first on-call rotation.</li> <li><em>First 6 months:</em> own a feature or significant part of a project with measured gains in task success, latency, or user adoption, and contribute at least one reusable component or pattern.</li> </ul> <h2><span><strong>Why this role:</strong></span></h2> <ul> <li>You build the Smart Assist experience used by enterprise customers, with real users and a measurable quality bar.</li> <li>You work across the stack, from the interface to the agent tools behind it, so you see your work reach customers end to end.</li> <li>The problems are distinctive: enterprise-grade permissions and security, and one assistant that works across a broad work-management product.</li> <li>You work on the hard parts of production agents, on a team that values engineering rigor and diverse perspectives.</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Current US Perks &amp; Benefits:</strong></p> <ul> <li>Employer subsidized medical/vision and dental coverage for full-time employees</li> <li>401k Match to help you save for your future (50% of your contribution up to the first 6% of your eligible pay)</li> <li>Monthly stipend to support your work and productivity</li> <li>Flexible Time Away Program, plus Sick Time Off</li> <li>US employees are automatically covered under Smartsheet-sponsored life insurance, short-term, and long-term disability plans</li> <li>US employees receive 12 paid holidays per year</li> <li>Up to 24 weeks of Parental Leave</li> <li>Personal paid Volunteer Day to support our community</li> <li>Opportunities for professional growth and development including access to Udemy online courses</li> <li>Company Funded Perks, including a counseling membership, local retail discounts, and your own personal Smartsheet account</li> <li>Teleworking options from any registered location in the U.S. (role specific)</li> </ul> <p><em>Smartsheet provides a competitive base salary range for roles that may be hired in different geographic areas we are licensed to operate our business from. Actual compensation is determined by several factors including, but not limited to, level of professional, educational experience, skills, and specific candidate location. In addition, this role will be eligible for a market competitive incentive opportunity.</em></p></div><div class=\"title\">US Base Salary Pay Range</div><div class=\"pay-range\"><span>$125,000</span><span class=\"divider\">—</span><span>$175,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p> <p><strong>Get to Know Us:</strong></p> <p>At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.</p> <p><strong>Equal Opportunity Employer:</strong></p> <p>Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information.&nbsp;</p> <p>If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.</p> <p>&nbsp;</p> <p>&nbsp;</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs\">https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "full-stack",
+          "backend",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "0-1 years ok",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/cai-io/jobs/devops-engineer-ai-platform-operations-integration",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "CAI",
+      "title": "DevOps Engineer - AI Platform Operations & Integration",
+      "url": "https://himalayas.app/companies/cai-io/jobs/devops-engineer-ai-platform-operations-integration?utm_source=api",
+      "posted": "2026-12-26T19:44:43.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "Platform-Operations-Engineer",
+        "Integration-Engineer",
+        "Site-Reliability-Engineer",
+        "Cloud-Operations-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, platform, ai agent",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/everything/jobs/devops-engineer",
+      "grade": "D",
+      "score": 35,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Everything",
+      "title": "DevOps Engineer",
+      "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
+      "posted": "2026-12-26T20:40:43.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "DevOps-Software-Engineer",
+        "Software-Engineer-DevOps",
+        "Cloud-DevOps-Engineer",
+        "DevOps-Solutions-Engineer",
+        "ProdOps-Engineer",
+        "DevOps-Automation-Engineer",
+        "Infrastructure-DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, ci/cd, platform",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-26",
-  "scanned": 352,
-  "survived": 190,
+  "scanned": 708,
+  "survived": 384,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
@@ -878,6 +878,80 @@
         "senior-titled",
         "6+ years stated",
         "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "rok:1139527",
+      "grade": "D",
+      "score": 30,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "CrowdStrike",
+      "title": "Platform Professional Services Architect (Remote, MEX)",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+      "posted": "2026-12-25T02:40:23+00:00",
+      "location": "North America",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "devops"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems"
+        ],
+        "weak": [
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Architect-level title",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-delhi-remote",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Broadcom",
+      "title": "Solutions Engineer Management (India, Delhi, Remote)",
+      "url": "https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-delhi-remote?utm_source=api",
+      "posted": "2026-12-25T20:10:01.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Solutions-Engineering-Manager",
+        "Engineering-Manager",
+        "Sales-Engineering-Manager",
+        "Technical-Sales-Manager"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, automation",
+        "non-eng title: Solutions Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"
       ]

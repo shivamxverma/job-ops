@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-26",
-  "scanned": 708,
-  "survived": 384,
+  "scanned": 1066,
+  "survived": 577,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
@@ -951,6 +951,97 @@
         "stack (weak): full-stack, platform, automation",
         "non-eng title: Solutions Engineer",
         "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819",
+      "grade": "C",
+      "score": 60,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Clera",
+      "title": "Founding Harness Engineer",
+      "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819?utm_source=api",
+      "posted": "2026-12-26T02:51:47.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Harness-Engineer",
+        "Harness-Engineering",
+        "AI-Harness-Engineer",
+        "Founding-Engineer",
+        "Technical-Founding-Engineer",
+        "Technical-Cofounder",
+        "Founder",
+        "Product-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "llm",
+          "founding engineer"
+        ],
+        "weak": [
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm, founding engineer",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "founding-eng seat",
+        "4+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "HRM INFO LLC",
+      "title": "Lead Software Engineer",
+      "url": "https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer?utm_source=api",
+      "posted": "2026-12-26T02:03:56.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Software-Architect",
+        "Java-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "nodejs"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, nodejs",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "7+ years stated",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

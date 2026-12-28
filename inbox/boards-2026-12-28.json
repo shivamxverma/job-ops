@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-28",
-  "scanned": 355,
-  "survived": 191,
+  "scanned": 711,
+  "survived": 380,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -109,6 +109,44 @@
         "Principal-level title",
         "7+ years stated",
         "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/energy-exemplar/jobs/lead-devops-engineer",
+      "grade": "F",
+      "score": 23,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Energy Exemplar",
+      "title": "Lead DevOps Engineer",
+      "url": "https://himalayas.app/companies/energy-exemplar/jobs/lead-devops-engineer?utm_source=api",
+      "posted": "2026-12-28T02:40:43.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "DevOps-Engineer",
+        "Site-Reliability-Engineer",
+        "Cloud-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "ci/cd",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
       ]
     }
   ]

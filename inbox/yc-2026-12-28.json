@@ -1,0 +1,137 @@
+{
+  "pulled": "2026-12-28",
+  "scanned": 579,
+  "survived": 12,
+  "hits": [
+    {
+      "id": 133174,
+      "grade": "B",
+      "score": 72,
+      "company": "Zorba",
+      "batch": "W22",
+      "title": "Full-Stack Engineer, AI-Native",
+      "location": "Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "1+ years",
+      "salaryRange": "$60K - $120K",
+      "equityRange": "",
+      "skills": [
+        "Amazon Web Services (AWS)",
+        "MongoDB",
+        "Node.js",
+        "PostgreSQL",
+        "React"
+      ],
+      "oneLiner": "AI copilot for real-estate sales teams, powered by proprietary data",
+      "createdAt": "about 10 hours",
+      "lastActive": null,
+      "teamSize": null,
+      "stage": "Early",
+      "tags": [
+        "Real Estate",
+        "Sales",
+        "Marketing"
+      ],
+      "website": "https://www.getzorba.com/",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/zorba/jobs/w2sqNnd-full-stack-engineer-ai-native",
+      "companyUrl": "https://www.ycombinator.com/companies/zorba",
+      "why": [
+        "stack: node.js, postgresql",
+        "story fit (AI vocab only): ai",
+        "remote",
+        "0-1 years ok",
+        "posted about 10 hours ago"
+      ],
+      "source": "yc-grid"
+    },
+    {
+      "id": 90951,
+      "grade": "B",
+      "score": 71,
+      "company": "SuperKalam",
+      "batch": "W23",
+      "title": "Mobile Engineer (React Native + Fullstack)",
+      "location": "Bengaluru, KA, IN",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "1+ years",
+      "salaryRange": "₹1.5M - ₹3.5M INR",
+      "equityRange": "",
+      "skills": [
+        "Express",
+        "Node.js",
+        "PostgreSQL",
+        "React Native",
+        "Redis",
+        "TypeScript",
+        "Elasticsearch"
+      ],
+      "oneLiner": "AI-Powered Super Mentor for Test Prep",
+      "createdAt": "10 months",
+      "lastActive": "about 1 month",
+      "teamSize": 20,
+      "stage": "Early",
+      "tags": [
+        "AI-Enhanced Learning",
+        "Education",
+        "Edtech",
+        "AI"
+      ],
+      "website": "https://superkalam.com",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/superkalam/jobs/2gkQmXq-mobile-engineer-react-native-fullstack",
+      "companyUrl": "https://www.ycombinator.com/companies/superkalam",
+      "why": [
+        "stack: node.js, typescript, postgresql, redis",
+        "20-person team",
+        "story fit (AI vocab only): ai",
+        "India-based",
+        "0-1 years ok"
+      ],
+      "source": "yc-grid"
+    },
+    {
+      "id": 133171,
+      "grade": "D",
+      "score": 38,
+      "company": "Zorba",
+      "batch": "W22",
+      "title": "Lead Software Engineer, AI-Native Development",
+      "location": "Remote",
+      "visa": "US citizenship/visa not required",
+      "minExperience": "3+ years",
+      "salaryRange": "$60K - $120K",
+      "equityRange": "",
+      "skills": [
+        "Amazon Web Services (AWS)",
+        "MongoDB",
+        "Node.js",
+        "PostgreSQL",
+        "React"
+      ],
+      "oneLiner": "AI copilot for real-estate sales teams, powered by proprietary data",
+      "createdAt": "about 11 hours",
+      "lastActive": null,
+      "teamSize": null,
+      "stage": "Early",
+      "tags": [
+        "Real Estate",
+        "Sales",
+        "Marketing"
+      ],
+      "website": "https://www.getzorba.com/",
+      "hiringManager": null,
+      "jobUrl": "https://www.ycombinator.com/companies/zorba/jobs/PqlJMdC-lead-software-engineer-ai-native-development",
+      "companyUrl": "https://www.ycombinator.com/companies/zorba",
+      "why": [
+        "stack: node.js, postgresql",
+        "story fit (AI vocab only): ai",
+        "remote",
+        "senior-titled",
+        "3+ years stated (stretch)",
+        "posted about 11 hours ago"
+      ],
+      "source": "yc-grid"
+    }
+  ]
+}

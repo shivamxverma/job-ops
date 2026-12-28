@@ -1,0 +1,44 @@
+{
+  "pulled": "2026-12-28",
+  "scanned": 764,
+  "survived": 68,
+  "hits": [
+    {
+      "id": "lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb",
+      "grade": "B",
+      "score": 78,
+      "source": "lever (seed list)",
+      "company": "Mindtickle",
+      "domain": "mindtickle.com",
+      "title": "Software Development Engineer -Intern",
+      "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
+      "posted": "2026-12-20T08:26:54.155Z",
+      "location": "Pune, Maharashtra",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "node.js",
+          "redis",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "node",
+          "python",
+          "mongodb",
+          "aws",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: node.js, redis, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "reachable: India-based",
+        "posted 7d ago"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,11 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action** — C | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/ | why: funding: raised
+- [ ] **KleeNest** — C | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/ | why: funding: raises
+- [ ] **UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem** — D | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/ | why: stage: early-stage; funding: raised; 📍 bengaluru
+- [ ] **Defence-tech startup UNMANND** — D | Mon, 28 Dec 2026 | YourStory: https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest | why: stage: early-stage; funding: seed funding
+
 - [ ] **FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026** — C | Sun, 27 Dec 2026 | YourStory: https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026 | why: funding: raising
 
 - [ ] **From Traya To Yu Foods— Indian Startups** — C | Sat, 26 Dec 2026 | Inc42: https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/ | why: funding: raised

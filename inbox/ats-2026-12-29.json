@@ -1,53 +1,18 @@
 {
   "pulled": "2026-12-29",
-  "scanned": 773,
-  "survived": 70,
+  "scanned": 1546,
+  "survived": 141,
   "hits": [
     {
-      "id": "ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19",
-      "grade": "D",
-      "score": 38,
-      "source": "ashby (seed list)",
-      "company": "Sarvam",
-      "domain": "sarvam.ai",
-      "title": "Full Stack Engineer, Kivi",
-      "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
-      "posted": "2026-12-28T11:25:11.824+00:00",
-      "location": "Bengaluru",
-      "reachability": {
-        "status": "open",
-        "reason": "India-based"
-      },
-      "matched": {
-        "strong": [
-          "postgresql"
-        ],
-        "weak": [
-          "c++",
-          "full-stack",
-          "full stack",
-          "backend",
-          "platform",
-          "realtime"
-        ]
-      },
-      "why": [
-        "stack: postgresql",
-        "4+ years stated (stretch)",
-        "reachable: India-based",
-        "posted 0d ago"
-      ]
-    },
-    {
-      "id": "ashby:sarvam:c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+      "id": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
       "grade": "F",
       "score": 28,
-      "source": "ashby (seed list)",
-      "company": "Sarvam",
-      "domain": "sarvam.ai",
-      "title": "Senior iOS Engineer, Kivi",
-      "url": "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b",
-      "posted": "2026-12-28T11:18:54.515+00:00",
+      "source": "greenhouse (YC Winter 2015)",
+      "company": "Razorpay",
+      "domain": "razorpay.com",
+      "title": "Senior Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+      "posted": "2026-12-29T01:43:19-05:00",
       "location": "Bengaluru",
       "reachability": {
         "status": "open",
@@ -57,53 +22,15 @@
         "strong": [],
         "weak": [
           "full-stack",
-          "backend",
-          "platform",
-          "realtime"
-        ]
-      },
-      "why": [
-        "stack (weak): full-stack, backend, platform",
-        "senior-titled",
-        "reachable: India-based",
-        "posted 0d ago"
-      ]
-    },
-    {
-      "id": "greenhouse:razorpaysoftwareprivatelimited:4767143005",
-      "grade": "F",
-      "score": 23,
-      "source": "greenhouse (YC Winter 2015)",
-      "company": "Razorpay",
-      "domain": "razorpay.com",
-      "title": "Lead Software Development Engineer",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
-      "posted": "2026-12-28T05:17:23-05:00",
-      "location": "Bengaluru",
-      "reachability": {
-        "status": "open",
-        "reason": "India-based"
-      },
-      "matched": {
-        "strong": [
-          "distributed systems"
-        ],
-        "weak": [
-          "python",
-          "full-stack",
-          "backend",
           "platform",
           "real-time",
           "automation",
-          "ai agent",
           "agentic"
         ]
       },
       "why": [
-        "stack: distributed systems",
-        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "stack (weak): full-stack, platform, real-time",
         "senior-titled",
-        "5+ years stated",
         "reachable: India-based",
         "posted 0d ago"
       ]

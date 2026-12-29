@@ -1,7 +1,7 @@
 {
   "pulled": "2026-12-29",
-  "scanned": 355,
-  "survived": 186,
+  "scanned": 709,
+  "survived": 366,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
@@ -120,6 +120,88 @@
         "Principal-level title",
         "5+ years stated",
         "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+      "grade": "D",
+      "score": 40,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Yestonite LTD",
+      "title": "Backend Developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
+      "posted": "2026-12-28T22:55:53.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Backend-Web-Developer",
+        "Backend-API-Developer",
+        "Backend-Engineer",
+        "Backend-Development",
+        "Backend-Platform-Developer",
+        "Backend-Systems-Developer",
+        "API-Developer",
+        "Software-Developer"
+      ],
+      "matched": {
+        "strong": [
+          "backend developer",
+          "node.js",
+          "typescript",
+          "postgresql",
+          "docker"
+        ],
+        "weak": [
+          "node",
+          "aws",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend developer, node.js, typescript, postgresql",
+        "3+ years stated (stretch)",
+        "location not stated (ask before investing)",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/phdata/jobs/sr-data-engineer",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "phData",
+      "title": "Sr. Data Engineer",
+      "url": "https://himalayas.app/companies/phdata/jobs/sr-data-engineer?utm_source=api",
+      "posted": "2026-12-29T00:32:28.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Data-Engineer",
+        "Data-Engineering-Consultant"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "aws",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): aws, remote",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
       ]
     }
   ]

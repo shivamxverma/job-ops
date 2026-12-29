@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Self-driving startup Minus Zero to shut down** — C | Tue, 29 Dec 2026 | YourStory: https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down | why: funding: raised; 📍 bengaluru
+
 - [ ] **[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action** — C | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/ | why: funding: raised
 - [ ] **KleeNest** — C | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/ | why: funding: raises
 - [ ] **UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem** — D | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/ | why: stage: early-stage; funding: raised; 📍 bengaluru

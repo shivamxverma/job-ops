@@ -1,0 +1,49 @@
+{
+  "pulled": "2026-12-31",
+  "scanned": 764,
+  "survived": 71,
+  "hits": [
+    {
+      "id": "ashby:sarvam:3311324f-d48a-44f1-9993-d26d837d43f8",
+      "grade": "D",
+      "score": 33,
+      "source": "ashby (seed list)",
+      "company": "Sarvam",
+      "domain": "sarvam.ai",
+      "title": "Software Development Engineer 3, Enterprise Platform",
+      "url": "https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8",
+      "posted": "2026-12-30T09:26:33.727+00:00",
+      "location": "Bengaluru",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript",
+          "postgres",
+          "kubernetes",
+          "developer tools"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "linux",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript, postgres, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems, developer tools)",
+        "senior-titled",
+        "5+ years stated",
+        "reachable: India-based",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

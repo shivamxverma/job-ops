@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026** — B | Wed, 30 Dec 2026 | Inc42: https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/ | why: sector: ai, fintech; funding: raised
+
 - [ ] **Self-driving startup Minus Zero to shut down** — C | Tue, 29 Dec 2026 | YourStory: https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down | why: funding: raised; 📍 bengaluru
 
 - [ ] **[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action** — C | Mon, 28 Dec 2026 | Inc42: https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/ | why: funding: raised

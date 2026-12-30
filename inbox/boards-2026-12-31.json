@@ -1,0 +1,489 @@
+{
+  "pulled": "2026-12-31",
+  "scanned": 350,
+  "survived": 186,
+  "hits": [
+    {
+      "id": "rok:1139578",
+      "grade": "B",
+      "score": 75,
+      "source": "remoteok.com",
+      "kind": "remote",
+      "company": "Neuroscale AI",
+      "title": "Founding Software Engineer",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "posted": "2026-12-29T16:01:06+00:00",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec"
+      ],
+      "matched": {
+        "strong": [
+          "typescript",
+          "redis"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "platform",
+          "ai agent",
+          "agentic"
+        ]
+      },
+      "why": [
+        "stack: typescript, redis",
+        "founding-eng seat",
+        "location not stated (ask before investing)",
+        "posted 1d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "grade": "B",
+      "score": 64,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "GitLab",
+      "title": "Backend Engineer (Go), Primitives",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "posted": "Tue, 01 Dec 2026 18:32:52 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7068/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote, United Kingdom </p> <div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2> <p>As a Backend Engineer (Go) on the Workflow Engine team, you'll work on AutoFlow, GitLab's universal workflow engine. The Go services you build and operate are the foundation other parts of GitLab use to run workflows. You'll take features from design to production with minimal oversight.</p> <h2><strong>What you’ll do</strong></h2> <ul> <li>Build secure, well-tested Go services that perform reliably at scale.</li> <li>Use AI tools and agents daily to build, test, and review code more efficiently without lowering code quality.</li> <li>Own features from design and implementation through deployment, then refine them based on what you learn in production.</li> <li>Write code that meets the team's standards and give peers clear, actionable feedback in code reviews.</li> <li>Identify technical debt and other obstacles in the services you work on, and propose ways to address them.</li> <li>Deliver agreed features in collaboration with Product Management and engineers on your team and adjacent teams.</li> <li>Migrate services to AutoFlow alongside other GitLab teams and get those services running on the engine in production.</li> <li>Join the team's on-call rotation to troubleshoot production issues and handle urgent engineering work.</li> </ul> <h2><strong>What you’ll bring</strong></h2> <ul> <li>Professional experience building and running Go backend services in production, with experience delivering features for distributed systems or services at scale.</li> <li>Daily use of AI coding tools and agents to build, test, and review code, with concrete examples of where they improved your work without compromising quality and where you chose not to rely on them.</li> <li>Experience monitoring and debugging production services.</li> <li>Experience with Docker and Kubernetes.</li> <li>Experience with relational databases such as PostgreSQL.</li> <li>Ability to explain technical problems and trade-offs clearly and collaborate across time zones in an asynchronous, fully remote environment.</li> <li>Ability to manage your own work and propose solutions when you hit a roadblock.</li> <li>Helpful but not required: experience with workflow engines, durable execution, event-driven systems, asynchronous job processing, AI engineering, or Ruby on Rails.</li> </ul> <h2><strong>About the team</strong></h2> <p>We're a small team where you'll work alongside senior and staff engineers. We collaborate asynchronously with neighboring platform and infrastructure teams.</p> <p><br><br></p><div class=\"content-conclusion\"><h4><strong>How GitLab Supports Full-Time Employees</strong></h4> <ul> <li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/\">Benefits to support your health, finances, and well-being</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto\">Flexible Paid Time Off&nbsp;</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/\">Team Member Resource Groups</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/total-rewards/stock-options/\">Equity Compensation &amp; Employee Stock Purchase Plan</a></li> <li><a href=\"https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/\">Growth and Development Fund</a></li> <li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave\">Parental Leave</a>&nbsp;</li> </ul> <p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=\"https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups\">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p> <hr> <p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p> <p><strong>Privacy Policy: </strong>Please review our <a href=\"https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/\">Recruitment Privacy Policy.</a> Your privacy is important to us.</p> <p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy\">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=\"https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices\">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation\">accommodation</a>, please let us know during the&nbsp;<a href=\"https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process\">recruiting process</a>.</p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs\">https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems",
+          "postgresql",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems, postgresql, docker",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python-9933789939",
+      "grade": "C",
+      "score": 58,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Miratech",
+      "title": "Full-Stack Engineer (React and Python)",
+      "url": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python-9933789939?utm_source=api",
+      "posted": "2026-12-30T21:33:36.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Frontend-Engineer",
+        "Backend-Engineer",
+        "Cloud-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "python",
+          "javascript",
+          "aws",
+          "s3",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: node.js, typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "2+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/sun-king/jobs/sde-iii-backend",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Sun King",
+      "title": "SDE III - Backend",
+      "url": "https://himalayas.app/companies/sun-king/jobs/sde-iii-backend?utm_source=api",
+      "posted": "2026-12-30T08:46:09.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Backend-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "fastapi",
+          "redis",
+          "kafka",
+          "docker"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "linux",
+          "backend",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: fastapi, redis, kafka, docker",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "senior-titled",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/rackspace-us-inc/jobs/software-developer-iv-in",
+      "grade": "D",
+      "score": 38,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Rackspace US, Inc.",
+      "title": "Software Developer IV-IN",
+      "url": "https://himalayas.app/companies/rackspace-us-inc/jobs/software-developer-iv-in?utm_source=api",
+      "posted": "2026-12-30T10:52:27.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Backend-Engineer",
+        "OpenStack-Engineer",
+        "Cloud-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/netapp/jobs/software-engineer-cloud-distributed-java-python-bangalore-karnataka-i",
+      "grade": "D",
+      "score": 33,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "NetApp",
+      "title": "Software Engineer (Cloud / Distributed / Java / Python) (Bangalore, Karnataka, I",
+      "url": "https://himalayas.app/companies/netapp/jobs/software-engineer-cloud-distributed-java-python-bangalore-karnataka-i?utm_source=api",
+      "posted": "2026-12-30T14:06:48.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Cloud-Engineer",
+        "Platform-Engineer",
+        "DevOps-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql",
+          "kafka"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack: postgresql, kafka",
+        "story fit: CodeSM/Yuvro/Storix (kafka)",
+        "5+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-healthtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Databricks",
+      "title": "Solutions Architect - Digital Native Business (Healthtech)",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-healthtech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Tue, 01 Dec 2026 18:33:09 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6899/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - California; San Francisco, California </p> <p><strong>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain. You understand the relevance and application of ML &amp; AI within a range of use cases important to the digital native customers in the Healthtech space</p> <p><strong>The Impact You Will Have</strong></p> <ul> <li>Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth</li> <li>Lead complex architecture discussions — designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics</li> <li>Serve as a trusted technical advisor to customer architects, engineering leads, and Directors</li> <li>Drive technical wins in competitive scenarios by demonstrating Databricks’ differentiation through custom-built solutions</li> <li>Develop and declare an emerging technical specialization (archetype) — becoming a go-to resource for your team in that domain</li> <li>Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs</li> <li>Influence product direction by providing structured feedback on customer requirements and competitive gaps</li> </ul> <p><strong>What We Look For</strong></p> <ul> <li>6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role</li> <li>Strong coding proficiency in Python and SQL — you must demonstrate live coding, debugging, and solution-building skills</li> <li>Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms</li> <li>Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations)</li> <li>Proven ability to lead architecture discussions with senior technical stakeholders — whiteboarding, design reviews, and trade-off analysis</li> <li>Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations</li> <li>Track record of driving platform adoption and consumption growth within accounts</li> <li>Excellent communication skills — able to translate complex architectures into business value for both technical and executive audiences</li> <li>Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)</li> <li>[Desired] Expertise in one of the following: <ul> <li>Familiarity with healthcare data standards (HL7, FHIR, EDI/X12, ICD-10, CPT codes) and healthcare compliance frameworks.</li> <li>Experience working with or selling into pharmaceutical companies, biotech firms, CROs, or medical device companies</li> </ul> </li> </ul> <p><strong>Nice to Have:</strong></p> <ul> <li>Databricks certifications (Data Engineer, ML, Platform)</li> <li>Experience with competitive platforms (Snowflake, AWS native services, Azure Synapse) — understanding the landscape you'll position against</li> <li>Background in a data/AI company or cloud provider</li> <li>Industry domain expertise (Financial Services, Healthcare, Retail, Media, etc.)</li> </ul> <p><strong>Interview Process:</strong> Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Live Coding Assessment → Build, Demo, Pitch! Presentation → Reference Check</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>&nbsp;</p> <p><strong>Pay Range Transparency</strong></p> <p><span>Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=\"https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf\">here</a>.<br></span></p> <p>&nbsp;</p></div><div class=\"title\">Local Pay Range</div><div class=\"pay-range\"><span>$180,000</span><span class=\"divider\">—</span><span>$247,500 USD</span></div></div></div><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p> <p><span>Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p> <p><strong>Our Commitment to Diversity and Inclusion</strong></p> <p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p> <p><strong>Compliance</strong></p> <p><strong><span>If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-healthtech?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-healthtech?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "full-stack",
+          "platform",
+          "real-time",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, aws, full-stack",
+        "non-eng title: Solutions Architect",
+        "non-engineering seat",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-geo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Databricks",
+      "title": "Solutions Architect - Digital Native Business (Geo)",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-geo?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Tue, 01 Dec 2026 18:32:54 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6899/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania </p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain.</p> <p><strong>The Impact You Will Have</strong></p> <ul> <li>Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth</li> <li>Lead complex architecture discussions — designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics</li> <li>Serve as a trusted technical advisor to customer architects, engineering leads, and Directors</li> <li>Drive technical wins in competitive scenarios by demonstrating Databricks’ differentiation through custom-built solutions</li> <li>Develop and declare an emerging technical specialization (archetype) — becoming a go-to resource for your team in that domain</li> <li>Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs</li> <li>Influence product direction by providing structured feedback on customer requirements and competitive gaps</li> </ul> <p><strong>What We Look For</strong></p> <ul> <li>6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role</li> <li>Strong coding proficiency in Python and SQL — you must demonstrate live coding, debugging, and solution-building skills</li> <li>Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms</li> <li>Proficient on the Databricks Platform (or demonstrated ability to achieve proficiency rapidly) with a developing technical specialization in one area (e.g., real-time/streaming, ML/AI, data governance, migrations)</li> <li>Proven ability to lead architecture discussions with senior technical stakeholders — whiteboarding, design reviews, and trade-off analysis</li> <li>Experience with production deployments on public cloud (AWS, Azure, or GCP), including infrastructure, security, and governance considerations</li> <li>Track record of driving platform adoption and consumption growth within accounts</li> <li>Excellent communication skills — able to translate complex architectures into business value for both technical and executive audiences</li> <li>Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)</li> </ul> <p><strong>Nice to Have:</strong></p> <ul> <li>Databricks certifications (Data Engineer, ML, Platform)</li> <li>Experience with competitive platforms (Snowflake, AWS native services, Azure Synapse) — understanding the landscape you'll position against</li> <li>Background in a data/AI company or cloud provider</li> <li>Industry domain expertise (Financial Services, Healthcare, Retail, Media, etc.)</li> </ul> <p><strong>Interview Process:</strong> Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Live Coding Assessment → Build, Demo, Pitch! Presentation → Reference Check</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>&nbsp;</p> <p><strong>Pay Range Transparency</strong></p> <p><span>Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.&nbsp; Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page <a href=\"https://www.databricks.com/sites/default/files/2024-08/us-pay-zone-mapping.pdf\">here</a>.<br></span></p> <p>&nbsp;</p></div><div class=\"title\">Local Pay Range</div><div class=\"pay-range\"><span>$180,000</span><span class=\"divider\">—</span><span>$247,500 USD</span></div></div></div><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p> <p><span>Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p> <p><strong>Our Commitment to Diversity and Inclusion</strong></p> <p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p> <p><strong>Compliance</strong></p> <p><strong><span>If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-geo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/databricks-solutions-architect-digital-native-business-geo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "python",
+          "aws",
+          "full-stack",
+          "platform",
+          "real-time",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): python, aws, full-stack",
+        "non-eng title: Solutions Architect",
+        "non-engineering seat",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/mks-pamp-group/jobs/qa-engineer-manual-automation-testing",
+      "grade": "F",
+      "score": 28,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "MKS PAMP GROUP",
+      "title": "QA Engineer- Manual & Automation Testing",
+      "url": "https://himalayas.app/companies/mks-pamp-group/jobs/qa-engineer-manual-automation-testing?utm_source=api",
+      "posted": "2026-12-30T19:47:29.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "QA-Engineer",
+        "Quality-Assurance-Engineer",
+        "Software-Test-Engineer",
+        "Automation-Testing"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "ci/cd",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack (weak): ci/cd, automation",
+        "3+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 4,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Bounteous",
+      "title": "AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Tue, 01 Dec 2026 18:40:35 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7333/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States </p> <div><span>Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building.</span></div><div> <p>This role will be responsible for driving the overall technology vision, AI strategy, solution architecture, and engineering execution across multiple platforms and products. The ideal candidate will act as both a strategic technology leader and hands-on architect, guiding teams from concept through implementation while ensuring scalable, secure, and high-performing solutions.</p> <p><strong>AI Strategy &amp; Leadership</strong></p> <ul> <li>Define and execute enterprise AI and GenAI architecture strategies aligned with business goals.</li> <li>Lead AI initiatives from ideation, solution design, model integration, deployment, and governance.</li> <li>Evaluate emerging AI technologies, frameworks, and platforms to drive innovation.</li> <li>Partner with business stakeholders to identify opportunities for AI-driven transformation.</li> <li>Establish AI architecture standards, best practices, and responsible AI frameworks.</li> </ul> <p><strong>Architecture &amp; Engineering Leadership</strong></p> <ul> <li>Design and govern enterprise-grade backend architectures supporting large-scale applications.</li> <li>Provide technical leadership across cloud-native, distributed, microservices, and event-driven architectures.</li> <li>Define architectural roadmaps and ensure alignment with enterprise technology strategy.</li> <li>Drive architecture reviews, technical governance, and engineering excellence initiatives.</li> <li>Mentor architects, technical leads, and engineering teams.</li> </ul> <p><strong>Backend &amp; Platform Architecture</strong></p> <ul> <li>Architect scalable APIs, integrations, and enterprise service platforms.</li> <li>Design highly available, resilient, and secure backend systems.</li> <li>Lead architecture decisions involving databases, messaging systems, caching, and containerized environments.</li> <li>Optimize platform performance, reliability, and scalability.</li> <li>Ensure adherence to security, compliance, and operational best practices.</li> </ul> <p><strong>Stakeholder Management</strong></p> <ul> <li>Collaborate with executive leadership, product teams, and engineering organizations.</li> <li>Present architecture recommendations and technology strategies to senior stakeholders.</li> <li>Support pre-sales, client engagement, and strategic technology discussions.</li> <li>Bachelor's or Master's degree in Computer Science, Engineering, or related field.</li> <li>12+ years of software engineering experience with 5+ years in architecture leadership roles.</li> <li>Deep expertise in backend architecture, distributed systems, and cloud technologies.</li> <li>Strong experience with AI/ML platforms, GenAI solutions, and enterprise AI deployments.</li> <li>Expertise in microservices, APIs, event-driven architecture, and system integration.</li> <li>Hands-on experience with AWS, Azure, or Google Cloud Platform.</li> <li>Experience with containerization and orchestration technologies such as Kubernetes and Docker.</li> <li>Strong understanding of security, scalability, observability, and performance engineering.</li> <li>Experience with AI platforms such as Azure OpenAI, AWS Bedrock, Vertex AI, LangChain, Semantic Kernel, or similar technologies.</li> <li>Knowledge of MLOps, AI governance, model monitoring, and responsible AI practices.</li> <li>Experience leading architecture for high-availability enterprise applications.</li> <li>TOGAF, Cloud, or AI-related certifications preferred.</li> <li>Strategic Technology Leadership</li> <li>Enterprise Architecture</li> <li>AI &amp; GenAI Solution Design</li> <li>Backend Systems Architecture</li> <li>Engineering Excellence</li> <li>Stakeholder Management</li> <li>Innovation &amp; Problem Solving</li> <li>Team Mentoring and Technical Leadership</li> <li>Successful delivery of enterprise AI and backend transformation initiatives.</li> <li>Scalable, secure, and high-performing architecture implementations.</li> <li>Improved engineering productivity and platform reliability.</li> <li>Adoption of AI best practices and enterprise architecture standards.</li> <li>Strong partnership with business and technology stakeholders.</li> </ul> </div><h4>Information Security Responsibilities</h4><ul><li>Promote and enforce awareness of key information security practices, including acceptable use of information assets, malware protection, and password security protocols</li> <li>Identify, assess, and report security risks, focusing on how these risks impact the confidentiality, integrity, and availability of information assets</li> <li>Understand and evaluate how data is stored, processed, or transmitted, ensuring compliance with data privacy and protection standards (GDPR, CCPA, etc.)</li> <li>Ensure data protection measures are integrated throughout the information lifecycle to safeguard sensitive information</li></ul><div>We invite you to stay connected with us by subscribing to our monthly job openings alert <a href=\"https://www.bounteous.com/careers/#contact-us-footer\">here</a>.</div> <div>&nbsp;</div> <div>Bounteous is proud to be an equal opportunity employer. Bounteous does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, physical or mental disability, national origin, veteran status, or any other status protected under federal, state, or local law.&nbsp;Bounteous is willing to sponsor eligible candidates for employment visas.&nbsp;</div> <div>&nbsp;</div> <div><strong>#BI-Remote</strong></div> <div><strong>#LI-Remote</strong></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/bounteous-ai-application-architect-engineer-ai-lead-backend-architecture-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "full-stack",
+          "backend",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, docker, kubernetes",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "Architect-level title",
+        "12+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/first-advantage/jobs/lead-cloud-engineer",
+      "grade": "F",
+      "score": -7,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "First Advantage",
+      "title": "Lead Cloud Engineer",
+      "url": "https://himalayas.app/companies/first-advantage/jobs/lead-cloud-engineer?utm_source=api",
+      "posted": "2026-12-30T12:40:39.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Cloud-Engineer",
+        "Azure-Cloud-Engineering",
+        "DevOps-Engineer",
+        "Platform-Engineering",
+        "Infrastructure-Engineering"
+      ],
+      "matched": {
+        "strong": [
+          "kubernetes"
+        ],
+        "weak": [
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: kubernetes",
+        "senior-titled",
+        "8+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -16,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Veeva Systems",
+      "title": "Senior Technical Consultant - Front-end Development",
+      "url": "https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Tue, 01 Dec 2026 22:20:26 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7335/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> New Jersey - Princeton </p> <div>Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.</div> <div>&nbsp;</div> <div>At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a&nbsp;<a href=\"https://medium.com/@peter.gassner/public-benefit-corporation-pbc-486e1e9508a6\">public benefit corporation</a>&nbsp;(PBC), legally bound to balancing the interests of customers, employees, society, and investors.</div> <div>&nbsp;</div> <div>As a&nbsp;<a href=\"https://careers.veeva.com/work-anywhere/\">Work Anywhere</a>&nbsp;company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.</div> <div>&nbsp;</div> <div>Join us in&nbsp;<a href=\"https://www.youtube.com/watch?v=TaPSP8cCSKY&amp;ab_channel=Forbes\">transforming the life sciences industry</a>, committed to making a positive impact on its customers, employees, and communities.</div><h3><span>The Role</span></h3> <div>Are you a creative front-end developer looking for a company to grow with?&nbsp;Do you have a passion for crafting top-quality code, but you have an equal passion for talking about it?&nbsp;Do you enjoy having the power of being a hands-on software developer, but the flexibility and face-time of a consultant?&nbsp;</div> <div>&nbsp;</div> <div>If so, we would love to talk to you!</div> <div>&nbsp;</div> <div>Our Technical Services Team is growing to meet the needs of our ever- growing customer base.&nbsp;Vault CRM is the premier cloud-based CRM system used by the Life Sciences Industry, built on the Veeva Vault platform. Technical Architects like you will help craft unique user experiences with CRM X-Pages. Come grow with us.&nbsp;</div> <div>&nbsp;</div> <div>This is a remote, full-time permanent role with Veeva. This is a customer-facing role and we have no work location requirement if you are in close proximity to an airport and able to meet travel requirements.</div><h4>What You’ll Do</h4><ul><li>Design, develop, and evangelize custom user experiences, with an emphasis on data-driven workflow</li> <li>Direct customer-facing workshops, “own” project success, and overall solution design (both technical and functional)</li> <li>Design and implement custom UI’s in Veeva CRM &amp; Vault CRM (Vue.js, Veeva Vault JavaSDK)</li> <li>Develop internal and external tools to help our customers and our consultants</li> <li>Provide leadership to customers leadership and mentorship to members on the team</li></ul><h4>Requirements</h4><ul><li>6+ years of development or technical consulting experience</li> <li>Experience in front-end web development</li> <li>Some experience in cloud-based full-stack development</li> <li>Familiarity with API-based development</li> <li>Working knowledge of modern JavaScript frameworks or languages (React or Vue.js)</li> <li>Experience with source code control systems like Git</li> <li>Good presentation skills and ability to learn quickly</li> <li>Ability to travel up to 25%</li></ul><h4>Nice to Have</h4><ul><li>Experience in Veeva Commercial Cloud products (CRM, PromoMats, MedComms, Nitro, Align, Network, OpenData)</li> <li>Experience designing and developing cloud-based integrations</li> <li>Experience designing and developing data visualizations (Tableau, Qlik, PowerBI)</li> <li>Development on AWS</li> <li>Demonstrated contributions to open-source JavaScript projects</li></ul><h4>Interviewing with Veeva</h4><ul><div> <div> <p>We value your time and believe in a transparent hiring process. Here is the process you can expect.</p> <li>Follow the application process and submit your resume.</li> <li>Within 3 days, you will receive a link to a personality assessment administered by a third party<span>, unless you have already completed it with Veeva previously.</span></li> <li>Once you complete the assessment, our team will review your full application package and follow up via email with our decision.</li> <li>If moving to the interview stage, the process is as follows: <ol> <li>A conversation with the hiring manager</li> <li>A practical case exercise</li> <li>A final conversation with our group's Senior Leader.</li> </ol> </li> <li>Once all interviews are complete, the manager will be in touch with a final decision.</li> </div> </div></ul><h4>Perks &amp; Benefits</h4><ul><div> <li>Medical, dental, vision, and basic life insurance</li> <li>Flexible PTO and company paid holidays</li> <li>Retirement programs</li> <li>1% charitable giving program</li> </div></ul><h4>Compensation</h4><ul><div> <li>Base pay: $80,000 - $200,000</li> <li>The salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.</li> </div></ul><h6><span>#LI-Remote</span></h6> <h6><span>#LI-MidSenior</span></h6><div><br></div><div>Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.</div> <div>&nbsp;</div> <div>Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at&nbsp;<a href=\"mailto:talent_accommodations@veeva.com\">talent_accommodations@veeva.com</a>.</div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "react",
+          "javascript",
+          "aws",
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): react, javascript, aws",
+        "senior-titled",
+        "6+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    }
+  ]
+}

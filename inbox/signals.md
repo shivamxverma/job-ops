@@ -11,6 +11,11 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Exclusive: Drivers4Me** — B | Thu, 31 Dec 2026 | Inc42: https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/ | why: sector: platform; funding: raises
+- [ ] **Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026** — B | Wed, 30 Dec 2026 | Inc42: https://inc42.com/buzz/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/ | why: sector: ai, fintech; funding: raised
+- [ ] **Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026** — C | Thu, 31 Dec 2026 | Inc42: https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/ | why: funding: raised
+- [ ] **Tradomate** — C | Thu, 31 Dec 2026 | Inc42: https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/ | why: funding: raises; 📍 bengaluru
+
 - [ ] **Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs** — C | Thu, 31 Dec 2026 | Inc42: https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/ | why: funding: raised; 📍 bengaluru
 
 - [ ] **Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026** — B | Wed, 30 Dec 2026 | Inc42: https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/ | why: sector: ai, fintech; funding: raised

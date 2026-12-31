@@ -1,0 +1,133 @@
+{
+  "pulled": "2027-01-01",
+  "scanned": 349,
+  "survived": 180,
+  "hits": [
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "C",
+      "score": 59,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Carrot",
+      "title": "Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 02 Dec 2026 18:32:55 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0064/3076/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><p><strong>About Carrot: </strong></p> <p><a href=\"https://c212.net/c/link/?t=0&amp;l=en&amp;o=4420559-1&amp;h=3535232987&amp;u=https%3A%2F%2Fwww.carrotfertility.com%2F&amp;a=Carrot+Fertility\">Carrot</a> is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from pre-pregnancy through menopause and major life moments in between. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide.<br><br>Carrot is widely regarded as a defining force in healthcare innovation as a recipient of several top-tier awards, including Fast Company's 'Most Innovative Companies' and CNBC's '100 Barrier Breaking Startups'. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on digital health, the future of work, and family health. Learn more at <a href=\"http://get-carrot.com\">get-carrot.com</a>.</p></div><p><strong>The Opportunity </strong><strong></strong></p> <p>We’re hiring a Software Engineer who thrives in high-autonomy environments and wants to own meaningful product and platform outcomes from end to end. This is a role for engineers who enjoy operating with urgency, navigating ambiguity, and delivering production-ready solutions without waiting for perfect conditions.</p> <p>&nbsp;</p> <p>You’ll work closely with product, design, and engineering peers to solve complex problems that directly impact Carrot members, customers, and business performance. You’ll also help shape how our organization leverages AI-assisted development to increase speed, quality, and leverage across the engineering function.</p> <p>&nbsp;</p> <p><strong>What You’ll Own&nbsp;</strong><strong></strong></p> <ul> <li><strong>Own meaningful work as the directly responsible individual (DRI).</strong> Take well-defined and sometimes ill-defined problems in your domain, like a product 1-pager, a member pain point, or a partner integration, and own them end-to-end. Design, build, ship, monitor, fix, iterate.</li> <li><strong>Design for flexibility.</strong> Carrot aims to be flexible to the needs of the market, our customers, and our members. Our engineering practices should reflect this. When you are breaking down a body of work or sequencing changes, you should aim to deliver value incrementally, so that each small change unlocks value for the business and users.</li> <li><strong>Make the technical calls within your scope.</strong> Make speed-vs-durability tradeoffs and live with the consequences. On cross-cutting or contested calls, bring a recommendation and drive toward a decision rather than waiting for one.</li> <li><strong>Operate what you build.</strong> You are on the hook for reliability, observability, and incident response in your domain, and you pull in your team early when something is beyond what you can handle alone.</li> <li><strong>Use AI as leverage.</strong> You have developing, well-grounded opinions about AI tools and how they best accelerate work. You know when to trust the model and how to push back when you’re unsure. You share what works with your team.</li> <li><strong>Be a rising tide.</strong> You raise the level of those around you through thoughtful code reviews, pairing, and sharing what you learn. You seek out feedback and learn quickly from the senior engineers around you.</li> <li><strong>Drive measurable outcomes.</strong> Every initiative ties back to a member metric, a cost line, a reliability target, or a revenue lever. You can articulate why what you’re building matters, and you ask what success looks like before you start, flagging it when an initiative can’t answer that question.</li> </ul> <p>&nbsp;</p> <p><strong>How Engineering works at Carrot&nbsp;</strong></p> <p>Carrot's engineering org is oriented around a few simple ideas:</p> <p><strong>AI has changed what a small team can ship.</strong>&nbsp;</p> <p><strong>Have a bias for action.</strong></p> <p><strong>Own your outcomes.</strong></p> <p>What used to take a team of engineers a quarter can now be done by a smaller group of engineers in a week or two, if those engineers know how to wield the tools and make decisions based on product context. We are organized around that reality not as an experiment, but as the operating mode.</p> <p>Concretely, that means:</p> <ul> <li><strong>Small teams, individual ownership.</strong> We work in small, focused teams that move quickly together, and every initiative has one named DRI, either a PM or an engineer. The DRI owns the outcome, drives the decisions, and is accountable when it ships and when it breaks. As an engineer, you’ll be a DRI where appropriate, and when not, you’ll support the DRI and hold product and others accountable to their responsibilities, including bringing the right context, not blocking progress, and ensuring outcomes are achieved.</li> <li><strong>Push the pace.</strong> You are expected to set the tempo, not match it. If a review is sitting, you nudge it. If a decision is stalled, you force it. If the team is moving slower than the problem demands, you name it and figure out why.</li> <li><strong>Protect focus.</strong> Disciplined focus is an asset. When something interrupts you or your team, be it a flaky alert, a recurring question from another team, a manual step that lives in someone’s head, a Slack ping that should have been a doc, you fix it at the source so it stops happening.</li> <li><strong>AI is in the critical path.</strong> We are not “exploring” AI tooling. Agentic workflows are the default. You are building leverage with these tools week over week.</li> <li><strong>Accountable to outcomes.</strong> “Done” is measured in production behavior, member impact, and ultimately business results. We trust engineers to make local decisions, and we hold them accountable for the results.</li> </ul> <p>&nbsp;</p> <p><strong>About You </strong><strong></strong></p> <p>This is the disposition we're hiring for, and this is the part that determines whether you'll enjoy yourself and thrive.</p> <p><strong>High agency.</strong> You are undeterred by imperfect conditions. Missing context, ambiguous ownership, and half-built tooling. Here, you get real autonomy to go fast and make progress, and the rest of the org is held accountable for not being a blocker.</p> <p><strong>Optimize for delivery.</strong> Perfect isn't the target. <em>Good enough, shipped, and ready to iterate</em> is the stance. We hold quality in line with speed, because without both, we will not go far. We don't wait for certainty, and we don't mistake polish for progress.</p> <p><strong>You decide quickly.</strong> We are not optimizing for consensus. We often operate in a low information environment. As such, you will be empowered to decide. We expect you to work closely with the people aligned to your target outcome, and to pull in others when their input genuinely changes the answer. But excessive collaboration is not a virtue here.&nbsp;</p> <p><strong>You hold a high bar, including for yourself.</strong> You give and receive direct, specific feedback. You name problems early, and you don't let things drift because the conversation is uncomfortable.</p> <p>You likely have:</p> <ul> <li><strong>2+ years of software engineering experience</strong>, with a track record of leading initiatives end-to-end. You've been the DRI on your own work and shipped things that mattered.</li> <li><strong>Comfortable in ambiguity. </strong>You can take a loosely defined problem, ask the right questions, and turn it into a working thing. You know when to make the call and when to pull in someone with more context.</li> <li><strong>Fluent with AI-assisted development.</strong> You use Codex, Claude Code, or equivalent daily. But more importantly, you are developing your own patterns and workflows, and have experienced where current tools and workflows break down. You have concrete examples from your own work.</li> <li><strong>Strong fundamentals in our stack or adjacent technologies.</strong> C#/.NET, TypeScript, React, SQL, distributed systems, cloud infrastructure (Azure and/or AWS). You've operated production systems, not just built them.</li> <li><strong>Collaborate across boundaries.</strong> You work effectively with product, design, and other teams, and you earn trust through reliable delivery and clear communication.</li> <li><strong>You share what you learn.</strong> You give clear, constructive feedback in reviews and welcome it in return.</li> <li>Healthcare or regulated-industry experience is a plus but not required.&nbsp;</li> </ul> <p>&nbsp;</p> <p><strong>Why This Role Matters </strong><strong></strong></p> <p>Fertility and family-building care is one of the most personal, consequential journeys a person can take. The technology Carrot builds directly shapes whether millions of members worldwide can access that care, navigate it confidently, and feel supported throughout.</p> <p>At this level, you will not just write code — you will set the technical direction for your team's domain and influence how the broader engineering organization operates. The decisions you make will have real consequences for the members we serve and the employers and health systems that trust us.</p> <p>If you are energized by ownership, technical challenges that matter, and the opportunity to build things that last, this role is for you.</p> <p>&nbsp;</p> <h2><strong>Why Candidates Join Carrot </strong></h2> <p>Carrot offers the opportunity to do meaningful work in the service of a deeply human mission.</p> <p>Highlights include:</p> <ul> <li>A mission-driven company focused on expanding access to fertility and family-forming care globally.</li> <li>A high-growth environment where leaders are empowered to shape strategy and drive impact.</li> <li>Competitive compensation, equity, and comprehensive benefits.</li> <li>Flexible Time Off and a culture that actively encourages employees to recharge.</li> <li>Comprehensive parental leave and family-forming benefits.</li> <li>A collaborative, inclusive, and values-driven culture.</li> <li>The opportunity to work alongside passionate, thoughtful teammates committed to improving healthcare outcomes worldwide.</li> </ul> <p>&nbsp;</p> <p><strong>Compensation</strong></p> <p>Carrot offers a holistic Total Rewards package designed to support you in all aspects of life, inside and outside of work. Our benefits include comprehensive health and wellness coverage, retirement savings plans, parental leave, family-forming assistance, and a competitive compensation package. This role is a&nbsp;</p> <p><em>Base + equity role:</em><em><br></em>Compensation for this role is structured as base salary plus equity, giving you ownership in Carrot's long-term growth. This role does not include an annual bonus or variable compensation.</p> <p>&nbsp;</p> <ul> <li><strong>Base Salary Range:</strong>&nbsp; $98,000-$120,000&nbsp;</li> <li><strong>Geo-Tier Adjustment:</strong> for highly experienced candidates within 50 miles of San Francisco, NYC, or Seattle.</li> </ul> <p>Actual compensation may vary from the posted base salary depending on your confirmed job-related skills and experience.</p> <p><br><br></p> <p><strong>Fraud and Security Notice: </strong>Please note that all communication regarding job opportunities at Carrot will come exclusively from an @get-carrot.com email address. If you receive messages from any other domain, please disregard them and report the incident to: <a href=\"mailto:securityreporting@get-carrot.com\">securityreporting@get-carrot.com</a></p> <p>&nbsp;</p> <p><strong>A Note on AI</strong></p> <p>At Carrot, we believe AI can help us work smarter, move faster, and create more meaningful experiences for our members, customers, and each other. While not every role requires deep technical AI expertise, we value people who are curious, eager to learn, and excited to thoughtfully incorporate AI into their day-to-day work.</p> <p>For some roles, AI fluency is a core requirement—and we'll call that out clearly in the qualifications. For everyone else, we're looking for people who embrace new ways of working, use AI responsibly to improve quality and efficiency, and continue to learn as the technology evolves.</p><div class=\"content-conclusion\"><p><strong>Why Carrot?</strong></p> <p>Carrot has received national and international recognition for its pioneering work, including Fast Company's Most Innovative Companies and World Changing Ideas, Inc. Power Partners, and Modern Healthcare’s Innovators. Carrot’s global workforce has been acknowledged with several accolades, including Fortune’s Best Workplaces in Healthcare, Great Place to Work, and Age-Friendly Employer certifications. Carrot is regularly featured in media reporting on issues related to the future of work, women in leadership, and healthcare innovation, including MSNBC, The Economist, Bloomberg, The Wall Street Journal, CNBC, National Public Radio, Harvard Business Review, and more. Learn more at carrotfertility.com.&nbsp;</p> <p><span>&nbsp;</span></p></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "aws",
+          "full-stack",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "2+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 9,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Bounteous",
+      "title": "AEM Front End Architect",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 02 Dec 2026 18:20:21 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7333/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States </p> <div><span>Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building.</span></div><div> <p>We are seeking an experienced AEM Full Stack Architect to lead the architectural design, development, and migration of enterprise-scale web platforms built on Adobe Experience Manager (AEM 6.x/Cloud) and Adobe Edge Delivery Services (EDS). The ideal candidate will have deep expertise in AEM architecture, headless/hybrid CMS strategies, content migration, and performance optimization, along with a strong track record of technical leadership and mentoring development teams.</p> <p>The Architect should have hands on coding with AI-based tools.</p> </div><h4>Information Security Responsibilities</h4><ul><li>Promote and enforce awareness of key information security practices, including acceptable use of information assets, malware protection, and password security protocols</li> <li>Identify, assess, and report security risks, focusing on how these risks impact the confidentiality, integrity, and availability of information assets</li> <li>Understand and evaluate how data is stored, processed, or transmitted, ensuring compliance with data privacy and protection standards (GDPR, CCPA, etc.)</li> <li>Ensure data protection measures are integrated throughout the information lifecycle to safeguard sensitive information</li></ul><h4>Key Responsibilities:</h4><ul><div> <li>Architect and lead end-to-end implementation of AEM Sites, Assets and Adobe EDS solutions, including environment setup, repository structuring, and dispatcher/CDN configuration.</li> <li>Drive migration initiatives from legacy CMS platforms (e.g., Sitecore, Drupal) or AEM 6.x to Adobe AEMaaCS and EDS.</li> <li>Design and implement scalable components &amp; Templates in AEM, For EDS- reusable blocks, models, and definitions for dynamic content elements.</li> <li>Define and enforce content migration strategies using manual, automation, and AI-assisted tooling.</li> <li>Lead technical estimations, solutioning, and budgeting across multiple concurrent projects.</li> <li>Establish and govern Git/PR workflows, coding standards, and CI/CD pipelines (Jenkins, AWS, Adobe Cloud Manager).</li> <li>Based on client approvals, candidate should support AI tools enabled delivery.</li> <li>Architect ACL-based permission models, content authoring workflows, and multi-site management (MSM, live copies, blueprints, language copies).</li> <li>Oversee integrations with third-party systems such as CRM platforms (Microsoft Dynamics, Hybris), chatbots, Google Maps, and analytics/personalization tools (Adobe Analytics, Adobe Launch).</li> <li>Hands-on experience migrating and building new, greenfield solutions on AEMaaCS and using the Adobe Admin Console and Cloud Manager</li> <li>Guide performance optimization efforts including image handling (Dynamic Media/Scene7), lazy loading, and caching strategies.</li> <li>Good to have - Customize and extend AEM Guides (DITA) for enterprise documentation needs.</li> <li>Mentor and upskill client-side development teams and authors on AEM/EDS best practices.</li> <li>Collaborate with cross-functional stakeholders (business, UX, QA, DevOps) to align technical solutions with business objectives.</li> <li>Experience building custom metadata schemas for AEM Assets</li> <li>Experience migrating tens or hundreds of thousands of assets(+) to AEM Assets using Adobe tooling</li> <li>Experience integrating third-party solutions with AEM Assets</li> <li>Experience integrating Workfront and Creative Cloud with AEM Assets</li> </div></ul><h4>Required Skills &amp; Experience:</h4><ul><div> <p>Core Technologies</p> <li>Strong hands-on experience with AEM 6.x and AEM as a Cloud Service</li> <li>Proven expertise in Adobe Edge Delivery Services (EDS)</li> <li>Experience with EDS using both Universal Editor and da.live Experience Workspace</li> <li>Proficiency in Java, JSP, HTL (Sightly), Sling Models, JCR</li> <li>Nice to have - Frontend development experience with React, JavaScript, TypeScript, LESS/CSS, JSON, XML</li> <p>Architecture &amp; Integration</p> <li>Experience designing complex AEM Projects including headless and Hybrid solutions.</li> <li>Experience in component/template architecture, content fragments, experience fragments, complex workflows etc.</li> <li>Familiarity with MSM, live copies, blueprints, and multi-language content strategies</li> <li>Integration experience with REST APIs and third-party services; integration with CRM systems (Microsoft Dynamics, Hybris) is nice to have</li> <li>Experience integrating AEM with enterprise search platforms such as Coveo or Algolia, or custom Solr-based search</li> <li>At minimum, familiarity with AEM Guides (DITA); hands-on experience is a plus</li> <p>DevOps &amp; Performance</p> <li>Mandatory - Adobe Cloud Manager Pipelines; Version control and CI/CD: GitHub, Jenkins, AWS Pipelines &amp; other AWS Tools</li> <li>Performance monitoring and optimization in AEM: Good to have – exposure with any tools like New Relic, Varnish, CloudFront, Nginx.</li> <p>Leadership &amp; Soft Skills</p> <li>Demonstrated experience leading technical teams and mentoring developers</li> <li>Strong client-facing communication and requirements-gathering skills</li> <li>Experience with project estimation, solutioning, and delivery management</li> <li>Ability to train internal/client teams on platform capabilities and best practices</li> <li>Providing strong technical guidance to other team members.</li> </div></ul><h4>Preferred Qualifications:</h4><ul><li>Adobe AEM Certification (Sites)</li> <li>AI tools exposure like Claude, Cursor etc.</li> <li>Hands on with AI based development</li> <li>Experience integrating eCommerce applications in platform development</li> <li>Exposure to SEO &amp; performance best practices within enterprise CMS environments</li></ul><h4>Education:</h4><ul><div> <li>Bachelor's degree in Computer Science, Information Technology, or a related field (or equivalent practical experience)</li> </div></ul><div>We invite you to stay connected with us by subscribing to our monthly job openings alert <a href=\"https://www.bounteous.com/careers/#contact-us-footer\">here</a>.</div> <div>&nbsp;</div> <div>Bounteous is proud to be an equal opportunity employer. Bounteous does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, physical or mental disability, national origin, veteran status, or any other status protected under federal, state, or local law.&nbsp;Bounteous is willing to sponsor eligible candidates for employment visas.&nbsp;</div> <div>&nbsp;</div> <div><strong>#BI-Remote</strong></div> <div><strong>#LI-Remote</strong></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "javascript",
+          "aws",
+          "nginx",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "platform",
+          "automation",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "Architect-level title",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/verve-group/jobs/senior-full-stack-engineer-verve-for-advertisers-vfa-contract",
+      "grade": "F",
+      "score": -5,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Verve Group",
+      "title": "Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)",
+      "url": "https://himalayas.app/companies/verve-group/jobs/senior-full-stack-engineer-verve-for-advertisers-vfa-contract?utm_source=api",
+      "posted": "2026-12-31T05:57:34.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "node.js",
+          "postgresql",
+          "redis",
+          "docker",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "node",
+          "javascript",
+          "aws",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform"
+        ]
+      },
+      "why": [
+        "stack: node.js, postgresql, redis, docker",
+        "senior-titled",
+        "5+ years stated",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

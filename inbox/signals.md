@@ -11,6 +11,8 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs** — C | Thu, 31 Dec 2026 | Inc42: https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/ | why: funding: raised; 📍 bengaluru
+
 - [ ] **Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026** — B | Wed, 30 Dec 2026 | Inc42: https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/ | why: sector: ai, fintech; funding: raised
 
 - [ ] **Self-driving startup Minus Zero to shut down** — C | Tue, 29 Dec 2026 | YourStory: https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down | why: funding: raised; 📍 bengaluru

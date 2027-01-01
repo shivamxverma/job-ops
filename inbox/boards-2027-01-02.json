@@ -1,0 +1,360 @@
+{
+  "pulled": "2027-01-02",
+  "scanned": 347,
+  "survived": 181,
+  "hits": [
+    {
+      "id": "him:https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer",
+      "grade": "F",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "ArangoDB",
+      "title": "Database and AI Support Engineer",
+      "url": "https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer?utm_source=api",
+      "posted": "2027-01-01T15:38:44.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Support-Engineer",
+        "Database-Engineer",
+        "Technical-Support-Engineer",
+        "AI-Support-Engineer",
+        "Systems-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm",
+          "rag"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "linux",
+          "platform",
+          "ai agent",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm, rag",
+        "story fit: Hireflow/klimb.io AI metering (llm, rag)",
+        "non-eng title: Support Engineer",
+        "non-engineering seat",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/astreya/jobs/ai-ml-engineer-ii",
+      "grade": "B",
+      "score": 63,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Astreya",
+      "title": "AI/ML Engineer II",
+      "url": "https://himalayas.app/companies/astreya/jobs/ai-ml-engineer-ii?utm_source=api",
+      "posted": "2027-01-01T13:11:33.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "MLOps-Engineer",
+        "Data-Scientist"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "kubernetes",
+          "llm"
+        ],
+        "weak": [
+          "aws",
+          "infra",
+          "platform",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: docker, kubernetes, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "4+ years stated (stretch)",
+        "reachable: restrictions include India",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 54,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Snowflake",
+      "title": "Solution Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 12:40:25 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7473/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> AR-Argentina-Remote </p> <p>At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.</p><p>We are looking for a Solution Engineer who is accustomed to solving customers’ most complex problems, closing large deals, and positioning organizations to enable Analytics and AI adoption quickly and easily. In this role, you will work directly with the sales team and channel partners to understand the needs of our customers, strategize on how to navigate winning sales cycles, provide compelling value-based demonstrations, product fit conversations, and support enterprise Proof of Concepts.</p><p>As a Snowflake Solution Engineer, you must share our passion for reinventing the data landscape. You should have a proven track record of helping customers modernize their data stack to unlock Analytics/AI/ML capabilities. You are equally comfortable in both a business and technical context, interacting with executives about Data, Analytics &amp; AI strategies and \"talking shop\" with technical audiences about implementation.</p><div>&nbsp;</div><p><strong>Location:</strong> Must be located in Argentina.</p><div>&nbsp;</div><h3><strong>IN THIS ROLE YOU WILL GET TO:</strong></h3><ul><li><p>Present Snowflake technology and vision to executives and technical contributors, specifically focusing on how Snowflake serves as the engine for rapid AI innovation.</p></li><li><p>Work hands-on with prospects to demonstrate the value of Snowflake throughout the sales cycle, moving them from initial interest to value driving insights and business outcomes</p></li><li><p>Immerse yourself in the ever-evolving industry, maintaining a deep understanding of Analytics, Generative AI, LLMs, and competitive technologies, ensuring Snowflake is positioned as the easiest path to enterprise Analytics and AI.</p></li><li><p>Collaborate with Product and Engineering to share field insights on customer data platform and activation requirements to continuously improve our platform.</p></li></ul><h3><strong>ON DAY ONE WE WILL EXPECT YOU TO HAVE:</strong></h3><ul><li><p>Proven success in positioning data solutions to enable rapid Analytics and AI adoption, showing customers a clear path from raw data to actionable analytics, AI Agents and machine learning models.</p></li><li><p>Real world experience in one or more of these technologies: Databricks, Microsoft Fabric, Cloudera, BigQuery, Analytics Open Source projects: Spark, Trino, Cassandra, Hive, among others.</p></li><li><p>Outstanding presenting skills to both technical and executive audiences, with the ability to translate complex data concepts into business value.</p></li><li><p>Broad range of experience within Large-scale Database/Data Warehouse technology, ETL, and modern AI/ML frameworks.</p></li><li><p>Hands-on expertise with SQL and SQL analytics (Python or R experience for data science is a plus).</p></li><li><p>The ability to connect a customer’s specific business problems to Snowflake’s Analytics, AI and Data Cloud solutions.</p></li><li><p>University degree in Computer Science, Engineering, Mathematics, or equivalent experience.</p></li></ul><p>Snowflake is growing fast, and we’re scaling our team to help enable and accelerate our growth. We are looking for people who share our values, challenge ordinary thinking, and push the pace of innovation while building a future for themselves and Snowflake.</p><p>How do you want to make your impact?</p><p>For jobs located in the United States, please visit the job posting on the Snowflake Careers Site for salary and benefits information: <a href=\"http://careers.snowflake.com\">careers.snowflake.com</a></p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/snowflake-solution-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "full-stack",
+          "platform",
+          "etl",
+          "ai agent",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "non-eng title: Solution Engineer",
+        "non-engineering seat",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 29,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Mercury",
+      "title": "Senior Infrastructure Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 18:32:18 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States </p> <p>Imagine being a pioneer, venturing through the uncharted territories of the cloud. You're not just navigating; you're shaping the landscape, constructing robust architectures that withstand the tests of time and scale. At Mercury, your mission, should you choose to accept it, is to help steer our cloud infrastructure into the future. We are building ephemeral environments in Kubernetes, building the foundations for non-technical folks to ship changes via an agent coding platform and building safe and secure networks for other platform teams to build inside.</p> <p>As a senior member of our infrastructure team, you will be equipped with essential tools and technologies designed for scaling and enhancing Mercury's infrastructure:</p> <ul> <li><strong>AWS Services</strong>: Proficiently utilize EC2, RDS, IAM, Networking, ECS and EKS to build and manage robust cloud environments.</li> <li><strong>Terraform</strong>: Leverage Terraform for infrastructure as code to efficiently manage and provision our cloud resources.</li> <li><strong>Agentic Infrastructure: </strong>Build the frameworks around using AI safely in our infrastructure, both for the agents and the users that kick off those agents.</li> <li><strong>Monitoring and Observability Tools</strong>: Employ Prometheus, Grafana, and OpenTelemetry to maintain high availability and monitor system health.</li> <li><strong>Version Control and CI/CD</strong>: Manage code and automate deployments using GitHub &amp; GitHub Actions.</li> </ul> <p><strong>As we gear up for the next stages of Mercury's growth, you will:</strong></p> <ul> <li>Build our “Infrastructure Platform” to support the growing needs of the Engineering Organization.</li> <li>Focus on building a platform that is AI friendly while still usable for engineers. We want our users to be humans <em>and</em> Agents.</li> <li>Lead key infrastructure projects, break-down complex initiatives, and define our infrastructure strategy through detailed RFCs and technical specifications.</li> </ul> <p><strong>Must haves:</strong></p> <ul> <li>You have 5+ years of experience with AWS.</li> <li>You have extensive experience, ideally 3 years or more, with observability and monitoring tools like Prometheus, Grafana, and OpenTelemetry, optimizing system performance and reliability.</li> <li>You are interested in scaling and building a fledgling EKS infrastructure platform from the ground up.</li> <li>You have demonstrated ability in technical writing, with at least 3 years of experience creating detailed technical documentation, RFCs, and tech specs that clearly communicate complex ideas.</li> </ul> <p><strong>The ideal candidate should:</strong></p> <ul> <li>You bring at least 2 years of experience leading infrastructure projects in regulated environments such as HITRUST or SOC2, ensuring compliance and security.</li> <li>You have 3+ years of experience managing large-scale Terraform implementations, including the setup and maintenance of Terraform CI/CD pipelines.</li> <li>You have 2+ years of experience writing code. We are building an Infrastructure Platform from scratch and there is plenty of code to write to support that.</li> <li>Experience mentoring and elevating those around you, we are force multipliers for the engineering org.</li> </ul> <p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p> <p>If this role interests you, we invite you to explore our public demo at<a href=\"https://demo.mercury.com/\"> demo.mercury.com</a>.&nbsp;</p> <p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p> <p>#LI-ME1</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p> <p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p> <p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=\"title\">US employees (any location):</div><div class=\"pay-range\"><span>$166,600</span><span class=\"divider\">—</span><span>$250,900 USD</span></div></div><div class=\"pay-input\"><div class=\"title\">Canadian employees (any location):</div><div class=\"pay-range\"><span>$157,400</span><span class=\"divider\">—</span><span>$237,100 CAD</span></div></div></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "infrastructure engineer",
+          "kubernetes"
+        ],
+        "weak": [
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: infrastructure engineer, kubernetes",
+        "senior-titled",
+        "2+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 27,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "SentiLink",
+      "title": "Founding Mobile Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 14:00:27 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7372/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States </p> <p><a href=\"https://www.sentilink.com/\">SentiLink</a> helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details.</p><p>At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them.</p><p>We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the<a href=\"https://www.forbes.com/companies/sentilink/?list=fintech50\"> Forbes Fintech 50</a> and as a<a href=\"https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection\"> 2026 FICO Industry Vanguard Decision Award Winner</a>. We were also the<a href=\"https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider\"> first company to go live</a> with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've <a href=\"https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape\">testified before the U.S. Congress</a> on the future of identity.</p><p>We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fully remote to in-office. We are a digital-first company with strong collaboration across the U.S. and India, and we meet in person regularly to build relationships. We have offices in Austin, San Francisco, New York City, Seattle (Bellevue), Los Angeles, and Chicago in the U.S., and in Gurugram (Delhi) and Bengaluru in India.</p><h2><strong>Role:</strong></h2><p>The Engineering team builds the systems and products that power SentiLink’s fraud detection capabilities. For this role, you’ll work closely with the NOVA squad across Product, Engineering, Data Science, Fraud Intelligence, and Sales to bring mobile device intelligence into SentiLink’s products and deepen our understanding of the mobile device landscape.</p><p>We’re looking for a <strong>Founding Mobile Software Engineer </strong>with deep systems-level expertise across both iOS and Android. You will own the technical approach and implementation of mobile SDKs for device fingerprinting, starting with bringing mobile device fingerprinting in-house for NOVA. Success in this role means independently navigating ambiguous technical problems, understanding how mobile platforms behave below the application layer, and building reliable mobile capabilities that strengthen our fraud detection models. Over time, your work may also help enable a mobile-optimized experience for SentiLink’s dashboard.</p><p>This is a remote, US-based role.<br></p><h2><strong>Responsibilities:</strong></h2><ul><li><p><strong>Own</strong> the design and implementation of SentiLink’s mobile SDKs for device fingerprinting across native iOS and Android.</p></li><li><p><strong>Develop</strong> a deep technical understanding of device behavior and the signals available across both mobile platforms, including networking and other system-level capabilities.</p></li><li><p><strong>Evaluate</strong> approaches to mobile device fingerprinting and make technical decisions that balance signal quality, platform constraints, and maintainability.</p></li><li><p><strong>Partner</strong> with Product and Engineering to define and deliver mobile capabilities for NOVA.</p></li><li><p><strong>Collaborate</strong> with Data Science to make mobile device signals available for fraud detection models and support effective use of those signals.</p></li><li><p><strong>Investigate</strong> ambiguous mobile engineering problems independently, using rigorous analysis and experimentation to determine the right technical approach.</p></li><li><p><strong>Contribute</strong> mobile expertise and technical direction as SentiLink evaluates longer-term opportunities for mobile experiences.</p></li></ul><h2><strong>Requirements:</strong></h2><ul><li><p>5+ years of professional software engineering experience, with extensive experience developing for both native iOS and native Android.</p></li><li><p>Deep systems-level understanding of both iOS and Android, including areas such as networking, device APIs, operating system behavior, and platform internals.</p></li><li><p>Proficiency with using an AI tool such as Claude Code, ChatGPT/Codex, Cursor or another similar tool</p></li><li><p>Demonstrated ability to build technically complex mobile software with an emphasis on systems-level engineering rather than primarily user interface development.</p></li><li><p>Strong ability to independently explore and solve ambiguous technical problems with a high degree of ownership and autonomy.</p></li><li><p>Excellent analytical, problem-solving, communication, and interpersonal skills.</p></li><li><p>Deep understanding of device fingerprinting approaches and mechanisms <strong>preferred</strong>.</p></li><li><p>Experience partnering with data scientists to provide signals or capabilities used in machine learning models <strong>preferred</strong>.<br></p></li></ul><h2><strong>Compensation: </strong></h2><ul><li><p>$210,000 - $240,000/year + equity + benefits.<br></p></li></ul><h3>Note: This salary range may be inclusive of multiple career levels, and the actual base salary within that range will be determined by several components including but not limited to the individual's experience, skills, and qualifications.</h3><h2><strong>Perks:</strong></h2><ul><li><p>Employer paid group health insurance for you and your dependents</p></li><li><p>401(k) plan with employer match (or equivalent for non US-based roles)</p></li><li><p>Flexible paid time off</p></li><li><p>Regular company-wide in-person events</p></li><li><p>Home office stipend, and more!</p></li></ul><p></p><h2><strong>Corporate Values:</strong></h2><ul><li><p>Follow Through</p></li><li><p>Deep Understanding</p></li><li><p>Whatever It Takes</p></li><li><p>Do Something Smart</p></li></ul> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "open",
+        "reason": "India-based"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, remote",
+        "founding-eng seat",
+        "5+ years stated",
+        "reachable: India-based"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 24,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Mercury",
+      "title": "Senior Full-Stack Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 18:32:06 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States </p> <p>Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the <em>trim tab</em> emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the <em>trim tab</em> simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.&nbsp;</p> <p>At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our team is passionately focused on ensuring our product not only meets but anticipates the needs of our customers.</p> <p>Our product engineering group is growing and we’re looking to hire <strong>senior full-stack engineers</strong>. We’re a team of pragmatic, product-minded engineers motivated by the desire to create lovable products that rescue our customers from frustrating, expensive legacy industry tools.&nbsp;</p> <p><strong>As part of this role, you will:</strong></p> <ul> <li>Feel a strong sense of product ownership and actively seek responsibility – we often self-organize on small/medium projects, and we want someone excited to help shape and build Mercury’s future.</li> <li>Work in an autonomous environment on a close-knit team, with a “startup within a startup” feel.</li> <li>Partner closely with designers and product leaders to ship lovable experiences. We want to transcend the status quo for banking and fintech software, and many of our customers are startups and appreciate our slick, magical designs.</li> <li>Join a team of experienced product engineers within one of our Mercury product groups such as Banking, Experiences, Expansion, or Risk.&nbsp;</li> </ul> <p><strong>The ideal candidate for the role:</strong></p> <ul> <li>Has 3-7 years of <strong>full-stack</strong> development experience, with knowledge of or excitement to learn Haskell, React, TypeScript, and Redux.</li> <li>Empathizes with users and can channel their perspective to build lovable products.</li> <li>Can balance tradeoffs and find creative solutions to accomplish goals.</li> <li>Actively incorporates AI tools into their workflow and is excited about leveraging them to amplify their impact — whether that's accelerating development, improving code quality, or finding creative solutions to hard problems.</li> <li>Communicates and collaborates effectively with peers and cross-functional counterparts.</li> </ul> <p>If this role interests you, we invite you to explore our public demo at <a href=\"https://demo.mercury.com\">demo.mercury.com</a>.&nbsp;</p> <p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p> <p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p> <p><span>#LI-DNI</span></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p> <p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.</p> <p>Our target new hire base salary ranges for this role are the following<strong>:</strong></p></div><div class=\"title\">US employees (any location):</div><div class=\"pay-range\"><span>$166,600</span><span class=\"divider\">—</span><span>$208,300 USD</span></div></div><div class=\"pay-input\"><div class=\"title\">Canadian employees (any location):</div><div class=\"pay-range\"><span>$157,400</span><span class=\"divider\">—</span><span>$196,800 CAD</span></div></div></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "react",
+          "full-stack",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "senior-titled",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 24,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Kit",
+      "title": "Senior Software Engineer II, Agentic Apps",
+      "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 16:20:33 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/3693/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <p><a href=\"https://kit.com/\">Kit</a> is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products — all within one platform. <br><br>More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent and 100% remote.<br><br>We are proud to have built a product that our customers love, and we look for people who have enthusiasm and belief in our mission, vision, and values to join our team. We're also embracing AI thoughtfully — both in how we build and how we hire to ensure our team is adaptable, innovative, and ready for what's next.</p><p></p><h1><strong>The role</strong></h1><p>Creators use Kit's <a href=\"https://kit.com/apps\">first-party apps and integrations</a> to connect Kit to the rest of their business. Today we build and maintain these apps by hand, with help from an agency partner. That doesn't scale. We're looking for a Senior Software Engineer II to own app delivery and maintenance end to end, so a small team can support creators of every size.</p><p>You'll be the first engineer on the Apps squad. Your focus is shipping high quality apps at a high pace, and maintaining them to an industry-best standard. To get there, you'll take a systems-level view and build on Kit's coding agent. You'll work closely with our AI Developer Experience squad, which builds the coding agent. You'll own the creator experience of every app you build, and you're free to improve Kit's platform when that makes those apps better.</p><p>This is a full-time IC role for an AI-first, product-minded, full-stack engineer who has shipped agent workflows to production and judges them by reliable outcomes, not lines of code. You combine technical depth with leadership and extreme ownership. You take input from Partnerships, Product, and Design to help shape the \"what,\" and you own the \"how.\" You thrive in ambiguity, take initiative without waiting for permission, and elevate everyone around you through your generosity and optimism.</p><p>We're excited about first-party apps because they let creators do more with Kit than Kit does on its own. Our own apps should just work, and set the bar for every app built on Kit.</p><div>&nbsp;</div><h1><strong>Your support system</strong></h1><p>You'll report to <a href=\"https://www.linkedin.com/in/imjohnbo/\"><strong>John Bohannon</strong></a>, <strong>Senior Engineering Manager</strong> for the Ecosystem and Apps squads. You'll collaborate closely with a <strong>Partnerships Manager, Product Manager, Product Designer, and engineers on the Ecosystem squad</strong>. You'll also work closely with our <strong>AI Developer Experience</strong> squad on Kit's coding agent, and with a contractor who helps maintain our apps.</p><p>The Apps squad works as a sibling to Ecosystem. You'll set its rhythms, collaborate with our Partnerships Manager on which apps to build next, and join Ecosystem's cycle planning.</p><p>A peer onboarding buddy will help you learn our systems and codebase, and you'll have engineers across Kit for support and mentorship.</p><div>&nbsp;</div><h1><strong>What you'll do</strong></h1><ul><li><p><strong>First Week:</strong> Set up your local environment and merge your first production code. Meet the team through Get To Know You's. Start the app handover with the contractor who maintains them today. Watch the recorded app walkthroughs and read the runbooks for our most-used apps.</p></li><li><p><strong>First Month:</strong> Audit our first-party apps and integrations, starting with the apps that need the most maintenance. Measure what each app costs to maintain, including partner app reviews like those at Google, Meta, and Shopify. Learn how Kit's API, OAuth, and App Store support creators from small to large. Fix bugs and support escalations in the apps you now own. Learn how Kit's coding agent works with the AI Developer Experience squad.</p></li><li><p><strong>First Three Months:</strong> Adapt Kit's coding agent to build your first apps and maintain existing ones. Give it the context, guardrails, and evals it needs. Turn what you learn into shared pieces every app can use, like a reusable load test, infrastructure automation, and app manifests. Write runbooks that let others work on any app. Drive each app's maintenance toward zero human time with the coding agent.</p></li><li><p><strong>First Six Months:</strong> Ship new apps at a steady pace. Take over the rest of the app catalog and apply the coding agent to its maintenance. Show that one engineer with agents can maintain many apps at high quality. Define the metrics and dashboards for agent-built apps: launches, reliability, time to fix, and revenue impact. Share how agents build and maintain our apps, for example in a Lunch &amp; Learn.</p></li><li><p><strong>First Year:</strong> Kit ships more high-quality apps, faster, and the coding agent handles more of the routine builds and fixes, with you steering the system. The legacy integration model is retired. You use catalog metrics to recommend where the Apps squad invests next. You and the AI Developer Experience squad improve the coding agent together, so other Kit engineers benefit too.</p></li></ul><h3> </h3><h1><strong>What will S.E.T. you up for success</strong></h1><div>&nbsp;</div><p><strong>Skills</strong></p><ul><li><p>Expert in agentic AI development. You've built agent workflows that ship and maintain production code, with evals, guardrails, and human review.</p></li><li><p>Strong in APIs, including OAuth, webhooks, and integrations with third-party platforms. Fluent in Ruby on Rails, or able to ramp into it fast. Full-stack, with React where an app needs it.</p></li><li><p>Ship well-tested, performant, accessible code, whether you or an agent writes it. Set the quality bar and build the tests, evals, and reviews that hold agents to it.</p></li><li><p>Set up dashboards, alerts, and load tests that find problems across many apps early.</p></li><li><p>Measure each app's maintenance cost, and make the team's open capacity for new apps easy to see.</p></li><li><p>Communicate clearly across Engineering, Product, Design, and Partnerships.</p></li><li><p>Align others on goals, trade-offs, and success criteria without formal authority.</p></li></ul><div>&nbsp;</div><p><strong>Experiences</strong></p><ul><li><p>Led a major cross-team initiative from ambiguous requirements to delivery, partnering with senior leaders across functions, with measurable business impact</p></li><li><p>Built agents or tools that measurably improved how a team ships software, not only how much code it writes</p></li><li><p>Took ownership of a codebase someone else built, with thin documentation, and made it maintainable</p></li><li><p>Independently managed a large project, such as a migration or deprecation that required customers or partners to move</p></li></ul><div>&nbsp;</div><p><strong>Traits</strong></p><ul><li><p>Create leverage, not only features. Invest in reusable systems that make your team and others faster.</p></li><li><p>Judge AI work by outcomes, like launches and reliability, not by the volume of code or PRs. Share what works and what the risks are.</p></li><li><p>Own everything you and your agents produce, from code to PR descriptions. Know the details well enough to stand behind every line, and don't leave reviewers or readers to do the work.</p></li><li><p>Lead work without waiting for a formal role or permission.</p></li><li><p>Make reversible product decisions on your own, and know when to pull in cross-functional stakeholders like Product, Design, Partnerships, and Support.</p></li><li><p>Break big, ambiguous problems into steps that you and others can deliver.</p></li><li><p>Write docs that let others work on any app, so the work doesn't depend on one person.</p></li><li><p>Put creator outcomes ahead of features.</p></li><li><p>Share work in progress and the reasons behind trade-offs. Give and ask for direct feedback.</p></li></ul><p></p><p><strong>Nice to Haves</strong></p><ul><li><p>You will stand out if you have:</p><ul><li><p>Built AI tools that other developers use, such as MCP servers, agent skills, or eval suites</p></li><li><p>Built integrations with creator-economy platforms</p></li><li><p>Directed the work of contractors or an agency partner</p></li><li><p>Shared your work through talks, blog posts, or open-source contributions</p></li></ul></li></ul><div>&nbsp;</div><div>&nbsp;</div><h1><strong>What won't set you up for success</strong></h1><ul><li><p>Needing established processes, full consensus, or permission before you move forward</p></li><li><p>Wanting a large team of engineering peers on your own team from day one</p></li><li><p>Preferring to stay heads-down in code over shaping what to build with Partnerships, Product, and Design</p></li><li><p>Preferring greenfield work over inheriting and improving legacy code</p></li><li><p>Building each app by hand when a shared system could serve many</p></li><li><p>Measuring AI success by code volume instead of shipped, reliable apps</p></li><li><p>Avoiding direct feedback, whether giving or receiving it</p></li></ul><div>&nbsp;</div><h3> </h3><h1><strong>Working hours and location</strong></h1><p>We're 100% remote with team members across the globe. We work mostly on East Coast time—so if you're based on the West Coast of the United States, Europe, or Asia, you might have a few early mornings or late evenings. We do our best to keep things reasonable, but a little time zone juggling comes with the territory.</p><div>&nbsp;</div><h1><strong>Compensation + perks + benefits</strong></h1><p>Kit has standardized salaries based on position, no matter where you live. For this role, we’re hiring at our level P4 ($186,000/year). Level is determined based on experience and our interview process.</p><div>&nbsp;</div><h1><strong>Perks + benefits include:</strong></h1><ul><li><p><a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7454911054947688448/\">Profit Sharing</a></p></li><li><p>Kit equity</p></li><li><p>401k with a 5% match</p></li><li><p>We cover up to $2,280 per month toward medical premiums, with dental and vision premiums fully covered. We offer Health Insurance plans through Aetna</p></li><li><p>$2,000 equipment allowance for your first two years, $1,000 budget every following two years. Company-provided laptops are issued to every Kit team member and are not included in the equipment budget</p></li><li><p>Individual learning + development budget ($3,500/year)</p></li><li><p>Creator meetup budget ($50/month) to connect with creators over coffee, lunch, or other in-person meetups</p></li><li><p>Gender affirming benefits</p></li><li><p>Childcare benefit up to $3,000 annually through JOON</p></li><li><p>Twenty (20) days of paid time off during each year of employment</p></li><li><p>Paid paid vacation: An after-tax bonus of $1,000 for taking five consecutive days of vacation where you’re fully unplugged from work</p></li><li><p>Ten (10) paid holidays a year</p></li><li><p>Two weeks of paid sick time each year, including mental health + well being days</p></li><li><p>Twelve (12) weeks paid parental leave and flexible scheduling in your child’s first year</p></li><li><p>Up to six weeks of paid bereavement leave, medical leave, and disaster after six months of employment, two weeks of each paid leave in your first six months</p></li><li><p>Winter Break Closure: Kit closes for a week at the end of December, giving everyone a collective break to enjoy the holiday season. <em>Essential support services remain available, with teams coordinating to ensure coverage during this period</em></p></li><li><p>Four-week, paid sabbatical after five years with the team</p></li><li><p>Fantastic in-person or virtual retreats with the team twice a year</p></li></ul><div>&nbsp;</div><h1><strong>How to apply</strong></h1><p>We usually receive a large number of applications, and our goal is to follow up with you within two weeks. You’ll hear from us either way. Here’s what you can expect from the rest of our hiring process:</p><ol><li><p>Phone screen with our recruiter (30 min)</p></li><li><p>Hiring manager interview (45 min)</p></li><li><p>Take-home assignment</p></li><li><p>Technical interview (75 min)</p></li><li><p>Technical execution and leadership/collaboration interview (60 min)</p></li></ol><p>We’ll keep you informed through every step. To get started, complete this application, including a cover letter and answers to the questions on the next page. We read every single application, and your cover letter and responses help put your experience into context. </p><p></p><p><strong>Kit is an equal opportunity employer</strong></p><p>We value diversity in all of its forms. Research tells us that applicants who are female or non-binary, as well as applicants who are people of color, are less likely to apply for roles they do not feel 100% qualified for. If you think you meet more than 50% of our requirements but fewer than 100% of them, please apply. </p><p>We’re imperfect communicators, so think of our job postings as the starting point for discussion rather than proof that you shouldn’t apply.</p><p>Kit does not discriminate on the basis of race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, sexual orientation, gender identity or any other reason prohibited by law in provision of employment opportunities and benefits.</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "first engineer"
+        ],
+        "weak": [
+          "react",
+          "full-stack",
+          "platform",
+          "automation",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: first engineer",
+        "senior-titled",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 4,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Docker",
+      "title": "Senior Principal Forward Deployed Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 15:00:44 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7371/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States </p> <h2><strong>About Docker</strong></h2><p>Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era. <a href=\"https://www.docker.com/resources/containers-are-the-new-supply-chain-attack-vector-on-demand-webinar/?at_exp=DO112.B0\">Docker Hardened Images</a> form the foundation agentic code is built on, local and cloud <a href=\"https://www.docker.com/products/docker-sandboxes/?at_exp=DO112.B0\">Docker Sandboxes</a> isolate where agents run, and <a href=\"https://www.docker.com/products/ai-governance/?at_exp=DO112.B0\">Docker AI Governance</a> sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control. </p><p>_______________________________________________________________________</p><p></p><h2><strong>About the Role</strong></h2><p>Docker Forward Deployed Engineers (FDE) embed directly with our most strategic customers to solve important, complex technical problems and turn ambitious ideas into production outcomes. FDEs take on the most challenging technical problems using existing Docker products and patterns when possible, and work across customer, Docker Product and Engineering teams to realize new approaches when required.</p><p></p><p>The Sr. Principal FDE is a rare, deeply specialized role at the frontier of the practice, whose expertise shapes Docker's long-term direction. You are accountable for outcomes that are strategic, cross-functional, and often company-defining: the customer relationships, technical patterns, and product capabilities that determine how the world's largest organizations adopt agentic AI on Docker. You work as a trusted advisor and partner to executive leadership, both at Docker and at our most strategic customers, and you are recognized internally and externally as a leader in the field.</p><p></p><p>You take on the most consequential customer challenges, often with no established playbook, and own the technical journey from discovery and architecture through production rollout. More importantly, you turn what you learn into an advantage: reference architectures, engagement standards, product direction, and the next generation of FDE leaders. You work with broad latitude and the work you do shapes Docker products and services.</p><p>_______________________________________________________________________</p><p></p><h2><strong>Responsibilities</strong></h2><h3><strong>Lead Docker's Most Strategic Customer Engagements</strong></h3><ul><li><p>Serve as the technical lead on Docker's most strategic and highest-stakes customer engagements, from first prototype through stable production rollout, often across multiple customers and workstreams at once. Use existing Docker products and patterns when possible; invent, prototype and validate new approaches when necessary.</p></li><li><p>Deliver working technical artifacts that set the bar for the practice: custom MCP servers with tightly integrated Docker Sandbox environments for coding agents and containerized agents; Docker Compose definitions for multi-agent harnesses and model-backed applications; Hardened Image standardization and migration at enterprise scale; and new tools that unblock customer progress.</p></li><li><p>Integrate Docker's AI platform with the customer's existing stack, including identity providers (OIDC/SAML/SSO), secrets management, private and air-gapped registries, Kubernetes, CI/CD pipelines, and observability tooling.</p></li><li><p>Own technical delivery on your engagements and set the delivery standard for others: scope the work, sequence it, make trade-offs between speed and quality, remove blockers early, and contribute directly to code whenever progress depends on it.</p></li><li><p>Act as a trusted technical advisor to customer CTOs, CISOs, and senior engineering leaders, aligning them on architecture, risk, and adoption strategy.</p></li></ul><h3><strong>Make AI Adoption Safe and Governable</strong></h3><ul><li><p>Translate customer security, compliance, and platform requirements into concrete plans and see them through from ideation to production.</p></li><li><p>Define the reference frameworks and controls that let customers adopt agentic AI to solve their unique business problems without compromising security, compliance, data sovereignty, or end-user experience.</p></li><li><p>Set the standard for when AI-generated outputs and agent actions require scrutiny, validation, or human override, building rigor and accountability into how customers and Docker approach agentic workloads.</p></li><li><p>Partner with customer security and platform leadership to get agentic workloads through architecture review, threat modeling, and change control.</p></li><li><p>Establish quality and performance standards with customers, and work with Docker Product and Engineering to resolve issues that fall outside established thresholds.</p></li></ul><h3><strong>Partner with Solutions Architecture and the Field</strong></h3><ul><li><p>Work with Solutions Architects to enable off-the-shelf solutions when possible, and provide technical leadership when a bespoke solution is necessary.</p></li><li><p>Turn implementation learnings into reference architectures, SOW templates, and success patterns, so that FDE innovations become standard features and repeatable implementation patterns across the field.</p></li><li><p>Support the field with technical depth during proofs of concept, escalations, and expansion conversations, and help shape strategic account plans when a working build is the fastest path to adoption.</p></li></ul><h3><strong>Shape Product Direction with Product and Engineering</strong></h3><ul><li><p>Work as part of Docker Engineering to fold FDE innovations, learnings, and design patterns into existing and new products and services.</p></li><li><p>Be the voice of the customer at the executive level. Deliver data-driven, actionable evidence on what works, what does not, what customers are asking for, and what blocks their adoption, and use it to influence roadmap priorities and Docker's investment decisions.</p></li><li><p>Advise Docker leadership on market direction, competitive dynamics, and where agentic AI adoption is heading, based on what you see in the field.</p></li></ul><h3><strong>Shape the Practice</strong></h3><ul><li><p>Define the FDE engagement model, delivery standards, and quality bar, and codify them so engagements are consistent across customers, regions, and delivery partners.</p></li><li><p>Develop Principal and Senior FDEs into the next generation of FDE leaders, and shape hiring bar, leveling, and onboarding for the practice.</p></li><li><p>Act as the senior-most technical escalation point for the hardest customer problems. Treat every incident as an opportunity to improve Docker products and services.</p></li><li><p>Establish frameworks and approaches that other teams adopt, and build organizational capability to take on new and evolving challenges.</p></li><li><p>Operate at the frontier of the agentic AI stack: LLMs, APIs, MCP, coding agents, model and harness evaluation, performance and quality thresholds, and deployment patterns. Shape how Docker, and where relevant the broader industry, understands and responds to AI-driven shifts.</p></li><li><p>Represent Docker externally as a recognized expert, through customer executive forums, conferences, open source, and published work.</p></li><li><p>Participate in the team's paid on-call rotation</p></li></ul><p>_______________________________________________________________________</p><p></p><h2><strong>Qualifications</strong></h2><h3><strong>Required</strong></h3><ul><li><p>12+ years of software engineering experience, including 6+ years in a customer-facing technical role such as Forward Deployed Engineer, Solutions Engineer, Professional Services Engineer, or Software Engineer with consulting or technical founder experience.</p></li><li><p>A track record of strategic technical leadership across multiple engagements, teams, and domains, including setting delivery standards, defining repeatable patterns that others adopt, and influencing product direction and company investment through field evidence.</p></li><li><p>Recognized as a leading practitioner in forward deployed engineering, developer platforms, or enterprise AI adoption, internally and, where relevant, externally.</p></li><li><p>Expert production coding skills in Go, Python, or TypeScript, with a track record of shipping and operating software that other people depend on and of leading technical design reviews.</p></li><li><p>Deep, hands-on Docker expertise: Dockerfiles and multi-stage builds, Docker Compose, image and registry operations, container networking and storage, and container security.</p></li><li><p>Hands-on experience building with LLMs and agents in production, including tool use and function calling, the Model Context Protocol (MCP server and client implementation), prompt and context engineering, and evaluation of agent behavior, plus a current, informed view of how AI is reshaping software development.</p></li><li><p>Deep knowledge of software supply chain security: SBOMs, image signing and attestation, vulnerability management, minimal and hardened base images, and secure CI/CD.</p></li><li><p>Experience designing and integrating with enterprise systems at scale: identity providers (Okta, Entra ID, LDAP/Active Directory), federated identity protocols (OIDC, SAML), secrets managers, Kubernetes, and at least one major cloud platform (AWS, Azure, GCP).</p></li><li><p>Proven ability to scope and deliver company-defining work in highly ambiguous, fast-moving environments, with sound judgment on trade-offs, risk, and the limits of AI-generated output.</p></li><li><p>Credibility with executives: communicates with precision in senior forums, aligns stakeholders on high-stakes topics, and leads through influence rather than authority, with a low-ego, collaborative approach.</p></li><li><p>Proven record of developing leaders, not only contributors: engineers you mentored have gone on to lead teams or practices of their own.</p></li><li><p>High agency and comfort operating with the highest degree of autonomy in a distributed, remote-first company.</p></li><li><p>Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience.</p></li><li><p>Travel to customer sites to build in person with customer teams, estimated at up to 50%.</p></li></ul><h3><strong>Bonus Qualifications</strong></h3><ul><li><p>Experience with Docker Hardened Images, Docker Scout, MCP Gateway, MCP Toolkit, Docker Sandboxes, or Docker Model Runner.</p></li><li><p>Experience deploying and operating coding agents (Claude Code, Codex, Gemini CLI, Cursor, or similar) in team or enterprise settings.</p></li><li><p>Experience with air-gapped, regulated, or compliance-driven environments in financial services, healthcare, government, or similar sectors.</p></li><li><p>Contributions to open source projects in the container, Kubernetes, or MCP ecosystems.</p></li><li><p>Experience founding or scaling a Forward Deployed Engineering or Professional Services practice.</p></li><li><p>External visibility in the field: conference talks, published writing, or standards and community leadership.</p></li></ul><p></p><p><strong>Visa sponsorship:</strong> Docker considers visa sponsorship on a case-by-case basis based on business needs.</p><p>_______________________________________________________________________</p><div>&nbsp;</div><h2><strong>Compensation &amp; Equity</strong></h2><p>All full-time roles include equity. Final compensation is determined on factors including but not limited to experience, skills, qualifications, and location.</p><div>&nbsp;</div><p><strong>United States:</strong> $219K – $352K base</p><p>______________________________________________________________________</p><p></p><h2><strong>Posting Information</strong></h2><ul><li><p><strong>Open vacancy: </strong>This posting is for an existing open role.</p></li><li><p><strong>AI in hiring: </strong>Docker may use AI-assisted tools during our recruiting process.</p></li><li><p><strong>Interview recordings: </strong>Candidates will be invited to opt in to interview recordings to support interviewer calibration and consistent evaluations. Recordings are optional and require explicit consent.</p></li></ul><p>______________________________________________________________________</p><p></p><h2><strong>Perks &amp; Benefits</strong></h2><ul><li><p><strong>Remote-first by design</strong> – Work from your home, with offices in Seattle and Paris for connection and collaboration.</p></li><li><p><strong>Flexibility that fits your life</strong> – We trust you to manage your schedule while delivering great work.</p></li><li><p><strong>Time to recharge</strong> – Generous PTO, designated quarterly Whaleness Days, and a designated end-of-year Whaleness break.</p></li><li><p><strong>Home office support</strong> – Set up your workspace for comfort and success.</p></li><li><p><strong>Technology stipend</strong> – Equivalent to <strong>US$100 net per month</strong> to help support your work.</p></li><li><p><strong>Learning &amp; development</strong> – Annual stipend for conferences, courses, certifications, and continued learning.</p></li><li><p><strong>Parental leave</strong> – 16 weeks of paid parental leave after six months of employment.</p></li><li><p><strong>Equity for all full-time employees</strong> – Share in Docker's long-term success as we continue to grow.</p></li><li><p><strong>Comprehensive benefits</strong> – Medical, retirement, and paid holidays vary by country.</p></li><li><p><strong>Docker swag</strong> – Because representing the whale never gets old.</p></li></ul><p></p><p><em>Docker is proud to be an equal opportunity employer. We are committed to building a team that reflects a broad range of backgrounds, experiences, and perspectives. We believe diverse teams build better products, make better decisions, and better serve our global community.</em></p><p></p><p>#LI-REMOTE</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript",
+          "docker",
+          "kubernetes",
+          "sandbox",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "platform",
+          "pipeline",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, docker, kubernetes, sandbox",
+        "story fit: CodeSM/Yuvro/Storix (sandbox)",
+        "Principal-level title",
+        "12+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract",
+      "grade": "F",
+      "score": -7,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "COGNNA",
+      "title": "Senior Full-Stack Engineer - 3-Months Contract",
+      "url": "https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract?utm_source=api",
+      "posted": "2027-01-01T11:18:22.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "ci/cd",
+          "full-stack",
+          "full stack",
+          "backend",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: postgresql",
+        "senior-titled",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    }
+  ]
+}

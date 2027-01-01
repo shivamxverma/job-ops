@@ -1,7 +1,7 @@
 {
   "pulled": "2027-01-01",
-  "scanned": 349,
-  "survived": 180,
+  "scanned": 697,
+  "survived": 359,
   "hits": [
     {
       "id": "wwr:https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -124,6 +124,280 @@
         "stack: node.js, postgresql, redis, docker",
         "senior-titled",
         "5+ years stated",
+        "location not stated (ask before investing)",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "C",
+      "score": 49,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Bounteous",
+      "title": "Lead Forward Deployed Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 10:20:08 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7333/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Frisco, TX </p> <div><span>Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building.</span></div><div> <p>The&nbsp;Lead&nbsp;Forward&nbsp;Deployed&nbsp;Engineer&nbsp;(FDE)&nbsp;is&nbsp;the&nbsp;senior&nbsp;technical&nbsp;anchor&nbsp;for&nbsp;Bounteous&nbsp;client&nbsp;engagements&nbsp;built&nbsp;on&nbsp;Claude.&nbsp;You&nbsp;embed&nbsp;with&nbsp;client&nbsp;teams,&nbsp;find&nbsp;the&nbsp;workflows&nbsp;where&nbsp;agents&nbsp;change&nbsp;business&nbsp;outcomes,&nbsp;and&nbsp;ship&nbsp;governed,&nbsp;production-grade&nbsp;agentic&nbsp;systems&nbsp;on&nbsp;Anthropic's&nbsp;stack.&nbsp;The&nbsp;role&nbsp;combines&nbsp;hands-on&nbsp;engineering,&nbsp;solution&nbsp;architecture,&nbsp;and&nbsp;client&nbsp;leadership.&nbsp;You&nbsp;are&nbsp;the&nbsp;person&nbsp;a&nbsp;client's&nbsp;engineering&nbsp;leadership&nbsp;calls&nbsp;when&nbsp;an&nbsp;agent&nbsp;has&nbsp;to&nbsp;work&nbsp;in&nbsp;production,&nbsp;not&nbsp;just&nbsp;in&nbsp;a&nbsp;demo.</p> <p>You&nbsp;will&nbsp;lead&nbsp;integrated&nbsp;squads&nbsp;using&nbsp;Bounteous&nbsp;Arc,&nbsp;our&nbsp;framework&nbsp;for&nbsp;running&nbsp;a&nbsp;hardened,&nbsp;repeatable,&nbsp;governable&nbsp;agentic&nbsp;development&nbsp;lifecycle&nbsp;with&nbsp;Claude&nbsp;Code.&nbsp;You&nbsp;will&nbsp;also&nbsp;turn&nbsp;what&nbsp;you&nbsp;learn&nbsp;in&nbsp;the&nbsp;field&nbsp;into&nbsp;reusable&nbsp;patterns&nbsp;for&nbsp;every&nbsp;engagement&nbsp;that&nbsp;follows.</p> <p>&nbsp;</p> <p>Key&nbsp;Responsibilities</p> <p>&nbsp;</p> <p>Technical&nbsp;Leadership&nbsp;&amp;&nbsp;Architecture</p> <ul> <li>Own&nbsp;the&nbsp;end-to-end&nbsp;technical&nbsp;design&nbsp;of&nbsp;agentic&nbsp;solutions&nbsp;on&nbsp;Claude,&nbsp;from&nbsp;discovery&nbsp;and&nbsp;workflow&nbsp;mapping&nbsp;through&nbsp;production&nbsp;rollout&nbsp;and&nbsp;continuous&nbsp;improvement.</li> <li>Match&nbsp;autonomy&nbsp;to&nbsp;the&nbsp;use&nbsp;case&nbsp;using&nbsp;Anthropic's&nbsp;agent&nbsp;design&nbsp;patterns:&nbsp;start&nbsp;with&nbsp;the&nbsp;simplest&nbsp;composable&nbsp;workflow&nbsp;(prompt&nbsp;chaining,&nbsp;routing,&nbsp;parallelization)&nbsp;and&nbsp;move&nbsp;to&nbsp;orchestrator-subagent&nbsp;or&nbsp;evaluator-optimizer&nbsp;designs&nbsp;only&nbsp;when&nbsp;the&nbsp;task&nbsp;requires&nbsp;it.</li> <li>Select&nbsp;the&nbsp;right&nbsp;runtime&nbsp;for&nbsp;each&nbsp;workload:&nbsp;the&nbsp;Claude&nbsp;Agent&nbsp;SDK&nbsp;for&nbsp;agents&nbsp;embedded&nbsp;in&nbsp;client&nbsp;applications,&nbsp;Claude&nbsp;Managed&nbsp;Agents&nbsp;for&nbsp;long-running&nbsp;hosted&nbsp;agents,&nbsp;and&nbsp;Claude&nbsp;Code&nbsp;for&nbsp;engineering&nbsp;workflows,&nbsp;deployed&nbsp;through&nbsp;the&nbsp;Claude&nbsp;Platform,&nbsp;Claude&nbsp;Platform&nbsp;on&nbsp;AWS,&nbsp;or&nbsp;Amazon&nbsp;Bedrock&nbsp;based&nbsp;on&nbsp;client&nbsp;cloud&nbsp;and&nbsp;compliance&nbsp;needs.</li> <li>Design&nbsp;the&nbsp;tool&nbsp;and&nbsp;context&nbsp;layer:&nbsp;build&nbsp;and&nbsp;govern&nbsp;MCP&nbsp;servers&nbsp;that&nbsp;connect&nbsp;Claude&nbsp;to&nbsp;enterprise&nbsp;systems&nbsp;and&nbsp;data,&nbsp;package&nbsp;domain&nbsp;expertise&nbsp;as&nbsp;Agent&nbsp;Skills,&nbsp;and&nbsp;apply&nbsp;context&nbsp;engineering&nbsp;(progressive&nbsp;disclosure,&nbsp;compaction,&nbsp;memory,&nbsp;subagent&nbsp;context&nbsp;isolation)&nbsp;so&nbsp;agents&nbsp;stay&nbsp;accurate&nbsp;across&nbsp;long,&nbsp;multi-step&nbsp;tasks.</li> <li>Lead&nbsp;model&nbsp;strategy&nbsp;across&nbsp;the&nbsp;Claude&nbsp;family,&nbsp;matching&nbsp;Opus,&nbsp;Sonnet,&nbsp;and&nbsp;Haiku&nbsp;to&nbsp;task&nbsp;complexity,&nbsp;latency,&nbsp;and&nbsp;volume,&nbsp;and&nbsp;using&nbsp;prompt&nbsp;caching,&nbsp;batch&nbsp;processing,&nbsp;and&nbsp;extended&nbsp;thinking&nbsp;and&nbsp;effort&nbsp;controls&nbsp;to&nbsp;keep&nbsp;cost&nbsp;predictable.</li> <li>Define&nbsp;human-in-the-loop&nbsp;checkpoints,&nbsp;permission&nbsp;scopes,&nbsp;and&nbsp;approval&nbsp;gates&nbsp;matched&nbsp;to&nbsp;each&nbsp;workflow's&nbsp;risk&nbsp;profile.</li> </ul> <p>&nbsp;</p> <p>Delivery&nbsp;&amp;&nbsp;Engineering&nbsp;Excellence</p> <ul> <li>Lead&nbsp;and&nbsp;mentor&nbsp;engineers&nbsp;across&nbsp;geographies,&nbsp;including&nbsp;Context&nbsp;Engineers,&nbsp;Evaluation&nbsp;Engineers,&nbsp;and&nbsp;Orchestration&nbsp;Architects,&nbsp;through&nbsp;an&nbsp;AI&nbsp;development&nbsp;lifecycle.</li> <li>Build&nbsp;with&nbsp;Claude&nbsp;Code&nbsp;as&nbsp;the&nbsp;primary&nbsp;engineering&nbsp;environment,&nbsp;using&nbsp;subagents,&nbsp;hooks,&nbsp;plugins,&nbsp;project&nbsp;memory&nbsp;conventions,&nbsp;and&nbsp;headless&nbsp;runs&nbsp;in&nbsp;CI&nbsp;to&nbsp;deliver&nbsp;consistently&nbsp;at&nbsp;speed.</li> <li>Make&nbsp;evaluation&nbsp;the&nbsp;backbone&nbsp;of&nbsp;delivery:&nbsp;define&nbsp;success&nbsp;criteria&nbsp;before&nbsp;building,&nbsp;create&nbsp;eval&nbsp;suites&nbsp;from&nbsp;real&nbsp;client&nbsp;tasks&nbsp;(code-graded,&nbsp;model-graded,&nbsp;and&nbsp;human&nbsp;review),&nbsp;and&nbsp;gate&nbsp;every&nbsp;release&nbsp;on&nbsp;them.</li> <li>Instrument&nbsp;observability&nbsp;and&nbsp;cost&nbsp;controls&nbsp;from&nbsp;day&nbsp;one,&nbsp;with&nbsp;tracing&nbsp;of&nbsp;agent&nbsp;sessions,&nbsp;tool&nbsp;calls,&nbsp;and&nbsp;token&nbsp;spend&nbsp;per&nbsp;workflow.</li> <li>Ship&nbsp;production&nbsp;artifacts&nbsp;(MCP&nbsp;servers,&nbsp;Agent&nbsp;Skills,&nbsp;subagents,&nbsp;plugins)&nbsp;and&nbsp;harden&nbsp;the&nbsp;best&nbsp;of&nbsp;them&nbsp;into&nbsp;reusable&nbsp;assets&nbsp;across&nbsp;engagements.</li> </ul> <p>&nbsp;</p> <p>Client&nbsp;&amp;&nbsp;Stakeholder&nbsp;Engagement</p> <ul> <li>Embed&nbsp;with&nbsp;client&nbsp;engineering,&nbsp;platform,&nbsp;and&nbsp;business&nbsp;teams&nbsp;as&nbsp;their&nbsp;primary&nbsp;technical&nbsp;point&nbsp;of&nbsp;contact,&nbsp;including&nbsp;on-site&nbsp;when&nbsp;the&nbsp;work&nbsp;calls&nbsp;for&nbsp;it.</li> <li>Run&nbsp;discovery&nbsp;to&nbsp;identify&nbsp;where&nbsp;agents&nbsp;create&nbsp;measurable&nbsp;value,&nbsp;and&nbsp;translate&nbsp;findings&nbsp;into&nbsp;a&nbsp;phased,&nbsp;fundable&nbsp;roadmap.</li> <li>Partner&nbsp;with&nbsp;client&nbsp;risk,&nbsp;security,&nbsp;and&nbsp;governance&nbsp;stakeholders&nbsp;on&nbsp;data&nbsp;handling,&nbsp;MCP&nbsp;server&nbsp;approval,&nbsp;audit&nbsp;logging,&nbsp;and&nbsp;enterprise&nbsp;admin&nbsp;controls.</li> <li>Work&nbsp;alongside&nbsp;Anthropic's&nbsp;account&nbsp;and&nbsp;Applied&nbsp;AI&nbsp;teams&nbsp;on&nbsp;joint&nbsp;engagements,&nbsp;representing&nbsp;Bounteous&nbsp;as&nbsp;a&nbsp;trusted&nbsp;delivery&nbsp;partner.</li> <li>Drive&nbsp;lasting&nbsp;adoption&nbsp;by&nbsp;helping&nbsp;client&nbsp;teams&nbsp;roll&nbsp;out&nbsp;Claude&nbsp;Enterprise,&nbsp;Claude&nbsp;Cowork,&nbsp;and&nbsp;Claude&nbsp;Code&nbsp;with&nbsp;organization-managed&nbsp;skills&nbsp;and&nbsp;plugins,&nbsp;so&nbsp;value&nbsp;persists&nbsp;after&nbsp;the&nbsp;engagement&nbsp;ends.</li> </ul> <p>&nbsp;</p> <p>Required&nbsp;Skills&nbsp;&amp;&nbsp;Experience</p> <ul> <li>8+&nbsp;years&nbsp;in&nbsp;software&nbsp;engineering&nbsp;and&nbsp;solution&nbsp;architecture,&nbsp;with&nbsp;significant&nbsp;client-facing&nbsp;or&nbsp;forward-deployed&nbsp;delivery.</li> <li>A&nbsp;track&nbsp;record&nbsp;of&nbsp;shipping&nbsp;LLM-based&nbsp;agents&nbsp;to&nbsp;production&nbsp;(not&nbsp;only&nbsp;prototypes),&nbsp;ideally&nbsp;on&nbsp;Claude.</li> <li>Hands-on&nbsp;depth&nbsp;with&nbsp;the&nbsp;Claude&nbsp;API&nbsp;(tool&nbsp;use,&nbsp;structured&nbsp;outputs,&nbsp;prompt&nbsp;caching,&nbsp;streaming),&nbsp;the&nbsp;Claude&nbsp;Agent&nbsp;SDK,&nbsp;and&nbsp;MCP&nbsp;server&nbsp;development.</li> <li>Daily&nbsp;fluency&nbsp;with&nbsp;Claude&nbsp;Code&nbsp;and&nbsp;agentic&nbsp;coding&nbsp;practices.</li> <li>Strong&nbsp;prompt&nbsp;and&nbsp;context&nbsp;engineering:&nbsp;system&nbsp;prompts,&nbsp;tool&nbsp;descriptions,&nbsp;and&nbsp;skills&nbsp;that&nbsp;hold&nbsp;up&nbsp;against&nbsp;messy&nbsp;enterprise&nbsp;data.</li> <li>Experience&nbsp;designing&nbsp;evaluation&nbsp;frameworks&nbsp;and&nbsp;using&nbsp;them&nbsp;to&nbsp;drive&nbsp;engineering&nbsp;decisions.</li> <li>Proficiency&nbsp;in&nbsp;Python&nbsp;and&nbsp;TypeScript,&nbsp;modern&nbsp;backend&nbsp;architecture,&nbsp;and&nbsp;cloud&nbsp;deployment&nbsp;(AWS&nbsp;preferred).</li> <li>Enterprise&nbsp;data&nbsp;integration&nbsp;experience,&nbsp;including&nbsp;when&nbsp;to&nbsp;use&nbsp;retrieval-augmented&nbsp;generation&nbsp;versus&nbsp;agentic&nbsp;search&nbsp;over&nbsp;live&nbsp;systems.</li> <li>A&nbsp;strong&nbsp;grasp&nbsp;of&nbsp;agent&nbsp;governance,&nbsp;security,&nbsp;observability,&nbsp;and&nbsp;risk&nbsp;controls.</li> <li>Experience&nbsp;leading&nbsp;teams&nbsp;in&nbsp;complex,&nbsp;regulated&nbsp;enterprise&nbsp;environments.</li> </ul> <p>&nbsp;</p> <p>Preferred&nbsp;Qualifications</p> <ul> <li>Anthropic&nbsp;certification,&nbsp;such&nbsp;as&nbsp;Claude&nbsp;Certified&nbsp;Architect&nbsp;(Foundations&nbsp;or&nbsp;Professional).</li> <li>Prior&nbsp;experience&nbsp;in&nbsp;BFSI&nbsp;or&nbsp;other&nbsp;regulated&nbsp;industries.</li> <li>Production&nbsp;experience&nbsp;with&nbsp;Claude&nbsp;Managed&nbsp;Agents&nbsp;or&nbsp;multiagent&nbsp;orchestration.</li> <li>Claude&nbsp;deployments&nbsp;on&nbsp;AWS,&nbsp;including&nbsp;IAM,&nbsp;network&nbsp;isolation,&nbsp;and&nbsp;data&nbsp;residency&nbsp;requirements.</li> <li>Experience&nbsp;rolling&nbsp;out&nbsp;Claude&nbsp;Enterprise&nbsp;or&nbsp;Claude&nbsp;Cowork&nbsp;with&nbsp;admin-managed&nbsp;skills&nbsp;and&nbsp;plugins.</li> <li>Experience&nbsp;in&nbsp;global,&nbsp;distributed&nbsp;delivery&nbsp;models.</li> <li>Contributions&nbsp;to&nbsp;the&nbsp;MCP&nbsp;or&nbsp;Agent&nbsp;Skills&nbsp;ecosystems,&nbsp;or&nbsp;other&nbsp;open-source&nbsp;work.</li> </ul> <p>&nbsp;</p> <p>What&nbsp;Success&nbsp;Looks&nbsp;Like</p> <ul> <li>Client&nbsp;agents&nbsp;run&nbsp;in&nbsp;production,&nbsp;governed&nbsp;and&nbsp;measured&nbsp;by&nbsp;business&nbsp;outcomes&nbsp;rather&nbsp;than&nbsp;demo&nbsp;quality.</li> <li>Every&nbsp;engagement&nbsp;leaves&nbsp;behind&nbsp;MCP&nbsp;servers,&nbsp;skills,&nbsp;and&nbsp;eval&nbsp;suites&nbsp;that&nbsp;make&nbsp;the&nbsp;next&nbsp;one&nbsp;faster.</li> <li>Clients&nbsp;see&nbsp;Bounteous&nbsp;as&nbsp;the&nbsp;Claude&nbsp;partner&nbsp;they&nbsp;call&nbsp;for&nbsp;their&nbsp;hardest&nbsp;problems,&nbsp;not&nbsp;just&nbsp;a&nbsp;delivery&nbsp;vendor.</li> <li>Cost,&nbsp;latency,&nbsp;and&nbsp;risk&nbsp;are&nbsp;predictable,&nbsp;tracked,&nbsp;and&nbsp;reported.</li> </ul> <p>&nbsp;</p> <p>Why&nbsp;This&nbsp;Role&nbsp;at&nbsp;Bounteous</p> <ul> <li>Lead&nbsp;strategic&nbsp;Claude&nbsp;engagements&nbsp;as&nbsp;part&nbsp;of&nbsp;Bounteous's&nbsp;Anthropic&nbsp;Preferred&nbsp;partnership.</li> <li>Shape&nbsp;how&nbsp;Bounteous&nbsp;delivers&nbsp;agentic&nbsp;systems&nbsp;at&nbsp;scale&nbsp;across&nbsp;clients&nbsp;and&nbsp;industries.</li> <li>Balance&nbsp;hands-on&nbsp;engineering&nbsp;with&nbsp;architectural&nbsp;and&nbsp;leadership&nbsp;impact.</li> <li>Work&nbsp;in&nbsp;a&nbsp;culture&nbsp;that&nbsp;values&nbsp;clarity,&nbsp;pragmatism,&nbsp;and&nbsp;real-world&nbsp;outcomes&nbsp;over&nbsp;hype.</li> </ul> </div><h4>Information Security Responsibilities</h4><ul><li>Promote and enforce awareness of key information security practices, including acceptable use of information assets, malware protection, and password security protocols</li> <li>Identify, assess, and report security risks, focusing on how these risks impact the confidentiality, integrity, and availability of information assets</li> <li>Understand and evaluate how data is stored, processed, or transmitted, ensuring compliance with data privacy and protection standards (GDPR, CCPA, etc.)</li> <li>Ensure data protection measures are integrated throughout the information lifecycle to safeguard sensitive information</li></ul><div>We invite you to stay connected with us by subscribing to our monthly job openings alert <a href=\"https://www.bounteous.com/careers/#contact-us-footer\">here</a>.</div> <div>&nbsp;</div> <div>Bounteous is proud to be an equal opportunity employer. Bounteous does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, physical or mental disability, national origin, veteran status, or any other status protected under federal, state, or local law.&nbsp;Bounteous is willing to sponsor eligible candidates for employment visas.&nbsp;</div> <div>&nbsp;</div> <div><strong>#BI-Remote</strong></div> <div><strong>#LI-Remote</strong></div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "full-stack",
+          "backend",
+          "platform",
+          "agentic",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 19,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Sezzle",
+      "title": "Senior Database Reliability Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 06:02:48 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6823/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Brazil, Remote </p> <p><strong>The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp;</strong></p> <p><strong>About Sezzle:</strong></p> <p>With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping!</p> <p><strong>About the Role:&nbsp;</strong></p> <p>We are seeking a technically strong, hands-on <strong>Senior Database Reliability Engineer</strong> to help <strong>design, build, and scale the database platform used across Sezzle’s applications</strong>.</p> <p>This is <strong>not a traditional DBA role</strong>. This role is for an engineer who can combine deep database knowledge with software engineering, infrastructure engineering, and platform thinking. You will help build the <strong>systems, libraries, automation, standards, and guardrails</strong> that make database usage across Sezzle reliable, secure, scalable, and easy for developers to adopt correctly.</p> <p>As a Senior Database Reliability Engineer, you will be responsible for improving how Sezzle applications <strong>connect to, migrate, operate, observe, and scale</strong> their databases. You will work across application teams, infrastructure, security, and engineering leadership to define patterns that improve database reliability by design — not just by operational response.</p> <p>You should be comfortable owning problems end-to-end: understanding application behavior, reading code, reviewing database access patterns, building shared tooling, improving connection management, designing migration safety checks, analyzing production performance, and helping developers use databases in safer and more scalable ways.</p> <p>You should consider yourself a DOer to be a good fit for this role. We are looking for someone who can <strong>ship production-quality engineering work</strong>, not just advise from the sidelines. With AI tooling and automation, you should be a force multiplier for database reliability, developer productivity, and operational excellence across Sezzle.</p> <p><strong>Compensation</strong>:</p> <p>For this senior development role, with 6+ years of experience, the compensation range is&nbsp;<strong>&nbsp;$5,000 - $9,500 USD&nbsp;</strong>per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience.</p> <p><strong>What You'll Do:</strong></p> <ul> <li><strong>Design, build, and maintain shared database platform components</strong> used by Sezzle applications, such as database connection packages, database client libraries, migration tooling, safety checks, query standards, and developer-facing abstractions.</li> <li>Establish reliable, scalable patterns for how Sezzle services connect to and interact with relational databases across production, staging, and development environments.</li> <li>Partner with backend engineering teams to improve database usage in application code, including connection lifecycle, transaction handling, retries, timeouts, pooling, query patterns, and migration workflows.</li> <li>Build <strong>automation and internal tooling</strong> that makes database operations safer, more repeatable, and less dependent on manual intervention.</li> <li>Define and enforce engineering standards for database access, schema design, migrations, indexing, query performance, connection management, and operational readiness.</li> <li>Architect and improve database infrastructure across AWS RDS/Aurora MySQL, PostgreSQL, RDS Proxy, read replicas, backups, failover, parameter groups, monitoring, and capacity planning.</li> <li>Lead <strong>database reliability initiatives</strong> that reduce operational risk, improve performance, and help Sezzle scale safely.</li> <li>Review application designs and database changes early in the development lifecycle to ensure reliability, scalability, maintainability, and security are built in from the start.</li> <li>Build <strong>guardrails for database migrations</strong>, including automated checks, rollback expectations, schema review workflows, migration observability, and production safety controls.</li> <li>Improve <strong>developer self-service</strong> for database provisioning, access, schema management, local development, testing, and observability.</li> <li>Investigate production database issues by combining application telemetry, database metrics, logs, query plans, traces, and cloud infrastructure data.</li> <li>Identify and fix <strong>systemic database problems</strong>, not just symptoms — including bad access patterns, unsafe migrations, inefficient queries, connection storms, lock contention, replication lag, and capacity bottlenecks.</li> <li>Create and maintain high-signal dashboards, alerts, SLOs, SLIs, runbooks, and operational readiness checks for database-backed services.</li> <li>Drive improvements in database backup validation, restore testing, disaster recovery, failover readiness, and business continuity.</li> <li>Work with security and compliance teams to improve database access controls, auditability, encryption, secrets management, least privilege, and PCI/SOC 2 aligned controls.</li> <li>Mentor engineers on database design, query performance, safe migrations, operational readiness, and production debugging.</li> <li>Use automation and AI tooling where appropriate to improve migration review, query analysis, incident investigation, documentation, and developer productivity.</li> </ul> <p><strong>What We look for:</strong>&nbsp;</p> <ul> <li><strong>6+ years</strong> of professional software engineering, infrastructure engineering, database engineering, SRE, or platform engineering experience.</li> <li>Strong software engineering ability in at least one production programming language such as <strong>Go, Python, or TypeScript</strong>.</li> <li>Proven ability to build <strong>production-quality internal tools, libraries, frameworks, services, or platform components</strong> used by other engineers.</li> <li>Deep hands-on experience with relational databases, especially MySQL and/or PostgreSQL, in high-availability production environments.</li> <li>Strong understanding of how <strong>application code interacts with databases</strong>, including connection pooling, transactions, isolation levels, retries, timeouts, deadlocks, locking, migrations, and query execution.</li> <li>Experience designing or improving <strong>shared database access patterns, internal database packages, ORM wrappers, migration frameworks, or developer-facing database tooling</strong>.</li> <li>Hands-on experience with AWS RDS/Aurora, including provisioning, upgrades, replicas, backups, failover, monitoring, parameter tuning, and production troubleshooting.</li> <li>Experience with database connection management technologies such as RDS Proxy, PgBouncer, ProxySQL, or application-level pooling.</li> <li>Strong ability to analyze database performance using query plans, indexes, slow query logs, wait events, locks, metrics, and application traces.</li> <li>Experience designing safe database migration processes for production systems.</li> <li>Strong understanding of observability for database-backed applications, including metrics, logs, traces, SLOs, alerting, and incident response.</li> <li>Experience with infrastructure-as-code and CI/CD systems such as Terraform, GitLab CI/CD, Kubernetes, Helm, or similar tooling.</li> <li>Ability to influence engineering teams through clear design reviews, documentation, technical standards, and practical implementation.</li> <li>Ability to operate independently, identify high-impact problems, propose pragmatic solutions, and drive them to completion.</li> <li>Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.</li> <li>Bachelor’s degree in Computer Science.</li> </ul> <p><strong>Preferred Knowledge and Skills:</strong></p> <ul> <li>Experience building <strong>platform capabilities for a microservices environment</strong>.</li> <li>Experience with Golang application development and database access patterns.</li> <li>Experience creating <strong>database libraries, SDKs, service templates, migration frameworks, or paved-road developer tooling</strong>.</li> <li>Experience improving database reliability across many services or teams, not just one application.</li> <li>Experience with fintech, payments, banking, e-commerce, or other high-volume transactional systems.</li> <li>Experience with compliance-sensitive environments such as PCI DSS, SOC 2, or SOX.</li> <li>Experience with database access governance, audit logging, secrets management, encryption, IAM authentication, and least-privilege access models.</li> <li>Experience with large-scale operational automation for provisioning, patching, failover testing, backup validation, access management, or schema review.</li> <li>Experience with distributed systems patterns such as transactional outbox, event-driven architecture, idempotency, queues, eventual consistency, and data consistency tradeoffs.</li> <li>Experience with observability tools such as Prometheus, Grafana, Datadog, CloudWatch, Performance Insights, OpenTelemetry, or New Relic.</li> <li>Familiarity with Elasticsearch or other supporting data stores.</li> <li>Familiarity with AI developer tooling such as Claude Code, Gemini CLI, Codex, Cursor, and using it to be a more productive engineer.</li> </ul> <p><strong>About You:&nbsp;</strong></p> <ul> <li><strong>You have relentlessly high standards</strong> - many people may think your standards are unreasonably high. You are continually raising the bar and driving those around you to deliver great results. You make sure that defects do not get sent down the line and that problems are fixed so they stay fixed.</li> <li><strong>You’re not bound by convention</strong> - your success—and much of the fun—lies in developing new ways to do things</li> <li><strong>You need action</strong> - speed matters in business. Many decisions and actions are reversible and do not need extensive study. We value calculated risk-taking.</li> <li><strong>You earn trust</strong> - you listen attentively, speak candidly, and treat others respectfully.</li> <li><strong>You have backbone; disagree, then commit </strong>- you can respectfully challenge decisions when you disagree, even when doing so is uncomfortable or exhausting. You have conviction and are tenacious. You do not compromise for the sake of social cohesion. Once a decision is determined, you commit wholly.</li> <li><strong>You deliver results </strong>- you focus on the key inputs and deliver them with the right quality and in a timely fashion. Despite setbacks, you rise to the occasion and never settle.</li> </ul> <p><strong>Sezzle’s Technology Stack:</strong></p> <ul> <li><strong>Languages: </strong>Golang, Typescript, Python</li> <li><strong>Frontend: </strong>Typescript - React and React Native</li> <li><strong>Backend: </strong>Golang</li> <li><strong>Database: </strong>MySQL, Postgres, Elasticsearch</li> <li><strong>DevOps &amp; Cloud: </strong>AWS, Kubernetes</li> <li><strong>Version Control: </strong>Git</li> <li><strong>CI/CD: </strong>Gitlab</li> <li><strong>Testing: </strong>Developer and AI-driven, focus on automated end-to-end, integration, and unit tests</li> <li><strong>Open Source:</strong> Sezzle is focused on using open source, and we build what we can before buying!</li> </ul> <p><strong>What Makes Working at Sezzle Awesome?&nbsp;</strong></p> <p>At Sezzle, we are more than just brilliant engineers, passionate data enthusiasts, out-of-the-box thinkers, and determined innovators; we are skilled musicians, yogis, cyclists, chefs, golfers, dog-lovers, and rock-climbers. We believe in surrounding ourselves with not only the best and the brightest individuals, but those that are unique and purpose-driven in all that they do. Our culture is not defined by a certain set of perks designed to give the illusion of the traditional startup culture, but rather, it is the visible example living in every employee that we hire.</p> <p>#Li-remote #full-time</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [
+          "distributed systems",
+          "typescript",
+          "postgres",
+          "postgresql",
+          "kubernetes"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "ci/cd",
+          "full-stack",
+          "backend",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: distributed systems, typescript, postgres, postgresql",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
+        "6+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/everbridge/jobs/senior-python-cloud-infrastructure-ai-engineer",
+      "grade": "F",
+      "score": 18,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Everbridge",
+      "title": "Senior Python, Cloud Infrastructure & AI Engineer",
+      "url": "https://himalayas.app/companies/everbridge/jobs/senior-python-cloud-infrastructure-ai-engineer?utm_source=api",
+      "posted": "2026-12-31T22:13:03.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Engineer",
+        "Python-Engineer",
+        "Cloud-Infrastructure-Engineer",
+        "DevOps-Engineer",
+        "Platform-Engineer"
+      ],
+      "matched": {
+        "strong": [
+          "docker",
+          "llm"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "s3",
+          "nginx",
+          "linux",
+          "ci/cd",
+          "platform",
+          "automation",
+          "pipeline"
+        ]
+      },
+      "why": [
+        "stack: docker, llm",
+        "story fit: Hireflow/klimb.io AI metering (llm)",
+        "senior-titled",
+        "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": 14,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Stripe",
+      "title": "Integration Engineer (Chicago)",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Thu, 03 Dec 2026 06:03:06 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0016/0264/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Chicago, US-Remote </p> <h2><strong>Who we are</strong></h2> <h3><strong>About Stripe</strong></h3> <p>Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.</p> <h3><strong>About the team</strong></h3> <p>Stripe’s Professional Services team works with our most strategic users. You will work on the highest visibility projects to provide technical expertise to our customers to help accelerate their knowledge, solution design and integrations with Stripe. This role is responsible for leading strategic conversations and developing plans that will transform the payments and financial infrastructure for leading enterprises.&nbsp;</p> <h2><strong>What you’ll do</strong></h2> <h3><strong>Responsibilities</strong></h3> <ul> <li>Collaborate with Sales, Solution Architecture and Implementation teams to drive client engagement, customer wins, and revenue on behalf of the Professional Services team</li> <li>Plan and execute integration engineering end-to-end, from high-level architecture down to code</li> <li>Think on your feet and comfortable talking about technical concepts, and explaining how Stripe works, both from a product feature and API architecture perspective</li> <li>Educate our users and the developer community about Stripe's value proposition, best practices and new technical developments</li> <li>Be the primary, ongoing technical point of contact for our largest users' and partners' technical teams</li> <li>Keep abreast of new Stripe technologies and software products and showcases technical thought leadership in whitepapers, conferences and other industry events&nbsp;</li> <li>Providing recommendations, feedback and best practices to the product and engineering teams</li> </ul> <h2><strong>Who you are</strong></h2> <p>We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.</p> <h3><strong>Minimum requirements</strong></h3> <ul> <li>4 years + experience in a Software Engineering / Integration Engineering role</li> <li>Comfortable with various code-level debugging (Stripe code and user code)</li> <li>Be comfortable talking about technical concepts, and explaining how Stripe works, both from a product features and API architecture perspective.</li> <li>A user first approach &amp; empathy with our users</li> <li>Confident and comfortable with customers</li> <li>Strong generalist technical experience</li> </ul> <h3><strong>Preferred requirements</strong></h3> <ul> <li>Enjoy the puzzle of solving open-ended problems, both individually and as a member of our team.</li> <li>Willingness to learn and teach others&nbsp;&nbsp;</li> <li>Collaborative, communicative, consultative</li> <li>Intellectually curious, with great problem solving skills</li> </ul> <p>&nbsp;</p> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, remote",
+        "4+ years stated (stretch)",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis",
+      "grade": "F",
+      "score": 13,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "VeriPark",
+      "title": "Senior Software Developer CRM+SSIS",
+      "url": "https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis?utm_source=api",
+      "posted": "2027-01-01T01:15:10.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Dynamics-365-Developer",
+        "CRM-Developer",
+        "SSIS-Developer",
+        "Software-Engineer"
+      ],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "javascript",
+          "platform",
+          "junior"
+        ]
+      },
+      "why": [
+        "stack (weak): javascript, platform, junior",
+        "senior-titled",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "wwr:https://weworkremotely.com/remote-jobs/think-ahead-business-process-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "grade": "F",
+      "score": -1,
+      "source": "weworkremotely.com",
+      "kind": "remote",
+      "company": "Think Ahead",
+      "title": "Business Process Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/think-ahead-business-process-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "posted": "Wed, 02 Dec 2026 20:00:31 +0000",
+      "location": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7586/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> United States </p> <div><span>AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.</span></div> <div>&nbsp;</div> <div><span>At&nbsp;AHEAD, we prioritize creating a culture of belonging,&nbsp;where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make change, and drive the culture at AHEAD.&nbsp;</span></div> <div>&nbsp;</div> <div><span>We are an equal opportunity employer,&nbsp;and&nbsp;do not discriminate&nbsp;based on&nbsp;an individual's race, national origin, color, gender, gender identity, gender expression, sexual orientation, religion, age, disability, marital&nbsp;status,&nbsp;or any other protected characteristic under applicable law, whether actual or perceived.&nbsp;</span></div> <div>&nbsp;</div> <div><em><strong>We embrace&nbsp;all candidates&nbsp;that&nbsp;will&nbsp;contribute to the diversification and enrichment of ideas and&nbsp;perspectives at&nbsp;AHEAD.&nbsp;</strong></em></div><div> <p><span>We are seeking an experienced Process Engineer to design and drive improvements across the end-to-end Quote-to-Cash (Q2C) lifecycle, including hardware, software, integrations, professional services, and managed services.</span></p> <p><span>This role combines business process engineering, structured problem-solving, and project management to simplify workflows, eliminate waste, and deliver measurable improvements in operational performance and customer experience. The ideal candidate can translate complex business problems into practical process solutions and lead cross-functional initiatives from concept through implementation.</span></p> </div><h4>Key Responsibilities</h4><ul><div> <p><strong><span>Responsibilities</span></strong></p> <li><strong><span>Process Engineering &amp; Optimization:</span></strong><span>&nbsp;Analyze and redesign end-to-end business processes to eliminate unnecessary steps, handoffs, approvals, and manual activities.</span></li> <li><strong><span>Continuous &amp; Breakthrough Improvement:</span></strong><span>&nbsp;Lead both incremental improvements and transformational initiatives that fundamentally improve process capability, efficiency, and scalability.</span></li> <li><strong><span>Process Mapping &amp; Design:</span></strong><span>&nbsp;Develop SIPOC diagrams, process maps, and future-state workflows to identify inefficiencies, clarify ownership, and standardize operations.</span></li> <li><strong><span>Project Management &amp; Execution:&nbsp;</span></strong><span>Lead cross-functional improvement projects and maintain oversight of initiatives owned by other teams, tracking milestones, accountability, risks, and progress through implementation and verified completion.</span></li> <li><strong><span>Customer Quality Management:</span></strong><span>&nbsp;Coordinate resolution of complex customer-impacting operational issues, driving accountability and sustainable corrective actions across functional teams.</span></li> <li><strong><span>Process Governance:</span></strong><span>&nbsp;Establish and maintain process documentation, standard work, and document management practices to sustain improvements.</span></li> <li><strong><span>Performance &amp; Verification:</span></strong><span>&nbsp;Partner with Quality &amp; Analytics to establish baselines, define success measures, and validate realized improvements.</span></li> <li><strong><span>Technology &amp; Automation:</span></strong><span>&nbsp;Identify opportunities to simplify processes through workflow automation, systems integration, and AI-enabled tools.</span></li> </div></ul><h4>Required Qualifications</h4><ul><div> <li><span>8+ years of experience in Business Process Engineering, Operational Excellence, Continuous Improvement, or related disciplines.</span></li> <li><span>Demonstrated experience designing and implementing complex, cross-functional business process improvements.</span></li> <li><span>Strong working knowledge of Lean Six Sigma principles, process mapping, SIPOC, value stream analysis, and structured problem-solving.</span></li> <li><span>Practical project management experience leading initiatives from definition through implementation and sustained results.</span></li> <li><span>Strong analytical skills with the ability to evaluate process performance, identify constraints, and quantify improvement opportunities.</span></li> <li><span>Ability to influence stakeholders, navigate organizational boundaries, and drive change without direct authority.</span></li> </div></ul><h4>Prefered Qualifications</h4><ul><div> <li><span>Lean Six Sigma Green Belt or Black Belt certification.</span></li> <li><span>Experience with Quote-to-Cash processes in technology, distribution, or services environments.</span></li> <li><span>Experience managing customer escalations or customer-impacting process improvements.</span></li> <li><span>Familiarity with business process management tools, workflow automation, and AI-enabled process analysis.</span></li> <li><span>Experience with Salesforce, NetSuite, ServiceNow, Jira, and enterprise workflow systems.</span></li> <li><span>Project management certification (PMP or equivalent).</span></li> </div></ul><h4>What success looks like</h4><ul><div> <p><span>Complex workflows are simplified, manual effort and unnecessary handoffs are reduced, and cross-functional improvements are implemented successfully. Processes become more efficient, scalable, and reliable, with measurable and sustainable improvements in operational performance and customer experience.</span></p> </div></ul><div><span><em>The compensation range indicated in this posting reflects the On-Target Earnings (“OTE”) for this role, which includes a base salary and any applicable target bonus amount. This OTE range may vary based on the candidate’s relevant experience, qualifications, and geographic location.&nbsp;</em></span><em>&nbsp;</em></div> <div>&nbsp;</div> <div><strong>Why AHEAD:</strong></div> <div>&nbsp;</div> <div>Through our daily work and internal groups like Moving Women AHEAD and RISE AHEAD, we value and benefit from diversity of people, ideas, experience, and everything in between.</div> <div>&nbsp;</div> <div>We fuel growth by stacking our office with top-notch technologies in a multi-million-dollar lab, by encouraging cross department training and development, sponsoring certifications and credentials for continued learning.</div> <div>&nbsp;</div> <div><strong><span>USA Employment Benefits include:&nbsp;</span></strong></div> <div><span>- Medical, Dental, and Vision Insurance&nbsp;</span></div> <div><span>- 401(k)&nbsp;</span></div> <div><span>- Paid company holidays&nbsp;</span></div> <div><span>- Paid time off&nbsp;</span></div> <div><span>- Paid parental and caregiver leave&nbsp;</span></div> <div><span>- Plus more! See benefits </span><a href=\"https://www.aheadbenefits.com/\">https://www.aheadbenefits.com/</a><span> for additional details.&nbsp;</span></div> <div>&nbsp;</div> <div><span><strong>Use of AI:</strong></span></div> <div> <div>We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, assessing responses, or to capture recordings and create transcriptions or summaries during interviews. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans.</div> <div>&nbsp;</div> <div>If you would like more information about how your data is processed, please refer to the&nbsp;<a href=\"http://www.ahead.com/upload/us-candidate-privacy-notice.pdf\" title=\"http://www.ahead.com/upload/us-candidate-privacy-notice.pdf\">Candidate Privacy Notice</a>&nbsp;or contact us at&nbsp;<a href=\"mailto:privacy@ahead.com\" title=\"mailto:privacy@ahead.com\">privacy@ahead.com</a>.&nbsp;</div> <div>&nbsp;</div> <div>You may opt-out of the review or analysis of your application and resume by AI tools by using the&nbsp;<a href=\"https://jobs.lever.co/thinkahead/3f0802ae-ece3-479d-884a-5bde35549e83\" title=\"https://jobs.lever.co/thinkahead/123c2c15-b0f7-48a0-8f49-c86d99cfdf72\">General Application</a>. Please include the role you wish to apply for in the Additional Information field. You may also choose to opt-out of recording and transcription at any time, including after joining an interview.&nbsp; Candidates will not be penalized for choosing to opt-out.</div> </div> <p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/think-ahead-business-process-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/think-ahead-business-process-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [],
+      "matched": {
+        "strong": [],
+        "weak": [
+          "full-stack",
+          "platform",
+          "automation",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack (weak): full-stack, platform, automation",
+        "8+ years stated",
+        "location not stated (ask before investing)"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/micro1/jobs/senior-fraud-prevention-engineer",
+      "grade": "F",
+      "score": -15,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "micro1",
+      "title": "Senior Fraud Prevention Engineer",
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-fraud-prevention-engineer?utm_source=api",
+      "posted": "2026-12-31T18:21:25.000Z",
+      "location": "",
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "tags": [
+        "Fraud-Detection-Engineer",
+        "Anti-Fraud-Software-Engineer",
+        "Anti-Fraud-Engineer",
+        "Fraud-Systems-Engineer",
+        "Detection-Engineer",
+        "Security-Engineer",
+        "Trust-And-Safety-Specialist"
+      ],
+      "matched": {
+        "strong": [
+          "typescript"
+        ],
+        "weak": [
+          "python",
+          "backend",
+          "platform",
+          "remote"
+        ]
+      },
+      "why": [
+        "stack: typescript",
+        "senior-titled",
+        "6+ years stated",
         "location not stated (ask before investing)",
         "board tags it Senior",
         "posted 0d ago"

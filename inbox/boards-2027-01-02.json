@@ -1,7 +1,7 @@
 {
   "pulled": "2027-01-02",
-  "scanned": 347,
-  "survived": 181,
+  "scanned": 696,
+  "survived": 360,
   "hits": [
     {
       "id": "him:https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer",
@@ -351,6 +351,50 @@
         "stack: postgresql",
         "senior-titled",
         "7+ years stated",
+        "reachable: restrictions include India",
+        "board tags it Senior",
+        "posted 0d ago"
+      ]
+    },
+    {
+      "id": "him:https://himalayas.app/companies/numerix/jobs/lead-software-developer",
+      "grade": "C",
+      "score": 48,
+      "source": "himalayas.app",
+      "kind": "remote",
+      "company": "Numerix",
+      "title": "Lead Software Developer",
+      "url": "https://himalayas.app/companies/numerix/jobs/lead-software-developer?utm_source=api",
+      "posted": "2027-01-02T04:19:11.000Z",
+      "location": "India",
+      "reachability": {
+        "status": "open",
+        "reason": "restrictions include India"
+      },
+      "tags": [
+        "Software-Developer",
+        "Data-Platform-Engineer",
+        "Cloud-Data-Engineer",
+        "Database-Architect"
+      ],
+      "matched": {
+        "strong": [
+          "backend engineer",
+          "distributed systems",
+          "postgresql"
+        ],
+        "weak": [
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "automation"
+        ]
+      },
+      "why": [
+        "stack: backend engineer, distributed systems, postgresql",
+        "story fit: CodeSM/Yuvro/Storix (distributed systems)",
+        "senior-titled",
         "reachable: restrictions include India",
         "board tags it Senior",
         "posted 0d ago"

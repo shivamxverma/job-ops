@@ -1,0 +1,45 @@
+{
+  "pulled": "2027-01-02",
+  "windowDays": 30,
+  "scanned": 17,
+  "hits": [
+    {
+      "id": "51152127",
+      "grade": "B",
+      "score": 65,
+      "company": "Helios (YC F26)",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "jobUrl": "https://www.heliosinc.ai/engineer",
+      "matched": {
+        "strong": [
+          "typescript",
+          "llm",
+          "founding engineer"
+        ],
+        "weak": [
+          "react",
+          "python",
+          "aws",
+          "backend",
+          "platform",
+          "pipeline",
+          "remote"
+        ]
+      },
+      "reachability": {
+        "status": "unknown",
+        "reason": "no location or authorization stated"
+      },
+      "why": [
+        "stack: typescript, llm, founding engineer",
+        "story fit (ingestion, ai, agents)",
+        "geo: unknown",
+        "4+ years stated (stretch)"
+      ],
+      "source": "hn-jobs-external",
+      "hnUrl": "https://news.ycombinator.com/item?id=51152127",
+      "hnPosted": "2027-01-01T21:00:50Z",
+      "excerpt": "Founding Engineer | Helios HeliosOne Careers Founding Engineer Helios (YC F26) · Boston · Remote possible About Helios The role What you&#x27;ll own Who you are Bonus points Who thrives here Why this role Details The interview How to apply ← Careers Apply What if you got to build the technical foundation of the company redefining health and longevity? About Helios Helios is the human enhancement c"
+    }
+  ]
+}

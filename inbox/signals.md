@@ -11,6 +11,9 @@ research  `[x]` = not pursuing. Set with:
   `node scripts/mark-processed.mjs "<Company>" --signals --skip`
 
 ## Active
+- [ ] **Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn** — C | Sat, 02 Jan 2027 | Inc42: https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/ | why: funding: raising
+- [ ] **From UNMANND To Drivers4Me — Indian Startups** — C | Sat, 02 Jan 2027 | Inc42: https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/ | why: funding: raised
+
 - [ ] **Zepto** — C | Fri, 01 Jan 2027 | Inc42: https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/ | why: stage: late-stage; funding: raises; also: YourStory
 
 - [ ] **Exclusive: Drivers4Me** — B | Thu, 31 Dec 2026 | Inc42: https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/ | why: sector: platform; funding: raises
